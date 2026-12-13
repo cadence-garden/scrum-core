@@ -4621,12 +4621,12 @@
     {
       "path": "skills/evidence-judge/delivery-evidence-judge-assess/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "18bec132303c307d2c1c255efac560aa589f30f9bb5368731166ac6c3b09eacf"
+      "sha256": "501ec8e45b1ade21103f749cf56094dfbbdbf34cca3df5037c36aa017008d048"
     },
     {
       "path": "skills/evidence-judge/delivery-evidence-judge-assess/ticket.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "53d805632739b7f93b4734ea7f51e006ff46800d771158cd6df7d940b83cf7bf"
+      "sha256": "a46de59ce26a59f35082811520b71cdb18647528276d9942ab3b19fbf9cb1759"
     },
     {
       "path": "skills/flows/answer-questions/SKILL.md",

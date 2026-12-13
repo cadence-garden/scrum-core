@@ -88,5 +88,5 @@ The caller returns the verdicts unchanged and applies its own publication gate. 
 | compute | adversarial |
 | Batch | One revision per call; all its criteria on one card |
 | Effects | None (read-only) |
-| Readiness | Status `planned`: no executed judgment yet. Installed definitions: the executor Evidence Judge (`agents/evidence-judge/`, module `evidence-judge.evidence-judgment`, in `@cadence-garden/assistant-base/toolshed` 0.1.6; this Skill is the plant-supplied child its Owned Skills row names) and the caller preset `verify-evidence-judgment-v1` in [Senior Developer preset module](../../../agents/senior-developer/modules/verify-evidence-judgment-preset.md). Requested / not delivered: a runtime dispatch binding for the judge and a run receipt. |
+| Readiness | Status `planned`: no executed judgment yet. Installed definitions: the executor Evidence Judge (`agents/evidence-judge/`, module `evidence-judge.evidence-judgment`, in `@cadence-garden/assistant-base/toolshed` 0.1.6 or later; this Skill is the plant-supplied child its Owned Skills row names) and the caller preset `verify-evidence-judgment-v1` in [Senior Developer preset module](../../../agents/senior-developer/modules/verify-evidence-judgment-preset.md). Requested / not delivered: a runtime dispatch binding for the judge and a run receipt. |
 

@@ -62,7 +62,7 @@ Input integrity is the only check. A card missing a required field returns `bloc
 
 A manual request is not a separate caller: it reaches an Assistant through the Gardener and is recorded as `provenance`. No Flow preset.
 
-Readiness: the receiver Evidence Judge is installed (`agents/evidence-judge/`, `@cadence-garden/assistant-base/toolshed` 0.1.6) and the caller preset is installed on Senior Developer. Requested / not delivered: a runtime dispatch binding and an executed judgment.
+Readiness: the receiver Evidence Judge is installed (`agents/evidence-judge/`, `@cadence-garden/assistant-base/toolshed` 0.1.6 or later) and the caller preset is installed on Senior Developer. Requested / not delivered: a runtime dispatch binding and an executed judgment.
 
 ### Callback (Callback)
 
