@@ -7,9 +7,6 @@ processes. Part of [Cadence](https://github.com/cadence-garden).
 
 You do not normally install it yourself: Agentic Scrum brings it in.
 
-Some links in the shipped documents point at private Cadence repositories and return
-404; they are provenance only.
-
 ## Public interface and compatibility
 
 These parts of Cadence are a stable public interface. They follow semantic versioning.

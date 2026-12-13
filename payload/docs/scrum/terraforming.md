@@ -28,7 +28,7 @@ provisioning requires an operator action, never invented tracker state. [Policy]
 
 ## Gardener execution prerequisite
 
-Use a published `@cadence-garden/gardener` version at least `0.1.6`.
+Use a published `@cadence-garden/gardener` version at least `0.1.7`.
 Confirm the deployed version and registry lock integrity before running Scrum tasks.
 
 After installing the exact chosen versions, run the consumer's
