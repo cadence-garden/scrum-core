@@ -1,0 +1,49 @@
+{
+  "name": "@cadence-garden/scrum-core",
+  "version": "0.1.6",
+  "description": "Scrum Core: shared Scrum roles and skills used by Agentic Scrum and other Cadence processes.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Cadence",
+  "homepage": "https://github.com/cadence-garden",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cadence-garden/scrum-core.git"
+  },
+  "main": "index.cjs",
+  "exports": {
+    ".": "./index.cjs",
+    "./package.json": "./package.json",
+    "./manifest": "./package-manifest.json"
+  },
+  "bin": {
+    "cadence-plant-scrum-core": "bin/cadence-plant.cjs"
+  },
+  "files": [
+    "index.cjs",
+    "bin/",
+    "payload/",
+    "package-manifest.json",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "dependencies": {
+    "@cadence-garden/assistant-base": "0.1.6",
+    "@cadence-garden/gardener": "0.1.6"
+  },
+  "cadence": {
+    "gardener": {
+      "minimumVersion": "0.1.6",
+      "requiredCapabilities": [
+        "composed-capability-discovery",
+        "selected-task-context"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/rehash.cjs",
+    "test": "node --test \"tests/*.test.cjs\""
+  }
+}
