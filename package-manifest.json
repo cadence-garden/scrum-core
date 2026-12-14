@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "name": "@cadence-garden/scrum-core",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "entrypoints": {
     "agent": "docs/scrum/entry.md",
     "discovery": "docs/scrum/entry.md",

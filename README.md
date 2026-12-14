@@ -31,7 +31,7 @@ layout, may change in any release.
 **How a plant fits with the Gardener.** A plant such as this one declares the Gardener
 and the Assistant Base as peer dependencies, never as its own dependencies, so a garden
 always has exactly one copy of each. The range is a caret on the release the plant was
-built with (for example `^0.1.8`). Under the compatibility rule above, a Gardener or
+built with (for example `^0.1.9`). Under the compatibility rule above, a Gardener or
 Assistant Base patch needs no plant re-release, while an incompatible minor stops the
 install with a peer conflict instead of silently nesting a second copy.
 `npx cadence-gardener doctor` reports any second copy or out-of-range version and names
