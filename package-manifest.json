@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "name": "@cadence-garden/scrum-core",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "entrypoints": {
     "agent": "docs/scrum/entry.md",
     "discovery": "docs/scrum/entry.md",
@@ -4451,7 +4451,7 @@
     {
       "path": "docs/scrum/terraforming.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "cc2b4c97d7242904505dae2dca55bfa4fa22d3c37bae012b05a3bac56f801fb8"
+      "sha256": "ef018c6ba7c6a0b07f2ccb2c19985d72e5851329a604687d1d5cd081aa9c2e65"
     },
     {
       "path": "layers/process-gardener.context-map.json",

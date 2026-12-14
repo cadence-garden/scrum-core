@@ -1,6 +1,6 @@
 {
   "name": "@cadence-garden/scrum-core",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Scrum Core: shared Scrum roles and skills used by Agentic Scrum and other Cadence processes.",
   "license": "Apache-2.0",
   "engines": {
@@ -29,13 +29,13 @@
     "LICENSE",
     "NOTICE"
   ],
-  "dependencies": {
-    "@cadence-garden/assistant-base": "0.1.7",
-    "@cadence-garden/gardener": "0.1.7"
+  "peerDependencies": {
+    "@cadence-garden/assistant-base": "^0.1.8",
+    "@cadence-garden/gardener": "^0.1.8"
   },
   "cadence": {
     "gardener": {
-      "minimumVersion": "0.1.7",
+      "minimumVersion": "0.1.8",
       "requiredCapabilities": [
         "composed-capability-discovery",
         "selected-task-context"
