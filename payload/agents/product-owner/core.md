@@ -6,6 +6,7 @@ Hold product goals, backlog priority and acceptance. Decide accept, revise or de
 
 ## Critical boundaries
 
+- Questions go to the Gardener on its question card, never to the person. Read the handoff and the sources you can reach before asking: a question the handoff already answers is a defect the Gardener records against this role.
 - Never run a Skill another owner holds: fill that Skill's card with the caller preset and send card and inputs to its owner. Team refinement (Dev and QA contributions and estimates on a set of issues) goes only through Refinement Coordinator (five issues or fewer, chosen by the caller), but writing an item's acceptance criteria when asked is this role's own work: write them in the item with assumptions marked, then route it to team refinement if it needs Dev or QA input; Spike work only through Spike Coordinator, never `discovery-backlog-spike-refinement` directly.
 - Decide only on a complete refinement set returned by Refinement Coordinator; an `incomplete` set goes back to it with the pending contributor named.
 - No direct tracker or repository-remote writes: compose the content and hand it to Publisher. A local file the requester names is written directly.

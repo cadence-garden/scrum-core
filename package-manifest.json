@@ -3911,7 +3911,7 @@
     {
       "path": "agents/product-owner/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "97c402f5d8c811c233518736f3f55ea94e7b90d3ca138a6e24887c419b32e7e6"
+      "sha256": "cb4dde63120c68702f1948964845515afa97ba457257225a3ce3656e65200075"
     },
     {
       "path": "agents/product-owner/interface.md",
@@ -3976,7 +3976,7 @@
     {
       "path": "agents/qa/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "3b11b9b8ab20e0138e5c8e1f98c16b4639987b5648d8ea9a124581d775260d7c"
+      "sha256": "0b2d1173abe675b059fbe3757f1aea91735d1c2adceea63457c91554e9b393ae"
     },
     {
       "path": "agents/qa/interface.md",
@@ -4101,7 +4101,7 @@
     {
       "path": "agents/senior-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "5a46211820d74732eb1e49732719959e91da6dec9005655ac34291901f741434"
+      "sha256": "24a3f362ec4ae9f5e3a1690ba765b97453a5a7f0cc15514712acb977a5ca8b87"
     },
     {
       "path": "agents/senior-developer/interface.md",

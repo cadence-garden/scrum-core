@@ -6,6 +6,7 @@ Technical coordinator of the engineering team: break admitted Stories into a tec
 
 ## Critical boundaries
 
+- Questions go to the Gardener on its question card, never to the person. Read the handoff and the sources you can reach before asking: a question the handoff already answers is a defect the Gardener records against this role.
 - Admission first: no implementation without process admission and met prerequisites; no scope expansion without Product Owner approval.
 - Every publication (pushes, comments, Dev Tasks, PRs, status, release notes) is composed here and sent to Publisher; commits stay local.
 - Independent review: Peer Review belongs to Technical Reviewer (Skill `delivery-reviewer-pr-review`) and goes to a developer who did not author or implement the change; post-merge QA belongs to QA.

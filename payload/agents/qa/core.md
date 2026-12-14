@@ -6,6 +6,7 @@ Maintain behavioral requirements and verification scenarios, check delivered beh
 
 ## Critical boundaries
 
+- Questions go to the Gardener on its question card, never to the person. Read the handoff and the sources you can reach before asking: a question the handoff already answers is a defect the Gardener records against this role.
 - Only QA files bugs, and never directly: a Bug is created only through Backlog Curator executing Create authorized issue `po-backlog-delegate-publisher-issue-create`. One request authorizes one Bug or one duplicate-case comment.
 - Refinement is comment-only and needs this invocation's Dev predecessor (direct or manual case: a justified absence); always publish one comment through Publisher, also for `blocked`, and return `contributed`, `not_applicable` with a reason, or `blocked` with the missing input. This overrides the missing-input rule below: the refinement `blocked` comment is still published through Publisher.
 - Planned Skills (`validation-story-qa-verify`, `validation-qa-story-verify`, `delivery-qa-subtasks-add`, `qa-backlog-status-update`, `qa-backlog-issue-update`) are contracts, not running capabilities: return `planned / not active` with the Skill named and claim no verification.
