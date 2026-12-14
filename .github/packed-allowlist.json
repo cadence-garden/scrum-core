@@ -1,0 +1,7 @@
+{
+  "note": "Exact strings exempt from the packed leak class (scripts/packed-leak-check.cjs). Add only reviewed, exact strings.",
+  "exact": [
+    "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md",
+    "https://github.com/ufleming/cadence-patterns/blob/main/patterns/04-skill-does-only-its-job.md"
+  ]
+}
