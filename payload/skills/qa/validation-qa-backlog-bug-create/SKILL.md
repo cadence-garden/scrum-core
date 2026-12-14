@@ -80,7 +80,7 @@ recreated.
 ## Steps
 
 1. Apply the QA Bug case and shared authorship contract: reconcile existing in-scope reports; prepare observation, conditions, expected/actual, expectation sources, evidence, impact, source Story/AC and failed test-plan item when discovered in verification. An unavailable test environment is not a product failure. Preserve uncertainty rather than inventing a requirement.
-2. Delegate `po-backlog-delegate-publisher-issue-create` — use delegated mode only when the parent already has authority to create this defect; otherwise present the complete report through interactive confirmation. Preserve the parent's approval context:
+2. Hand off to the Backlog Curator (role `backlog-curator`) with a Skill ticket for `po-backlog-delegate-publisher-issue-create`; that Skill belongs to the Backlog Curator, so QA never runs it itself and its trace shows this handoff. Use delegated mode only when the parent already has authority to create this defect; otherwise present the complete report through interactive confirmation. Preserve the parent's approval context:
 
 ```
 create_issue_delegated:
@@ -104,7 +104,8 @@ create_issue_delegated:
 | Direction | Skill |
 |-----------|-------|
 | **Called by** | `validation-backlog-bug-file`, `validation-story-qa-verify` (fail path); PO preparation uses the separate prepare skill |
-| **Calls** | `validation-qa-backlog-bug-prepare` when report is missing; `po-backlog-delegate-publisher-issue-create` when ready |
+| **Calls** | `validation-qa-backlog-bug-prepare` when report is missing |
+| **Hands off to** | Backlog Curator: `po-backlog-delegate-publisher-issue-create` (Skill ticket) when ready |
 
 **Cannot** create Spike, Epic, or Story — hand off to the Backlog Curator.
 
