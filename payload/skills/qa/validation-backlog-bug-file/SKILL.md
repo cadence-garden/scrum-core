@@ -94,6 +94,9 @@ Resolve the bug type binding, the gate binding, the default assignee, the
 allowed area labels and the board fields. Invoke [QA create bug](../validation-qa-backlog-bug-create/SKILL.md)
 in delegated mode with this flow's authority; a regression carries the link to
 the closed bug it repeats, and a verified parent is passed for native placement.
+QA create bug hands the write off to the Backlog Curator (role `backlog-curator`,
+Skill ticket `po-backlog-delegate-publisher-issue-create`), which goes to the Publisher;
+QA never creates the Bug itself.
 Its required-field gate fails closed before the write when any template section,
 the single bug type, the gate or the configured assignee is missing. Read the
 created issue back and compare every field; report and stop on a mismatch
