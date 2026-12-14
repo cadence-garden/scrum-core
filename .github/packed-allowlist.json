@@ -1,7 +1,134 @@
 {
-  "note": "Exact strings exempt from the packed leak class (scripts/packed-leak-check.cjs). Add only reviewed, exact strings.",
-  "exact": [
-    "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md",
-    "https://github.com/ufleming/cadence-patterns/blob/main/patterns/04-skill-does-only-its-job.md"
-  ]
+  "note": "Exact strings exempt from the packed leak class (scripts/packed-leak-check.cjs), per packed file, with the exact number of occurrences. Add only reviewed, exact strings.",
+  "files": {
+    "payload/skills/architect/discovery-arch-epic-review/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/architect/discovery-arch-spike-propose/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/architect/discovery-arch-story-comment/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/backlog-curator/discovery-backlog-spike-promote/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/backlog-curator/po-backlog-delegate-publisher-issue-create/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/backlog-curator/po-backlog-delegate-publisher-issue-update/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/crud/crud-issue/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/flows/answer-questions/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/flows/break-down-stories/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/flows/implement-stories/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/flows/promote-spikes/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/flows/refine-backlog/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/flows/refine-spikes/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/implementation-planner/delivery-planner-story-breakdown/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/implementation-planner/delivery-planner-story-breakdown/ticket.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/implementation-planner/delivery-planner-story-estimate/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/implementation-planner/delivery-planner-story-estimate/ticket.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/meetings/process-approved-meeting-notes-actions/ticket.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/process-gardener/docs-agent-maintain/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/product-owner/discovery-po-meeting-refinement-resolve/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/qa/discovery-qa-refinement-comment/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/question-router/discovery-open-questions-route/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/refinement-coordinator/discovery-backlog-questions-resolve/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/refinement-coordinator/discovery-po-meeting-refinement-facilitate/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/senior-developer/delivery-dev-bug-investigate/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1,
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/04-skill-does-only-its-job.md": 1
+    },
+    "payload/skills/senior-developer/delivery-dev-design-tokens/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/04-skill-does-only-its-job.md": 1
+    },
+    "payload/skills/senior-developer/delivery-dev-release-issues-notes/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1,
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/04-skill-does-only-its-job.md": 1
+    },
+    "payload/skills/senior-developer/delivery-dev-release-line-port/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1,
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/04-skill-does-only-its-job.md": 1
+    },
+    "payload/skills/senior-developer/delivery-dev-story-ship/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/senior-developer/delivery-dev-subtasks-update/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/senior-developer/delivery-dev-subtasks-update/ticket.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/senior-developer/delivery-technical-breakdown/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/senior-developer/discovery-dev-refinement-comment/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/senior-developer/discovery-dev-spike-poc/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/senior-developer/discovery-dev-technical-description-draft/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/spike-coordinator/discovery-backlog-spike-refinement/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/spike-coordinator/discovery-spike-backlog-spike-create/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/spike-coordinator/discovery-spike-backlog-spike-investigate/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/spike-coordinator/discovery-spike-meeting-handoff-post/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/technical-reviewer/delivery-reviewer-pr-approve/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    },
+    "payload/skills/technical-reviewer/delivery-reviewer-pr-changes-request/SKILL.md": {
+      "https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md": 1
+    }
+  }
 }

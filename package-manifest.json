@@ -2429,7 +2429,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2465,7 +2465,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2481,7 +2481,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2497,7 +2497,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2681,7 +2681,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2744,7 +2744,7 @@
         "skills/qa/discovery-qa-refinement-comment/ticket.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum refinement gates and conditional estimation policy"
       ]
     },
@@ -2792,7 +2792,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2882,7 +2882,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2922,7 +2922,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2938,7 +2938,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2954,7 +2954,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2970,7 +2970,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -2986,7 +2986,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -3002,7 +3002,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -3018,7 +3018,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
@@ -3034,7 +3034,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3050,7 +3050,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3066,7 +3066,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3082,7 +3082,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3098,7 +3098,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3114,7 +3114,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3130,7 +3130,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3146,7 +3146,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3162,7 +3162,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3178,7 +3178,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3194,7 +3194,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3210,7 +3210,7 @@
         "docs/scrum/tasks/refinement.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum refinement gates and conditional estimation policy"
       ]
     },
@@ -3226,7 +3226,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3242,7 +3242,7 @@
         "docs/scrum/tasks/engineering.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Configured Scrum logical type and status bindings"
       ]
     },
@@ -3258,7 +3258,7 @@
         "docs/scrum/tasks/backlog.md"
       ],
       "prerequisites": [
-        "For Gardener execution: Gardener 0.1.7 or later with the selected-task context API",
+        "For Gardener execution: Gardener 0.1.8 or later with the selected-task context API",
         "Confirmed Scrum backlog policy and action-specific tracker bindings"
       ]
     },
