@@ -64,7 +64,7 @@ test('a core that marks a Skill as planned says what that means, and nothing unt
   let marked = 0;
   for (const role of fs.readdirSync(agents)) {
     const t = fs.readFileSync(path.join(agents, role, 'core.md'), 'utf8');
-    // `role <id> --contexts <Skill>` does print the text of a planned Skill.
+    // The role's module for a planned Skill loads and names the file of the Skill, which can be read.
     assert.doesNotMatch(t, /cannot be loaded/, role);
     if (!/^Owned capabilities:.*\(planned\)/m.test(t)) continue;
     marked += 1;
