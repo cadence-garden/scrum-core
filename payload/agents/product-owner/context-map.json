@@ -37,7 +37,7 @@
     }
   ],
   "budget": {
-    "maxCoreBytes": 4096,
+    "maxCoreBytes": 4608,
     "maxCoreResources": 1,
     "maxModuleBytes": 4096
   }

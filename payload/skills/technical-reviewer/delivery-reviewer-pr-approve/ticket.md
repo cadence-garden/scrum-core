@@ -6,8 +6,7 @@ The card for the [Approve the PR Skill](SKILL.md). The caller fills it with the
 PR review
 record, attaches the PR and sends both to the
 Technical Reviewer.
-The Skill owns this template; each caller owns its preset. This is a definition, not
-a live binding. Semantic pair: `delivery-reviewer-pr-approve.input.v1` /
+The Skill owns this template; each caller owns its preset. Semantic pair: `delivery-reviewer-pr-approve.input.v1` /
 `delivery-reviewer-pr-approve.output.v1`.
 
 ## Readable request · caller fills

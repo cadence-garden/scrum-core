@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Spike Coordinator
 
-The card a caller fills to get one approved research question shaped into a Spike body and Investigation Objectives before anything is created. Attach the source Notes or issue and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to get one approved research question shaped into a Spike body and Investigation Objectives before anything is created. Attach the source Notes or issue and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

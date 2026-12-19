@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to have one human-selected experiment run for a Spike. Attach the Spike and the exact experiment the human approved, and send card and inputs to Senior Developer. An incomplete card comes back unexecuted with the reason. This reusable schema is not a runtime instance. **Definition only:** dispatch and capability bindings must be verified before a real run.
+The card a caller fills to have one human-selected experiment run for a Spike. Attach the Spike and the exact experiment the human approved, and send card and inputs to Senior Developer. An incomplete card comes back unexecuted with the reason. This reusable schema is not a runtime instance.
 
 ## Request · caller fills (readable part)
 
