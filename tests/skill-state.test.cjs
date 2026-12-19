@@ -59,6 +59,38 @@ test('a planned decision Skill does not end a refinement: one way to Product Own
   for (const p of ['docs/scrum/process/gates/gates-index.md', 'docs/scrum/process/backlog-issue-flow.md']) assert.match(read(p), /accept, revise or defer,? on the card that Refinement Coordinator sends/, p);
 });
 
+test('every text in which a refined item is decided or closed keeps the same order', () => {
+  // Contributions, then Product Owner's decision without a person, then Done on accept; G4 only before Delivery / Ready.
+  const read = p => fs.readFileSync(path.join(root, 'payload', p), 'utf8').replace(/\s+/g, ' ');
+  const flow = read('docs/scrum/process/backlog-issue-flow.md');
+  assert.match(flow, /\| 3\.3 \| Product Owner reads the comments and decides: accept, revise or defer \|[^|]*\|[^|]*\|[^|]*\| No \|/);
+  assert.match(flow, /\| 3\.4b \| Revise or defer \|[^|]*\|[^|]*\|[^|]*\| No \|/);
+  assert.match(flow, /That decision needs no confirmation by a person\./);
+  assert.match(read('docs/scrum/process/phases/discovery.md'), /Product Owner's decision on the item \(accept, revise or defer\) comes before it and needs no person/);
+  assert.match(read('docs/scrum/tasks/refinement.md'), /goes to Product Owner, who decides accept, revise or defer\. Once an accept is recorded and read back, Refinement Coordinator requests Status Done/);
+  assert.match(read('skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md'), /once an accept is recorded and verified it moves to `Refinement \/ Done`.*a `revise` or `defer` decision or an open question stays in `Refinement \/ In Progress`/);
+  assert.match(read('skills/flows/refine-backlog/SKILL.md'), /3c Resolve \| Product Owner decides, with .* once it is released; until then see \*Resolution Skill planned\*/);
+  // Nowhere the old order, in any shipped text.
+  const walk = d => fs.readdirSync(d, {withFileTypes: true}).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.md') ? [path.join(d, e.name)] : []);
+  for (const f of walk(path.join(root, 'payload'))) assert.doesNotMatch(fs.readFileSync(f, 'utf8').replace(/\s+/g, ' '), /decides 3\.4a vs 3\.4b|contributions, the facilitator requests Status Done|PO accepts after reading comments|Product Owner runs \[discovery-po-meeting-refinement-resolve\]/, f);
+});
+
+test('the list of roles in the process page shows each Skill with its real state', () => {
+  const m = JSON.parse(fs.readFileSync(path.join(root, 'package-manifest.json'), 'utf8')), state = new Map(m.capabilities.map(c => [c.id, c.status]));
+  const t = fs.readFileSync(path.join(root, 'payload/docs/scrum/process/backlog-issue-flow.md'), 'utf8'), wrong = [];
+  let seen = 0;
+  for (const line of t.slice(t.indexOf('generated:roster')).split(/\r?\n/).filter(l => l.startsWith('| '))) {
+    const c = line.split('|').map(s => s.trim());
+    for (const [i, want] of [[3, 'active'], [4, 'planned']]) for (const [, id] of (c[i] || '').matchAll(/`([a-z0-9-]+)`/g)) {
+      if (!state.has(id)) continue;
+      seen += 1;
+      if ((state.get(id) === 'active') !== (want === 'active')) wrong.push(`${c[1]}: ${id} is ${state.get(id)}, shown as ${want}`);
+    }
+  }
+  assert.ok(seen >= 50, `seen ${seen}`);
+  assert.deepEqual(wrong, []);
+});
+
 test('a core that marks a Skill as planned says what that means, and nothing untrue', () => {
   const agents = path.join(root, 'payload', 'agents');
   let marked = 0;

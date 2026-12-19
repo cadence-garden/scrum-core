@@ -7,8 +7,10 @@ discussion does not count.
 Admitted work proceeds through ordered Dev and QA contributions and PO facilitation;
 its own attention label does not interrupt that same admitted invocation.
 
-After successful read-back of all required contributions, the facilitator requests Status Done from Publisher. Read back Refinement / Done to confirm the pass while
-retaining issue state and human review. Preserve the entry skip and report
+After successful read-back of all required contributions, the item goes to Product Owner, who decides
+accept, revise or defer. Once an accept is recorded and read back, Refinement Coordinator requests
+Status Done from Publisher; on revise or defer the item stays in Refinement. Read back
+Refinement / Done to confirm the pass while retaining issue state and human review. Preserve the entry skip and report
 incomplete checks or failed status writes as incomplete.
 
 Resolve logical type and functional nature independently before estimation. Only a

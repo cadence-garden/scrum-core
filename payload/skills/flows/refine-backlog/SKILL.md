@@ -68,7 +68,7 @@ flowchart LR
 | 3 Refine | Coordinator runs [discovery-meeting-refinement-hold](../../refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md) | The ticket | Per-item results | Inside the Skill: integrity check, then step 3a to 3c per admitted item. |
 | 3a Facilitate | Coordinator runs [discovery-po-meeting-refinement-facilitate](../../refinement-coordinator/discovery-po-meeting-refinement-facilitate/SKILL.md) | Admitted item, expected contributor list | One disposition per contributor, facilitation summary | Dev before QA; PO only after a complete set. |
 | 3b Contribute | Dev, QA | Their own tickets | `contributed`, `not_applicable` or `blocked`; QA scenarios | Silence within the bound becomes `missing_response`. |
-| 3c Resolve | Product Owner runs [discovery-po-meeting-refinement-resolve](../../product-owner/discovery-po-meeting-refinement-resolve/SKILL.md) | Ticket, complete disposition set | Accept, revise or defer with the resolution summary | Only with a complete set. |
+| 3c Resolve | Product Owner decides, with [discovery-po-meeting-refinement-resolve](../../product-owner/discovery-po-meeting-refinement-resolve/SKILL.md) once it is released; until then see *Resolution Skill planned* under Recovery | Ticket, complete disposition set | Accept, revise or defer with the resolution summary | Only with a complete set. |
 | 4 Accept the return | This Flow | Output | Refined / `incomplete` / `invalid_input:<reason>` per item, checkpoint | See acceptance. |
 
 The contributor branches join per item: the join needs an explicit disposition from every expected contributor. `not_applicable` carries a short reason; `blocked` names the missing input; an absent answer is `missing_response` and never satisfies the join.

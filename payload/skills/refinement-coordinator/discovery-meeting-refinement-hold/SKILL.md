@@ -80,9 +80,9 @@ The Coordinator receives the filled card, checks it and runs these steps.
    Verify criteria, dependencies, the estimate or the decomposition, and sort open
    questions and readiness. Contributions stay comment-only.
 5. **Publish and return.** Prepare every allowed change locally, have Publisher apply
-   it and read it back. Per issue: once its decision is recorded and verified it moves
+   it and read it back. Per issue: once an accept is recorded and verified it moves
    to `Refinement / Done` (ticket-contract pair items: Status `Done` only). An issue
-   held by a missing answer, a `revise` decision or an open question stays in
+   held by a missing answer, a `revise` or `defer` decision or an open question stays in
    `Refinement / In Progress` with the pending contributor or its question cards
    named (see *Open questions at a hold*). This Skill writes no Attention. There is
    no move of the whole set at once. Return the output ticket to the caller.

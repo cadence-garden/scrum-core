@@ -38,7 +38,7 @@ test('two rules hold with and without a decision', () => {
 
 test('the gates that named a person in 0.1.12 still do', () => {
   const t = read('docs/scrum/process/backlog-issue-flow.md');
-  for (const r of [/\*\*humans approve\*\* at explicit gates/, /\| G2 \| 2\.2 \| \*\*Yes\*\* \| Human PO \/ team \|/, /PO \(human or Product Owner with explicit confirm\)/, /QA human sign-off/]) assert.match(t, r);
+  for (const r of [/\*\*humans approve\*\* at explicit gates/, /\| G2 \| 2\.2 \| \*\*Yes\*\* \| Human PO \/ team \|/, /approval before `Delivery \/ Ready`\. The PO gives it: a person, or Product Owner with that person's explicit confirm, unless the project has decided otherwise/, /\| 3\.4a \|[^\n]*\*\*Yes — G4, PO confirms\*\*/, /QA human sign-off/]) assert.match(t, r);
   assert.match(read('docs/scrum/tasks/engineering.md'), /human-approved delivery plan/);
 });
 
