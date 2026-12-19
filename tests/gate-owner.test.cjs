@@ -19,5 +19,5 @@ test('no process document brings back a removed human stop', () => {
 
 test('the gates index says who passes a gate and when a person is asked', () => {
   const t = read('docs/scrum/process/gates/gates-index.md');
-  for (const r of [/passed by the role that owns it/, /change of product vision or goal/, /irreversible or outside effect/, /change to the protections/, /independent review/]) assert.match(t, r);
+  for (const r of [/passed by the role that owns it/, /change of product vision or goal/, /irreversible or outside effect/, /change to the protections/, /independent review/, /someone other than the maker of the work/, /Without such a check the gate waits for a person/]) assert.match(t, r);
 });

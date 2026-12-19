@@ -10,7 +10,17 @@ Exit criteria per workflow transition. Work does not advance until DOD is met or
 ## Who passes a gate
 
 A gate is passed by the role that owns it, on recorded evidence. An assistant that holds
-the role passes it itself and records the decision, its basis and how to undo it. "Human
+the role passes it itself and records the decision, its basis, the check and how to undo it.
+The check comes from someone other than the maker of the work:
+
+| Gate | Made by | Checked by |
+| --- | --- | --- |
+| Spike approval | Spike Coordinator | Product Owner, against the question, the evidence and the goal |
+| Promotion plan | Spike Coordinator and Backlog Curator | Product Owner, at the exact plan revision; Backlog Curator reads back every created item |
+| Delivery | Senior Developer | Technical Reviewer and QA |
+
+When the same assistant made the work and holds the gate, another assistant checks it first.
+Without such a check the gate waits for a person. "Human
 gate" in the phase and stage documents names the gate, not a person who must be asked.
 
 A person is asked only when the decision is one of these, through the Gardener and once:
