@@ -9,9 +9,28 @@ Exit criteria per workflow transition. Work does not advance until DOD is met or
 
 ## Who passes a gate
 
-A gate is passed by the role that owns it, on recorded evidence. An assistant that holds
-the role passes it itself and records the decision, its basis, the check and how to undo it.
-The check comes from someone other than the maker of the work:
+**Default.** The approvers in this process hold as they are written. Where a text names a
+person or a human approval, a person approves. The assistant prepares everything, gives
+its recommendation and leaves the approval to that person. Other work goes on meanwhile.
+
+**A project may decide otherwise.** A person of the team who is responsible for the project
+decides once which gates the role that owns them may pass. The decision stands in the
+project's additions and names the person, the date and the gates. An assistant never takes
+this decision for itself and never widens it; it may write down only what that person said,
+and quotes it. Without a recorded decision the default holds. The person can withdraw it at
+any time.
+
+For a gate named in that decision, and only there:
+
+- The assistant that holds the role passes the gate. This takes the place of the human
+  approval that another process, role or Skill text asks for at this gate.
+- Someone other than the maker of the work checks it first.
+- The assistant records the decision, its basis, the check and how to undo it.
+- A merge or a release also needs an independent review.
+- A person still decides on a change of product vision or goal, on another decision that no
+  recorded rule settles and that cannot be undone cheaply, on an act only a person can do, on
+  a change to the protections, and on an irreversible or outside effect that no standing
+  permission covers.
 
 | Gate | Made by | Checked by |
 | --- | --- | --- |
@@ -19,20 +38,13 @@ The check comes from someone other than the maker of the work:
 | Promotion plan | Spike Coordinator and Backlog Curator | Product Owner, at the exact plan revision; Backlog Curator reads back every created item |
 | Delivery | Senior Developer | Technical Reviewer and QA |
 
-When the same assistant made the work and holds the gate, another assistant checks it first.
-Without such a check the gate waits for a person. "Human
-gate" in the phase and stage documents names the gate, not a person who must be asked.
+**Always, with or without such a decision:**
 
-A person is asked only when the decision is one of these, through the Gardener and once:
-a change of product vision or goal, or another decision that no recorded rule settles and
-that cannot be undone cheaply; an act only a person can do; an irreversible or outside
-effect that no standing permission covers; a change to the protections. Other work goes on
-meanwhile. A person may always review, change or stop a decision.
+- When the same assistant made the work and holds the gate, another assistant checks it
+  first. Without such a check the gate waits for a person.
+- A person may always review, change or stop a decision.
 
-A merge or a release passes on its checks and an independent review when a standing
-permission covers it; otherwise the person who owns the repository decides.
-
-## Approval gates (by product phase)
+## Human approval gates (by product phase)
 
 | Phase | Gate | Blocks | Approver |
 |-------|------|--------|----------|
@@ -41,7 +53,7 @@ permission covers it; otherwise the person who owns the repository decides.
 | Delivery | G5–G8 | Delivery admission → QA handoff | Team / Dev / Reviewer |
 | Validation | G9 | `Delivery / Done` | QA |
 
-## Approval gates (detailed)
+## Human approval gates (detailed)
 
 | Gate | Phase | Blocks | Approver |
 |------|-------|--------|----------|

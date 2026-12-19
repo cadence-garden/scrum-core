@@ -65,7 +65,7 @@ Discovery turns ideation outputs into a **prioritized, refined backlog**: Meetin
 | | |
 |---|---|
 | **Trigger** | PO classifies item as Spike |
-| **Who** | Spike Coordinator, Product Owner |
+| **Who** | Spike Coordinator, Human PO |
 | **Backlog stage** | [Stage 2](../backlog-issue-flow.md#stage-2--spike-lifecycle) |
 | **Output** | Investigated spike; promotion-ready outcome |
 | **Status** | `Spike Refinement / Ready` → `Spike Refinement / In Progress` (investigation) → `Spike Promotion / Done` (promotion) |

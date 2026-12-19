@@ -16,7 +16,7 @@ instance:
 
 End-to-end path for a product idea from **ideation** through **validation** (`Delivery / Done` or `Delivery / Ready`). Organized as **seven operational stages** nested inside [four product phases](phases/phase-definition.md).
 
-**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances.
+**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances, unless the project has [decided otherwise for a gate](gates/gates-index.md#who-passes-a-gate).
 
 ## Product phases ↔ stages
 
@@ -128,11 +128,11 @@ Detailed sub-stages below. **Future skill** column names the Cadence skill to bu
 | Sub | Activity | Who | Output | Status | Human gate? | Skill |
 |-----|----------|-----|--------|--------|-------------|-------|
 | 2.1 | Spike exists | Spike Coordinator | Spike with investigation objectives | `Spike Refinement / Ready` | — | Publisher (`crud-issue`) |
-| 2.2 | **Spike review** | Product Owner | Approve, reject, or request changes | unchanged until decision | **Yes — required** | — (status and comments through Publisher) |
+| 2.2 | **Spike review** | Human PO / team | Approve, reject, or request changes | unchanged until decision | **Yes — required** | — (human updates status / comments) |
 | 2.3 | Spike investigation | Assigned investigator | Spike outcome documented on task | `Spike Refinement / In Progress` | No | Spike execution (TBD skill) |
 | 2.4 | Promote to backlog structure | Backlog Curator | Linked Epic + Story subtasks | Epic and Stories `Refinement / Ready`; Spike `Spike Promotion / Done` | **Yes — PO confirms promotion** | **promote-spikes** |
 
-**Human gate 2 (required):** The Product Owner reviews the Spike at `Spike Refinement / Ready` and records the approval before promote-spikes runs (or before moving to investigation).
+**Human gate 2 (required):** Human reviews the Spike at `Spike Refinement / Ready` and explicitly approves before promote-spikes runs (or before moving to investigation).
 
 **Reject path:** Spike → `cancelled` or Icebox; no epic promotion.
 
@@ -148,7 +148,7 @@ Detailed sub-stages below. **Future skill** column names the Cadence skill to bu
 | 3.4a | Accept refinement | Product Owner | AC finalized, DoR met | `Delivery / Ready` | **Yes — PO confirms** | `discovery-po-meeting-refinement-resolve` |
 | 3.4b | Reject / loop | Product Owner | Follow-up spikes or refinement tasks | `Refinement / Ready` again or a new Spike | **Yes** | TBD — refinement loop doc |
 
-**Human gate 3 (required):** Scrum Team input is captured in **comments** during 3.2; the Product Owner decides 3.4a vs 3.4b.
+**Human gate 3 (required):** Scrum Team input is captured in **comments** during 3.2; PO (human or Product Owner with explicit confirm) decides 3.4a vs 3.4b.
 
 **Refinement:** the [Refine Backlog](../../../skills/flows/refine-backlog/SKILL.md) Flow owns the refinement loop.
 
@@ -201,7 +201,7 @@ continuous issue queue) and the status or field that records admission.
 | Sub | Activity | Who | Output | Status | Human gate? | Skill |
 |-----|----------|-----|--------|--------|-------------|-------|
 | 7.1 | Execute test plan | QA | QA notes on story | `Delivery / Evaluation` | No | `validation-qa-story-verify` (planned) |
-| 7.2a | Pass | QA | Sign-off comment | `Delivery / Done` | **Yes — QA sign-off** | `validation-qa-story-verify` (planned) |
+| 7.2a | Pass | QA | Sign-off comment | `Delivery / Done` | **Yes — QA human sign-off** | `validation-qa-story-verify` (planned) |
 | 7.2b | Fail | QA | Bug task linked to story | Story and Bug `Delivery / Ready` | **Yes** | Publisher (`crud-issue`) (Bug) |
 | 7.3 | Rework loop | Senior Developer | Fix on `Delivery / Ready` story | `Delivery / In Progress` → repeat Stage 6–7 | Yes at merge | delivery-dev-story-ship after its entry guards admit the issue |
 
@@ -213,13 +213,13 @@ continuous issue queue) and the status or field that records admission.
 
 ## Human review gates summary
 
-The role in the table passes the gate and records it. [Who passes a gate](gates/gates-index.md#who-passes-a-gate)
-says when a person is asked.
+[Who passes a gate](gates/gates-index.md#who-passes-a-gate) says how a project decides otherwise for a gate, and which
+checks always apply.
 
 | Gate | Stage | Required? | Who approves | Blocks |
 |------|-------|-----------|--------------|--------|
 | G1 | 1.3 | Optional (MVP) | PO | process-meeting-notes |
-| G2 | 2.2 | **Yes** | Product Owner | Spike investigation & promote-spikes |
+| G2 | 2.2 | **Yes** | Human PO / team | Spike investigation & promote-spikes |
 | G3 | 2.4 | **Yes** | PO | Epic/story creation |
 | G4 | 3.4 | **Yes** | PO (+ team input in comments) | `Delivery / Ready` |
 | G5 | 4.2 | **Yes** | Team | admitted marker |

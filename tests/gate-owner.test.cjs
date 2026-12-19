@@ -1,5 +1,5 @@
 'use strict';
-// The role that owns a gate passes it. A person is asked only for the cases the gates index names.
+// A person approves where the process says so. A project may decide otherwise for named gates.
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('node:fs');
@@ -7,17 +7,43 @@ const path = require('node:path');
 
 const root = path.resolve(__dirname, '..', 'payload');
 const read = p => fs.readFileSync(path.join(root, p), 'utf8').replace(/\s+/g, ' ');
-const walk = d => fs.readdirSync(d, {withFileTypes: true}).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : /\.md$/.test(e.name) ? [path.join(d, e.name)] : []);
+const GATES = 'docs/scrum/process/gates/gates-index.md';
+const section = (text, from, to) => {
+  const a = text.indexOf(from);
+  const b = text.indexOf(to, a + from.length);
+  assert.ok(a >= 0 && b > a, `${from} … ${to}`);
+  return text.slice(a, b);
+};
 
-test('no process document brings back a removed human stop', () => {
-  const REMOVED = [/actions a human approve/i, /human approval (of the exact|covers)/i, /matching human approval/i, /human-approved/i, /inferred needs, changed policy/i];
-  for (const f of walk(path.join(root, 'docs'))) {
-    const t = fs.readFileSync(f, 'utf8').replace(/\s+/g, ' ');
-    for (const r of REMOVED) assert.doesNotMatch(t, r, path.relative(root, f));
-  }
+test('without a recorded decision a person approves', () => {
+  const t = section(read(GATES), '**Default.**', '**A project may decide otherwise.**');
+  for (const r of [/hold as they are written/, /a person approves/, /leaves the approval to that person/]) assert.match(t, r);
+  assert.match(read(GATES), /Without a recorded decision the default holds/);
 });
 
-test('the gates index says who passes a gate and when a person is asked', () => {
-  const t = read('docs/scrum/process/gates/gates-index.md');
-  for (const r of [/passed by the role that owns it/, /change of product vision or goal/, /irreversible or outside effect/, /change to the protections/, /independent review/, /someone other than the maker of the work/, /Without such a check the gate waits for a person/]) assert.match(t, r);
+test('only a person responsible for the project decides otherwise, and can withdraw it', () => {
+  const t = section(read(GATES), '**A project may decide otherwise.**', 'For a gate named in that decision');
+  for (const r of [/person of the team who is responsible for the project/, /names the person, the date and the gates/, /An assistant never takes this decision for itself and never widens it/, /can withdraw it at any time/]) assert.match(t, r);
+});
+
+test('a decided gate still needs a check by another, a record and the named cases of a person', () => {
+  const t = section(read(GATES), 'For a gate named in that decision', '**Always');
+  for (const r of [/Someone other than the maker of the work checks it first/, /records the decision, its basis, the check and how to undo it/, /change of product vision or goal/, /cannot be undone cheaply/, /change to the protections/, /independent review/]) assert.match(t, r);
+});
+
+test('two rules hold with and without a decision', () => {
+  const t = section(read(GATES), '**Always', '## Human approval gates');
+  for (const r of [/another assistant checks it first/, /Without such a check the gate waits for a person/, /may always review, change or stop/]) assert.match(t, r);
+});
+
+test('the gates that named a person in 0.1.12 still do', () => {
+  const t = read('docs/scrum/process/backlog-issue-flow.md');
+  for (const r of [/\*\*humans approve\*\* at explicit gates/, /\| G2 \| 2\.2 \| \*\*Yes\*\* \| Human PO \/ team \|/, /PO \(human or Product Owner with explicit confirm\)/, /QA human sign-off/]) assert.match(t, r);
+  assert.match(read('docs/scrum/tasks/engineering.md'), /human-approved delivery plan/);
+});
+
+test('every text that names the exception keeps the person as the default', () => {
+  for (const p of ['agents/spike-coordinator/core.md', 'skills/backlog-curator/discovery-backlog-spike-promote/SKILL.md']) {
+    assert.match(read(p), /(At a human gate a person approves|A person gives the human approval), unless the project has recorded otherwise for this gate; then Product Owner/, p);
+  }
 });
