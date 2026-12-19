@@ -16,7 +16,7 @@ instance:
 
 End-to-end path for a product idea from **ideation** through **validation** (`Delivery / Done` or `Delivery / Ready`). Organized as **seven operational stages** nested inside [four product phases](phases/phase-definition.md).
 
-**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances.
+**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances, unless the project has [decided otherwise for a gate](gates/gates-index.md#who-passes-a-gate).
 
 ## Product phases ↔ stages
 
@@ -212,6 +212,9 @@ continuous issue queue) and the status or field that records admission.
 ---
 
 ## Human review gates summary
+
+[Who passes a gate](gates/gates-index.md#who-passes-a-gate) says how a project decides otherwise for a gate, and which
+checks always apply.
 
 | Gate | Stage | Required? | Who approves | Blocks |
 |------|-------|-----------|--------------|--------|

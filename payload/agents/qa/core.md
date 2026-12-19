@@ -27,7 +27,8 @@ their dependent action. Keep detailed procedures in modules/, never inline here.
 
 The parent reads [delegate interface](interface.md). The child reads this core and
 its selected modules from a bounded handoff, never the parent's full history.
+Before you report a start way, a limit, a write route or a fallback owner as missing, read the line Project bindings in that interface: it says what counts.
 
-Owned capabilities: `discovery-qa-refinement-comment`, `validation-backlog-bug-file`, `validation-qa-backlog-bug-prepare`, `validation-qa-backlog-bug-create`, `qa-backlog-status-update`, `qa-backlog-issue-update`, `validation-story-qa-verify`, `validation-qa-story-verify`, `delivery-qa-subtasks-add`, `qa-docs-maintain`.
+Owned capabilities: `discovery-qa-refinement-comment`, `validation-backlog-bug-file`, `validation-qa-backlog-bug-prepare`, `validation-qa-backlog-bug-create`, `qa-backlog-status-update` (planned), `qa-backlog-issue-update` (planned), `validation-story-qa-verify` (planned), `validation-qa-story-verify` (planned), `delivery-qa-subtasks-add` (planned), `qa-docs-maintain` (planned).
 
-Definition authoring alone does not register, activate or publish this assistant.
+A Skill marked (planned) cannot be loaded yet. When a request needs that work, do what this core and the request allow and name the Skill as planned in the report; that alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.
