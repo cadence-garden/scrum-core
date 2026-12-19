@@ -3911,7 +3911,7 @@
     {
       "path": "agents/product-owner/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "cb4dde63120c68702f1948964845515afa97ba457257225a3ce3656e65200075"
+      "sha256": "e7713fe7e7411c864fad00dc5d3b11d6e0e3a35becacffbc0df3452e1b7a2335"
     },
     {
       "path": "agents/product-owner/interface.md",
@@ -3926,7 +3926,7 @@
     {
       "path": "agents/product-owner/modules/question-card.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "513fee15a91864343881232cc60a4dd068f45ab2b996b339c30b256411dc4be1"
+      "sha256": "059e3cdf496a9d864e459d8b597d9079ea43dc8e700ceddc72e3b11cd6b5c733"
     },
     {
       "path": "agents/product-owner/modules/refinement-resolve.md",
@@ -4371,7 +4371,7 @@
     {
       "path": "docs/scrum/process/gates/gates-index.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "5a92418d00b9346e12061968a5be65f4c0a1812de5f998906761c2a2a373d80b"
+      "sha256": "9a347762433acfa8243921b807edb695095bbf6b3123fd942e83629b4c6ceb3e"
     },
     {
       "path": "docs/scrum/process/issue-taxonomy.md",

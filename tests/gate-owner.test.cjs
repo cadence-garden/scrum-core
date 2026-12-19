@@ -67,5 +67,13 @@ test('no role or Skill text stops a gate that the project has decided otherwise'
 
 test('the rule names the gates a project can decide, and that the others keep theirs', () => {
   const t = section(read(GATES), 'A project can decide this for these gates', '**Always');
-  for (const r of [/G2 Spike approval/, /G3 Promotion plan/, /G4 Refinement accepted/, /G9 QA sign-off/, /not active in the installed version, the gate stays with the person/, /The other gates keep their own rule, also when a decision names them/]) assert.match(t, r);
+  for (const r of [/G2 Spike approval/, /G3 Promotion plan/, /G4 Refinement accepted/, /G9 QA sign-off/, /G2 and G3 are decisions that Product Owner takes itself\. They need no Skill/, /G4 is passed by the Skill `discovery-po-meeting-refinement-resolve`, G9 by `validation-qa-story-verify`/, /not active in the installed version, the gate stays with the person/, /The other gates keep their own rule, also when a decision names them/]) assert.match(t, r);
+});
+
+test('Product Owner gets the rule at every start, and only its own policy gates are always red', () => {
+  const core = read('agents/product-owner/core.md');
+  assert.match(core, /At a gate of the process, [^.]*first read the project's additions and \[Who passes a gate\]\(\.\.\/\.\.\/docs\/scrum\/process\/gates\/gates-index\.md#who-passes-a-gate\)/);
+  assert.ok(fs.existsSync(path.join(root, 'agents/product-owner', '../../docs/scrum/process/gates/gates-index.md')));
+  assert.match(core, /handed that gate to this role, check it and decide; it is then not a red question\. Otherwise a person approves/);
+  assert.doesNotMatch(read('agents/product-owner/modules/question-card.md'), /behind a human approval gate/);
 });
