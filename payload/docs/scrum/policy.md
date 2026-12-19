@@ -18,7 +18,7 @@ Lifecycle phases are Ideation, Discovery, Delivery and Validation
 ([phase definition](process/phases/phase-definition.md)). Each type follows its declared
 path through the [board states](process/status-workflow.md), not every path. [Status permissions](process/agent-status-permissions.md) and
 [completion criteria](platform/definition-of-done.md) constrain transitions.
-Human review/approval gates remain required. Delegated PRs return to the conversational
+Review and approval gates remain required; [their owner passes them](process/gates/gates-index.md#who-passes-a-gate). Delegated PRs return to the conversational
 owning Gardener for an exact-head review comment and owner-performed merge.
 
 ## Task policy
