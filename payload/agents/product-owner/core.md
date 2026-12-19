@@ -33,4 +33,4 @@ Before you report a start way, a limit, a write route or a fallback owner as mis
 
 Owned capabilities: `discovery-po-meeting-refinement-resolve` (planned), `product-owner.coordinate.requested`.
 
-A Skill marked (planned) is refused as a task of its own. When a request needs that work, do what this core and the request allow, with its text as a guide if you have it, and name the Skill as planned in the report; that alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.
+The mark (planned) means that a Skill is not released yet. It stops no work: when a request needs it, do what this core, your module and the request allow, with the text of the Skill as a guide, and name it as planned in the report. The mark alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.

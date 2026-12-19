@@ -51,7 +51,9 @@ G2 and G3 are decisions that Product Owner takes itself. They need no Skill, so 
 hand them over in this version. G4 is passed by the Skill
 `discovery-po-meeting-refinement-resolve`, G9 by `validation-qa-story-verify`. Where that
 Skill is not active in the installed version, the gate stays with the person, and the
-assistant says so when the project decides.
+assistant says so when the project decides. For G4 that is the approval before
+`Delivery / Ready`. The decision on each refined item comes first and stays with Product
+Owner: accept, revise or defer, on the card that Refinement Coordinator sends.
 
 The other gates keep their own rule, also when a decision names them. Where the process asks
 a person there, for example for the plan of a timebox, the start of a parent or a merge, it

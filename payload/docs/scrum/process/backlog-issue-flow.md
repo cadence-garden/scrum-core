@@ -148,7 +148,7 @@ Detailed sub-stages below. **Future skill** column names the Cadence skill to bu
 | 3.4a | Accept refinement | Product Owner | AC finalized, DoR met | `Delivery / Ready` | **Yes — PO confirms** | `discovery-po-meeting-refinement-resolve` |
 | 3.4b | Reject / loop | Product Owner | Follow-up spikes or refinement tasks | `Refinement / Ready` again or a new Spike | **Yes** | TBD — refinement loop doc |
 
-**Human gate 3 (required):** Scrum Team input is captured in **comments** during 3.2; PO (human or Product Owner with explicit confirm) decides 3.4a vs 3.4b.
+**Human gate 3 (required):** Scrum Team input is captured in **comments** during 3.2; PO (human or Product Owner with explicit confirm) decides 3.4a vs 3.4b. Product Owner first decides accept, revise or defer on the card that Refinement Coordinator sends; the approval before `Delivery / Ready` follows [gate G4](gates/gates-index.md#who-passes-a-gate).
 
 **Refinement:** the [Refine Backlog](../../../skills/flows/refine-backlog/SKILL.md) Flow owns the refinement loop.
 

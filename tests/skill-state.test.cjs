@@ -47,14 +47,16 @@ test('every Skill that a core names can be loaded by its role, or the core calls
   assert.ok(named >= 60, `named ${named}`);
 });
 
-test('a planned decision Skill does not end a refinement: Product Owner decides directly', () => {
+test('a planned decision Skill does not end a refinement: one way to Product Owner in every text', () => {
   const read = p => fs.readFileSync(path.join(root, 'payload', p), 'utf8').replace(/\s+/g, ' ');
   for (const p of ['skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md', 'skills/flows/refine-backlog/SKILL.md']) {
-    assert.match(read(p), /is planned, do not start it\. .*`product-owner\.coordinate\.requested` .*Product Owner decides directly, and the item goes on with that decision\. Only an item without a decision stays `incomplete`/, p);
+    assert.match(read(p), /is planned, do not start that Skill\. .*on its own card `po-refinement-resolution-card` .*operation `product-owner\.coordinate\.requested` .*Product Owner decides, and the item goes on with that decision\. Only an item without a decision stays `incomplete`/, p);
   }
-  assert.match(read('agents/refinement-coordinator/modules/refine.md'), /While the Skill it names is planned, send `product-owner\.coordinate\.requested` with your recommendation instead/);
-  assert.match(read('agents/product-owner/modules/coordinate.md'), /accept, revise or defer each item of a complete refinement set/);
-  assert.match(read('skills/product-owner/discovery-po-meeting-refinement-resolve/SKILL.md'), /sends recommendations that the Product Owner decides on directly/);
+  // Who sends, on which card, who decides: each text alone leads to the same place.
+  for (const p of ['agents/refinement-coordinator/modules/refine.md', 'agents/product-owner/interface.md', 'skills/product-owner/discovery-po-meeting-refinement-resolve/SKILL.md', 'skills/product-owner/discovery-po-meeting-refinement-resolve/ticket.md']) assert.match(read(p), /planned.*`product-owner\.coordinate\.requested`|`product-owner\.coordinate\.requested`.*planned/, p);
+  assert.match(read('agents/product-owner/modules/coordinate.md'), /accept, revise or defer each complete refinement set that arrives on `po-refinement-resolution-card`/);
+  for (const p of ['agents/product-owner/interface.md', 'skills/product-owner/discovery-po-meeting-refinement-resolve/SKILL.md', 'skills/product-owner/discovery-po-meeting-refinement-resolve/ticket.md']) assert.doesNotMatch(read(p), /planned \/ not active/, p);
+  for (const p of ['docs/scrum/process/gates/gates-index.md', 'docs/scrum/process/backlog-issue-flow.md']) assert.match(read(p), /accept, revise or defer,? on the card that Refinement Coordinator sends/, p);
 });
 
 test('a core that marks a Skill as planned says what that means, and nothing untrue', () => {
@@ -66,7 +68,7 @@ test('a core that marks a Skill as planned says what that means, and nothing unt
     assert.doesNotMatch(t, /cannot be loaded/, role);
     if (!/^Owned capabilities:.*\(planned\)/m.test(t)) continue;
     marked += 1;
-    assert.match(t, /is refused as a task of its own\. .*with its text as a guide if you have it/, role);
+    assert.match(t, /means that a Skill is not released yet\. It stops no work: .*with the text of the Skill as a guide/, role);
   }
   assert.ok(marked >= 17, `marked ${marked}`);
 });
