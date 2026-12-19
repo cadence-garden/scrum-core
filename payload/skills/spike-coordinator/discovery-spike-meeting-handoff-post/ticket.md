@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Spike Coordinator
 
-The card a caller fills to get a Spike's Investigation Objectives posted and the Spike linked from its source Notes. Attach the Spike and the source Notes and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to get a Spike's Investigation Objectives posted and the Spike linked from its source Notes. Attach the Spike and the source Notes and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

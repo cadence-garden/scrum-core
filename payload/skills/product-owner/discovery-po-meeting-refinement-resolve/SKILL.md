@@ -8,9 +8,9 @@ Owner: Product Owner
 # Refinement resolution
 
 **Status: planned.** This file is the contract kept for activation. Until it is
-activated, the owner returns any ticket naming it as `planned / not active`, and the
-Refinement Coordinator
-sends recommendations that the Product Owner decides on directly.
+activated, nobody starts it: the Refinement Coordinator
+sends recommendations that the Product Owner decides on directly. They arrive on the
+[ticket](ticket.md) of this Skill with the operation `product-owner.coordinate.requested`.
 
 ## Purpose
 

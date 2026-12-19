@@ -15,7 +15,7 @@ A Spike ends with an accepted lead PO Resolution and a human-approved action pla
 
 It starts at an accepted Resolution. It never reopens findings, never runs research, never ranks, selects an iteration or reorders unrelated items, and never delivers, merges or releases. Investigation and the Resolution belong to Refine Spikes and the lead PO.
 
-**Executor.** Backlog Curator. Product Owner keeps Resolution acceptance; the human gate covers the actual plan at its exact revision.
+**Executor.** Backlog Curator. Product Owner keeps Resolution acceptance; the human gate covers the actual plan at its exact revision. A person gives the human approval, unless the project has recorded otherwise for this gate; then Product Owner approves the plan at its exact revision ([Who passes a gate](../../../docs/scrum/process/gates/gates-index.md#who-passes-a-gate)).
 
 ## Who calls it
 

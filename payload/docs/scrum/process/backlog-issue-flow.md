@@ -16,7 +16,7 @@ instance:
 
 End-to-end path for a product idea from **ideation** through **validation** (`Delivery / Done` or `Delivery / Ready`). Organized as **seven operational stages** nested inside [four product phases](phases/phase-definition.md).
 
-**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances.
+**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances, unless the project has [decided otherwise for a gate](gates/gates-index.md#who-passes-a-gate).
 
 ## Product phases ↔ stages
 
@@ -148,7 +148,7 @@ Detailed sub-stages below. **Future skill** column names the Cadence skill to bu
 | 3.4a | Accept refinement | Product Owner | AC finalized, DoR met | `Delivery / Ready` | **Yes — PO confirms** | `discovery-po-meeting-refinement-resolve` |
 | 3.4b | Reject / loop | Product Owner | Follow-up spikes or refinement tasks | `Refinement / Ready` again or a new Spike | **Yes** | TBD — refinement loop doc |
 
-**Human gate 3 (required):** Scrum Team input is captured in **comments** during 3.2; PO (human or Product Owner with explicit confirm) decides 3.4a vs 3.4b.
+**Human gate 3 (required):** Scrum Team input is captured in **comments** during 3.2; PO (human or Product Owner with explicit confirm) decides 3.4a vs 3.4b. Product Owner first decides accept, revise or defer on the card that Refinement Coordinator sends; the approval before `Delivery / Ready` follows [gate G4](gates/gates-index.md#who-passes-a-gate).
 
 **Refinement:** the [Refine Backlog](../../../skills/flows/refine-backlog/SKILL.md) Flow owns the refinement loop.
 
@@ -212,6 +212,9 @@ continuous issue queue) and the status or field that records admission.
 ---
 
 ## Human review gates summary
+
+[Who passes a gate](gates/gates-index.md#who-passes-a-gate) says how a project decides otherwise for a gate, and which
+checks always apply.
 
 | Gate | Stage | Required? | Who approves | Blocks |
 |------|-------|-----------|--------------|--------|

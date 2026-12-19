@@ -4,8 +4,9 @@ Skill: [SKILL.md](SKILL.md) · Receiver: Product Owner
 
 Contract pair `discovery-po-meeting-refinement-resolve.input.v1` /
 `discovery-po-meeting-refinement-resolve.output.v1`. The Skill owns this contract;
-each caller owns the preset it fills. A definition only: the Skill is planned, so a
-filled ticket is returned as `planned / not active` until activation.
+each caller owns the preset it fills. The Skill is planned. Until it is activated, the
+ticket carries the operation `product-owner.coordinate.requested` and a recommendation,
+and Product Owner decides directly.
 
 ## Readable request · caller fills
 
