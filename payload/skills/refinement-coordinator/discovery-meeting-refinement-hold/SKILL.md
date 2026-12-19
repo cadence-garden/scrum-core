@@ -29,8 +29,8 @@ Coordinator. A card with a required field missing comes back unexecuted, naming 
 field.
 
 **Required fields:** `issue_set` (one to five issues) · `process_profile`
-· `return_destination` · `provenance` · `requested_scope` · `acceptance_sources`
-· `contribution_bindings`.
+· `return_destination` · `provenance` · `requested_scope` · `acceptance_sources`.
+**Optional:** `contribution_bindings`; the card says what holds when it is left out.
 
 ## Invocation cases
 
@@ -80,9 +80,9 @@ The Coordinator receives the filled card, checks it and runs these steps.
    Verify criteria, dependencies, the estimate or the decomposition, and sort open
    questions and readiness. Contributions stay comment-only.
 5. **Publish and return.** Prepare every allowed change locally, have Publisher apply
-   it and read it back. Per issue: once its decision is recorded and verified it moves
+   it and read it back. Per issue: once an accept is recorded and verified it moves
    to `Refinement / Done` (ticket-contract pair items: Status `Done` only). An issue
-   held by a missing answer, a `revise` decision or an open question stays in
+   held by a missing answer, a `revise` or `defer` decision or an open question stays in
    `Refinement / In Progress` with the pending contributor or its question cards
    named (see *Open questions at a hold*). This Skill writes no Attention. There is
    no move of the whole set at once. Return the output ticket to the caller.
@@ -120,6 +120,8 @@ marks an item for the person, through Publisher.
 | Architect review | Architect | `refine-arch-review-v1` | **Disabled**: never invited |
 | Question still open at a hold | Product Owner · Product Owner · Question card | `po-question-card-v1` (question card); the card callback resumes the hold once | 5 |
 | Writes: comments (a questions comment only under `questions_comment: render`), Story Points, `Refinement / In Progress` and `Refinement / Done` | Publisher | [Patterns 13 · Write through the Publisher](https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md); the Coordinator composes, Publisher writes and returns the receipt | 1 and 5, with the transition check and a current-status guard |
+
+While `discovery-po-meeting-refinement-resolve` is planned, do not start that Skill. The contribution round runs in full. Each complete set goes to Product Owner on its own card `po-refinement-resolution-card` (preset `refine-po-resolution-v1`), with the operation `product-owner.coordinate.requested` and your recommendation to accept, revise or defer. Product Owner decides, and the item goes on with that decision. Only an item without a decision stays `incomplete`; the return names what is missing. Gate G4, the approval before `Delivery / Ready`, keeps its approver.
 
 No row lets the Coordinator run another owner's Skill. Each contributor is reached
 through its owner with that owner's own card.
@@ -206,5 +208,4 @@ or binding is reported, never filled with invented coverage.
 | Batch | One to five issues per call, as delivered; callers never raise the limit |
 | Order | Dev → QA → completeness check → Product Owner; Architect disabled |
 | Scope and budget | From the ticket: finite bounds, allowed effects, attempts and fallback owner |
-| Readiness | Authored candidate; runtime dispatch and the Publisher binding are not yet verified |
 

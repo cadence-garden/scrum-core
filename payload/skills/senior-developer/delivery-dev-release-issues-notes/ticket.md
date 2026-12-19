@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to have every in-scope issue shipped in one release receive a "Released in <tag>" comment and Attention 🟡, with a run summary back. Send the filled card with the release (repository and tag or URL) to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor and dispatch bindings must be verified before a real run.
+The card a caller fills to have every in-scope issue shipped in one release receive a "Released in <tag>" comment and Attention 🟡, with a run summary back. Send the filled card with the release (repository and tag or URL) to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

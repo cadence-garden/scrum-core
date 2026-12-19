@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to have admitted delivery items taken to verified PRs marked Ready for review. Send the filled card with the items to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor and dispatch bindings must be verified before a real run.
+The card a caller fills to have admitted delivery items taken to verified PRs marked Ready for review. Send the filled card with the items to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

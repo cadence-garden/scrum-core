@@ -73,5 +73,4 @@ flowchart TD
 | compute | judgment |
 | Batch | One request per card |
 | Budget | From the ticket: finite bounds, attempt cap, fallback owner |
-| Readiness | Authored contract; the native Senior Developer binding is unverified and this revision has no evaluation |
 
