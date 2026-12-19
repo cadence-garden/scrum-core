@@ -45,6 +45,9 @@ A project can decide this for these gates:
 | G4 Refinement accepted | Refinement Coordinator with the team | Product Owner, against the team's comments |
 | G9 QA sign-off | Senior Developer | QA, on the evidence of the test plan |
 
+Where the Skill that checks a gate is not active in the installed version, the gate stays
+with the person, and the assistant says so when the project decides.
+
 The other gates keep their own rule, also when a decision names them. Where the process asks
 a person there, for example for the plan of a timebox, the start of a parent or a merge, it
 still does; the assistant says so when a project wants to hand over such a gate.

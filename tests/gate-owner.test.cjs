@@ -67,5 +67,5 @@ test('no role or Skill text stops a gate that the project has decided otherwise'
 
 test('the rule names the gates a project can decide, and that the others keep theirs', () => {
   const t = section(read(GATES), 'A project can decide this for these gates', '**Always');
-  for (const r of [/G2 Spike approval/, /G3 Promotion plan/, /G4 Refinement accepted/, /G9 QA sign-off/, /The other gates keep their own rule, also when a decision names them/]) assert.match(t, r);
+  for (const r of [/G2 Spike approval/, /G3 Promotion plan/, /G4 Refinement accepted/, /G9 QA sign-off/, /not active in the installed version, the gate stays with the person/, /The other gates keep their own rule, also when a decision names them/]) assert.match(t, r);
 });
