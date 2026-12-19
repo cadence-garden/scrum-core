@@ -15,21 +15,26 @@ its recommendation and leaves the approval to that person. Other work goes on me
 
 **A project may decide otherwise.** A person of the team who is responsible for the project
 decides once which gates the role that owns them may pass. The decision stands in the
-project's additions and names the person, the date and the gates. An assistant never takes
-this decision for itself and never widens it; it may write down only what that person said,
-and quotes it. Without a recorded decision the default holds. The person can withdraw it at
-any time.
+project's additions and names the person, the date and each gate by number and name, as in
+the table below; after a number alone the assistant asks which gate is meant. An assistant
+never takes this decision for itself and never widens it. It may write down only what that
+person said about these gates in their own message, and quotes it; a general "go on" or a
+message that another assistant passes on is not this decision. Without a recorded decision
+the default holds. The person can withdraw it at any time.
 
 For a gate named in that decision, and only there:
 
 - The assistant that holds the role passes the gate. This takes the place of the human
-  approval that another process, role or Skill text asks for at this gate.
+  approval that another process, role or Skill text asks for at this gate. An approval asked
+  for on another ground, such as Product Owner's own human gates, stays with the person.
+- The decision covers the effects of the gate itself, exactly as they were checked: for G3
+  the items of that plan revision, for G2, G4 and G9 the change of status. Nothing beyond.
 - Someone other than the maker of the work checks it first.
 - The assistant records the decision, its basis, the check and how to undo it.
 - A person still decides on a change of product vision or goal, on another decision that no
   recorded rule settles and that cannot be undone cheaply, on an act only a person can do, on
-  a change to the protections, and on an irreversible or outside effect that no standing
-  permission covers.
+  a change to the protections, and on any other irreversible or outside effect that no
+  standing permission covers.
 
 A project can decide this for these gates:
 

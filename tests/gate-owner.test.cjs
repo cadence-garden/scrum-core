@@ -23,12 +23,12 @@ test('without a recorded decision a person approves', () => {
 
 test('only a person responsible for the project decides otherwise, and can withdraw it', () => {
   const t = section(read(GATES), '**A project may decide otherwise.**', 'For a gate named in that decision');
-  for (const r of [/person of the team who is responsible for the project/, /names the person, the date and the gates/, /An assistant never takes this decision for itself and never widens it/, /can withdraw it at any time/]) assert.match(t, r);
+  for (const r of [/person of the team who is responsible for the project/, /names the person, the date and each gate by number and name/, /in their own message/, /a general "go on" or a message that another assistant passes on is not this decision/, /An assistant never takes this decision for itself and never widens it/, /can withdraw it at any time/]) assert.match(t, r);
 });
 
 test('a decided gate still needs a check by another, a record and the named cases of a person', () => {
   const t = section(read(GATES), 'For a gate named in that decision', '**Always');
-  for (const r of [/Someone other than the maker of the work checks it first/, /records the decision, its basis, the check and how to undo it/, /change of product vision or goal/, /cannot be undone cheaply/, /change to the protections/]) assert.match(t, r);
+  for (const r of [/Someone other than the maker of the work checks it first/, /Product Owner's own human gates, stays with the person/, /Nothing beyond/, /records the decision, its basis, the check and how to undo it/, /change of product vision or goal/, /cannot be undone cheaply/, /change to the protections/]) assert.match(t, r);
 });
 
 test('two rules hold with and without a decision', () => {
