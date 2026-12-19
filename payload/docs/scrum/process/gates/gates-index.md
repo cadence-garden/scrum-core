@@ -7,7 +7,22 @@
 
 Exit criteria per workflow transition. Work does not advance until DOD is met or PO documents an exception.
 
-## Human approval gates (by product phase)
+## Who passes a gate
+
+A gate is passed by the role that owns it, on recorded evidence. An assistant that holds
+the role passes it itself and records the decision, its basis and how to undo it. "Human
+gate" in the phase and stage documents names the gate, not a person who must be asked.
+
+A person is asked only when the decision is one of these, through the Gardener and once:
+a change of product vision or goal, or another decision that no recorded rule settles and
+that cannot be undone cheaply; an act only a person can do; an irreversible or outside
+effect that no standing permission covers; a change to the protections. Other work goes on
+meanwhile. A person may always review, change or stop a decision.
+
+A merge or a release passes on its checks and an independent review when a standing
+permission covers it; otherwise the person who owns the repository decides.
+
+## Approval gates (by product phase)
 
 | Phase | Gate | Blocks | Approver |
 |-------|------|--------|----------|
@@ -16,7 +31,7 @@ Exit criteria per workflow transition. Work does not advance until DOD is met or
 | Delivery | G5–G8 | Delivery admission → QA handoff | Team / Dev / Reviewer |
 | Validation | G9 | `Delivery / Done` | QA |
 
-## Human approval gates (detailed)
+## Approval gates (detailed)
 
 | Gate | Phase | Blocks | Approver |
 |------|-------|--------|----------|

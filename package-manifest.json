@@ -4356,7 +4356,7 @@
     {
       "path": "docs/scrum/policy.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "446a1bba3d78ebfdb92a1e5a7f679095698a1dc4c01afe24d077cf3f893d8d19"
+      "sha256": "cd3a26ce28b0130a1f3aec430c8a8a91d68f54abe4d29d5c5d84ed54598b43b9"
     },
     {
       "path": "docs/scrum/process/agent-status-permissions.md",
@@ -4366,12 +4366,12 @@
     {
       "path": "docs/scrum/process/backlog-issue-flow.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "97970c1d832d213c865a7bd7b4d66dc2cfe568d79d70ecf9e0702a26eea5232a"
+      "sha256": "fca0c7248765c4885d38c281e8360850bcd42c812a7f47946c2c61966820a1f1"
     },
     {
       "path": "docs/scrum/process/gates/gates-index.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "838b65efffc5191501af60eda6bd9e899d6eb61838f8113e6a4caae0f10fd9e6"
+      "sha256": "2984e65cf0939d34e06ce50f1af34f0989ad043b099eda208a818c2da1e8c9f0"
     },
     {
       "path": "docs/scrum/process/issue-taxonomy.md",
@@ -4406,7 +4406,7 @@
     {
       "path": "docs/scrum/process/phases/discovery.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "094f797bf9622623e6cc78fffb4892f1725e9ef7f54f3b883c59b60db1b83686"
+      "sha256": "29b6eb342f4867a94ce11537c5a6ca130a04154d45a799a8b98108fdffe1ba9a"
     },
     {
       "path": "docs/scrum/process/phases/ideation.md",
@@ -4441,7 +4441,7 @@
     {
       "path": "docs/scrum/tasks/engineering.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "4831081357652f00f1d9486c93f67b75c2664de3cbd22a0a4ed4ed92eba3a6ed"
+      "sha256": "19f814549747d3d8dac4551cc032d74250e11c6adde29f3f07c5e12ddd19bae8"
     },
     {
       "path": "docs/scrum/tasks/refinement.md",
