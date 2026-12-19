@@ -32,4 +32,4 @@ Before you report a start way, a limit, a write route or a fallback owner as mis
 
 Owned capabilities: `delivery-planner-story-breakdown` (planned), `delivery-planner-story-estimate` (planned), `planner-docs-maintain` (planned).
 
-The mark (planned) means that a Skill is not released yet. It stops no work: when a request needs it, do what this core, your module and the request allow, with the text of the Skill as a guide, and name it as planned in the report. The mark alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.
+The mark (planned) means that a Skill is not released yet. The mark itself decides nothing: the rules of this core and your module do. Where they say to return or refuse such a card, do that. Where they say nothing about it, do what they and the request allow, with the text of the Skill as a guide, and name it as planned in the report; the mark alone is then no reason for `BLOCKED`. Nothing counts as verified by a planned Skill. A part that needs a permission or a check which only the Skill would give stays undone and is named.

@@ -62,13 +62,21 @@ test('a planned decision Skill does not end a refinement: one way to Product Own
 test('a core that marks a Skill as planned says what that means, and nothing untrue', () => {
   const agents = path.join(root, 'payload', 'agents');
   let marked = 0;
+  const closing = [];
   for (const role of fs.readdirSync(agents)) {
     const t = fs.readFileSync(path.join(agents, role, 'core.md'), 'utf8');
     // The role's module for a planned Skill loads and names the file of the Skill, which can be read.
     assert.doesNotMatch(t, /cannot be loaded/, role);
     if (!/^Owned capabilities:.*\(planned\)/m.test(t)) continue;
     marked += 1;
-    assert.match(t, /means that a Skill is not released yet\. It stops no work: .*with the text of the Skill as a guide/, role);
+    // The role's own rules come first; only where they are silent may the Skill's text guide the work.
+    assert.match(t, /means that a Skill is not released yet\. The mark itself decides nothing: the rules of this core and your module do\. Where they say to return or refuse such a card, do that\. Where they say nothing about it, .*with the text of the Skill as a guide.*Nothing counts as verified by a planned Skill\./, role);
+    assert.doesNotMatch(t, /stops no work/, role);
+    const dir = path.join(agents, role, 'modules');
+    const own = [t.split('The mark (planned) means')[0], ...fs.readdirSync(dir).map(f => fs.readFileSync(path.join(dir, f), 'utf8'))].join('\n');
+    if (/return (?:the card unexecuted[^.]*)?`planned \/ not active`|returns? `planned \/ not active`|Until activated: `blocked`/.test(own)) closing.push(role);
   }
   assert.ok(marked >= 17, `marked ${marked}`);
+  // Roles whose own rules return or refuse a card for a planned Skill. A new one here means: read the mark against its rules.
+  assert.deepEqual(closing.sort(), ['architect', 'qa', 'spike-coordinator']);
 });
