@@ -74,6 +74,6 @@ test('Product Owner gets the rule at every start, and only its own policy gates 
   const core = read('agents/product-owner/core.md');
   assert.match(core, /At a gate of the process, [^.]*first read the project's additions and \[Who passes a gate\]\(\.\.\/\.\.\/docs\/scrum\/process\/gates\/gates-index\.md#who-passes-a-gate\)/);
   assert.ok(fs.existsSync(path.join(root, 'agents/product-owner', '../../docs/scrum/process/gates/gates-index.md')));
-  assert.match(core, /handed that gate to this role, check it and decide; it is then not a red question\. Otherwise a person approves/);
+  assert.match(core, /handed that gate to this role, check it and decide; it is then not a red question\. Otherwise the default there holds; a person's approval goes through the Gardener/);
   assert.doesNotMatch(read('agents/product-owner/modules/question-card.md'), /behind a human approval gate/);
 });

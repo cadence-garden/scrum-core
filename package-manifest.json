@@ -3911,7 +3911,7 @@
     {
       "path": "agents/product-owner/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "e7713fe7e7411c864fad00dc5d3b11d6e0e3a35becacffbc0df3452e1b7a2335"
+      "sha256": "3b945dc668f33dc7f153334e1f8ec574183cf417540bd5546ba86b249c56bf38"
     },
     {
       "path": "agents/product-owner/interface.md",
