@@ -2709,7 +2709,7 @@
       "id": "discovery-po-meeting-refinement-resolve",
       "description": "Product Owner decides accept, revise or defer for one refined item once every expected contributor has given an explicit disposition, and composes the resolution for Publisher. Planned; not active.",
       "actor": "product-owner",
-      "status": "active",
+      "status": "planned",
       "public": false,
       "entry": "skills/product-owner/discovery-po-meeting-refinement-resolve/SKILL.md",
       "context": [],
