@@ -26,9 +26,10 @@ gate" in the phase and stage documents names the gate, not a person who must be 
 A person is asked only when the decision is one of these, through the Gardener and once:
 a change of product vision or goal, or another decision that no recorded rule settles and
 that cannot be undone cheaply; an act only a person can do; an irreversible or outside
-effect that no standing permission covers; a change to the protections. Deleting without
-a backup, sending, publishing and paying are always irreversible, and in doubt so is any
-step. Other work goes on meanwhile. A person may always review, change or stop a decision.
+effect that no standing permission covers; a change to the protections. Always
+irreversible: deleting without a backup, sending messages to other people, publishing or
+releasing, paying, accepting terms, rewriting shared history, changing access or security,
+exposing personal data. In doubt, a step counts as irreversible. Other work goes on meanwhile. A person may always review, change or stop a decision.
 
 A merge or a release passes on its checks and an independent review when a standing
 permission covers it; otherwise the person who owns the repository decides.

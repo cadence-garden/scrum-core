@@ -4366,12 +4366,12 @@
     {
       "path": "docs/scrum/process/backlog-issue-flow.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "fca0c7248765c4885d38c281e8360850bcd42c812a7f47946c2c61966820a1f1"
+      "sha256": "ac3d5c09aec4990cc84e2bc57e002920df00ba375bd739bb5339b3c5f376a690"
     },
     {
       "path": "docs/scrum/process/gates/gates-index.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "9ab7cbe6d2b19839b36ad35926f4c2eacd3e824025708d712a755cb6bf65ed99"
+      "sha256": "9ee45248749d64285a6aada83ed51cd829f85d91d15d423eef7e8faabeb23321"
     },
     {
       "path": "docs/scrum/process/issue-taxonomy.md",

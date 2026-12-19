@@ -16,7 +16,7 @@ instance:
 
 End-to-end path for a product idea from **ideation** through **validation** (`Delivery / Done` or `Delivery / Ready`). Organized as **seven operational stages** nested inside [four product phases](phases/phase-definition.md).
 
-**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances.
+**Principle:** Agents produce artifacts asynchronously; **the role that owns a gate approves** before status advances.
 
 ## Product phases ↔ stages
 
