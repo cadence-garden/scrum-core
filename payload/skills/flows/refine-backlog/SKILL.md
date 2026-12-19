@@ -113,7 +113,7 @@ An item with any missing disposition stays in refinement as `incomplete`, with t
 
 - **Duplicate delivery or retry.** Reconcile against the saved operation and result; reuse the request identity. A receipt acknowledgement is not completion.
 - **Missing context or unverified dispatch binding.** Block only the affected dispatch and report the gap; do not simulate.
-- **Resolution Skill planned.** While `discovery-po-meeting-refinement-resolve` is planned, do not start it. The contribution round runs in full; each item then stays `incomplete` with its contributions saved, and the return names the decision that Product Owner or the responsible person still has to make.
+- **Resolution Skill planned.** While `discovery-po-meeting-refinement-resolve` is planned, do not start it. The contribution round runs in full. For each item with a complete set, send Product Owner the request `product-owner.coordinate.requested` with all contributions and your recommendation to accept, revise or defer. Product Owner decides directly, and the item goes on with that decision. Only an item without a decision stays `incomplete`; the return names the decision that is missing. Gate G4 for the move to `Delivery / Ready` keeps its approver.
 - **Invalid item.** The Skill returns it untouched as `invalid_input:<reason>`; release the claim.
 - **Partial result.** Keep claims and checkpoint; the next trigger re-reads the board and continues without repeating posted contributions.
 - **Cancellation.** Stop before the next dispatch; keep what was posted and record the stop point.

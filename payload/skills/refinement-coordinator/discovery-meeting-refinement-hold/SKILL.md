@@ -121,7 +121,7 @@ marks an item for the person, through Publisher.
 | Question still open at a hold | Product Owner · Product Owner · Question card | `po-question-card-v1` (question card); the card callback resumes the hold once | 5 |
 | Writes: comments (a questions comment only under `questions_comment: render`), Story Points, `Refinement / In Progress` and `Refinement / Done` | Publisher | [Patterns 13 · Write through the Publisher](https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md); the Coordinator composes, Publisher writes and returns the receipt | 1 and 5, with the transition check and a current-status guard |
 
-While `discovery-po-meeting-refinement-resolve` is planned, do not start it. The contribution round runs in full; each item then stays `incomplete` with its contributions saved, and the return names the decision that Product Owner or the responsible person still has to make.
+While `discovery-po-meeting-refinement-resolve` is planned, do not start it. The contribution round runs in full. For each item with a complete set, send Product Owner the request `product-owner.coordinate.requested` with all contributions and your recommendation to accept, revise or defer. Product Owner decides directly, and the item goes on with that decision. Only an item without a decision stays `incomplete`; the return names the decision that is missing. Gate G4 for the move to `Delivery / Ready` keeps its approver.
 
 No row lets the Coordinator run another owner's Skill. Each contributor is reached
 through its owner with that owner's own card.

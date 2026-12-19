@@ -31,4 +31,4 @@ Before you report a start way, a limit, a write route or a fallback owner as mis
 
 Owned capabilities: `discovery-qa-refinement-comment`, `validation-backlog-bug-file`, `validation-qa-backlog-bug-prepare`, `validation-qa-backlog-bug-create`, `qa-backlog-status-update` (planned), `qa-backlog-issue-update` (planned), `validation-story-qa-verify` (planned), `validation-qa-story-verify` (planned), `delivery-qa-subtasks-add` (planned), `qa-docs-maintain` (planned).
 
-A Skill marked (planned) cannot be loaded yet. When a request needs that work, do what this core and the request allow and name the Skill as planned in the report; that alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.
+A Skill marked (planned) is refused as a task of its own. When a request needs that work, do what this core and the request allow, with its text as a guide if you have it, and name the Skill as planned in the report; that alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.

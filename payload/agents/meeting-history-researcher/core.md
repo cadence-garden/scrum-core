@@ -30,4 +30,4 @@ Before you report a start way, a limit, a write route or a fallback owner as mis
 
 Owned capabilities: `discovery-po-spike-history-research` (planned), `discovery-po-meeting-history-research`, `discovery-po-meeting-prepare-history-research` (planned).
 
-A Skill marked (planned) cannot be loaded yet. When a request needs that work, do what this core and the request allow and name the Skill as planned in the report; that alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.
+A Skill marked (planned) is refused as a task of its own. When a request needs that work, do what this core and the request allow, with its text as a guide if you have it, and name the Skill as planned in the report; that alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.
