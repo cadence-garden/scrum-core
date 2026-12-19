@@ -28,6 +28,6 @@ their dependent action. Keep detailed procedures in modules/, never inline here.
 The parent reads [delegate interface](interface.md). The child reads this core and
 its selected modules from a bounded handoff, never the parent's full history.
 
-Owned capabilities: `discovery-spike-backlog-spike-create`, `discovery-spike-backlog-body-shape`, `discovery-spike-meeting-handoff-post`, `discovery-backlog-spike-refinement`, `discovery-spike-backlog-spike-investigate`, `spike-docs-maintain`, `spike-coordinator.shape.requested`, `spike-coordinator.investigate.requested`.
+Owned capabilities: `discovery-spike-backlog-spike-create`, `discovery-spike-backlog-body-shape`, `discovery-spike-meeting-handoff-post`, `discovery-backlog-spike-refinement`, `discovery-spike-backlog-spike-investigate` (planned), `spike-docs-maintain` (planned), `spike-coordinator.shape.requested`, `spike-coordinator.investigate.requested`.
 
-Definition authoring alone does not register, activate or publish this assistant.
+A Skill marked (planned) cannot be loaded yet. When a request needs that work, do what this core and the request allow and name the Skill as planned in the report; that alone is no reason for `BLOCKED`. A part that needs a permission or a check which only the Skill would give stays undone and is named.

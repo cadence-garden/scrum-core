@@ -29,8 +29,8 @@ Coordinator. A card with a required field missing comes back unexecuted, naming 
 field.
 
 **Required fields:** `issue_set` (one to five issues) · `process_profile`
-· `return_destination` · `provenance` · `requested_scope` · `acceptance_sources`
-· `contribution_bindings`.
+· `return_destination` · `provenance` · `requested_scope` · `acceptance_sources`.
+**Optional:** `contribution_bindings`; the card says what holds when it is left out.
 
 ## Invocation cases
 

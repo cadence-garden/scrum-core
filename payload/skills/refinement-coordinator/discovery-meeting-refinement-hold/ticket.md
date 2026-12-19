@@ -5,7 +5,7 @@ Skill: [discovery-meeting-refinement-hold](SKILL.md) · Owner: Refinement Coordi
 The card for the [Refinement Skill](SKILL.md). The caller fills it, attaches the
 issues to refine and sends both to the
 [Refinement Coordinator](../../../agents/refinement-coordinator/core.md). The Skill owns
-this template; each caller owns its preset. This is a definition, not a live binding.
+this template; each caller owns its preset.
 
 ## Readable request · caller fills
 
@@ -53,7 +53,7 @@ the structured fields disagree, acceptance waits until they are reconciled.
 | `issue_snapshots` | Optional: current fields, bodies and comments; otherwise the Skill reads them |
 | `requested_scope` | Required: outcome or questions, allowed contributions and publication targets |
 | `acceptance_sources` | Required: product outcome and available criteria; for a definition item (Skill, Flow, Assistant, ticket, Doc) the governing standard and its exemplar |
-| `contribution_bindings` | Required: Dev, QA and Product Owner routes with allowed effects; Architect disabled in refinement |
+| `contribution_bindings` | Optional. Who contributes and what each may do; a filled field holds exactly as written. Left out: Senior Developer, QA and Product Owner contribute, each through its own card. The default gives no approval and no write, and it never includes the Architect |
 | `checkpoint_ref` | An existing checkpoint, or null for a new request |
 | `qa_plan_context` | Existing plan and revision, or null with the reason |
 

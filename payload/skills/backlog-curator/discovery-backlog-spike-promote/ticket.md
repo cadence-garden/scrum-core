@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Backlog Curator
 
-The card a caller fills to have one Spike's accepted Resolution carried into the backlog. Attach the source Spike with its accepted Resolution and approved action plan and send it to Backlog Curator. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to have one Spike's accepted Resolution carried into the backlog. Attach the source Spike with its accepted Resolution and approved action plan and send it to Backlog Curator. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

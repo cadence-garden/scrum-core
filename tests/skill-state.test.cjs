@@ -27,3 +27,22 @@ test('the Skills that pass G4 and G9 are not active, as the rule on gates expect
     assert.ok(says(c), id);
   }
 });
+
+test('every Skill that a core names can be loaded by its role, or the core calls it planned', () => {
+  const list = new Map(capabilities.map(c => [c.id, c]));
+  const agents = path.join(root, 'payload', 'agents');
+  let named = 0;
+  for (const role of fs.readdirSync(agents)) {
+    const lines = fs.readFileSync(path.join(agents, role, 'core.md'), 'utf8').split(/\r?\n/);
+    const line = lines.find(l => l.startsWith('Owned capabilities:')) || '';
+    for (const [, id, mark] of line.matchAll(/`([^`]+)`( \(planned\))?/g)) {
+      const c = list.get(id);
+      // An operation such as `product-owner.coordinate.requested` is no Skill.
+      if (!c) { assert.match(id, /^[a-z-]+\.[a-z.-]+$/, `${role}: ${id}`); continue; }
+      named += 1;
+      assert.strictEqual(c.actor, role, id);
+      assert.strictEqual(mark ? 'planned' : 'active', c.status, `${role}: ${id}`);
+    }
+  }
+  assert.ok(named >= 60, `named ${named}`);
+});

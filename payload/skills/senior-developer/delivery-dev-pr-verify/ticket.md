@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card Senior Developer fills, while running a delivery Skill, to have one exact local revision verified against its full Test Plan before publication. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor and dispatch bindings must be verified before a real run.
+The card Senior Developer fills, while running a delivery Skill, to have one exact local revision verified against its full Test Plan before publication. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

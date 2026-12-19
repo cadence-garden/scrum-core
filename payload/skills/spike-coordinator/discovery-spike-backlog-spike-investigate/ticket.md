@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Spike Coordinator
 
-The card a caller fills to have one approved Spike's question framed and its technical investigation handed to Dev (Senior Developer, `refinement-spike` case). Attach the Spike with its Investigation Objectives comment and send it to Spike Coordinator. **Planned / not active:** direct requests only; routine investigation runs. **Definition only:** no runtime dispatch, schedule or activation.
+The card a caller fills to have one approved Spike's question framed and its technical investigation handed to Dev (Senior Developer, `refinement-spike` case). Attach the Spike with its Investigation Objectives comment and send it to Spike Coordinator. **Planned / not active:** direct requests only; routine investigation runs.
 
 ## Request · caller fills (readable part)
 

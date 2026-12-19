@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to learn, per file being edited, which token system governs it and which tokens to use, with unsafe moves flagged and missing tokens returned as proposals. Send the filled card with the file list and the visual property involved to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor and dispatch bindings must be verified before a real run.
+The card a caller fills to learn, per file being edited, which token system governs it and which tokens to use, with unsafe moves flagged and missing tokens returned as proposals. Send the filled card with the file list and the visual property involved to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

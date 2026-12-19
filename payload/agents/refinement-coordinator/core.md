@@ -29,5 +29,3 @@ The parent reads [delegate interface](interface.md). The child reads this core a
 its selected modules from a bounded handoff, never the parent's full history.
 
 Owned capabilities: `discovery-meeting-refinement-hold`, `discovery-po-meeting-refinement-facilitate`, `discovery-backlog-questions-resolve`.
-
-Definition authoring alone does not register, activate or publish this assistant.

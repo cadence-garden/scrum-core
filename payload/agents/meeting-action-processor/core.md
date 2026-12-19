@@ -28,5 +28,3 @@ The parent reads [delegate interface](interface.md). The child reads this core a
 its selected modules from a bounded handoff, never the parent's full history.
 
 Owned capabilities: `process-approved-meeting-notes-actions`.
-
-Definition authoring alone does not register, activate or publish this assistant.
