@@ -30,4 +30,4 @@ Before you report a start way, a limit, a write route or a fallback owner as mis
 
 Owned capabilities: `delivery-reviewer-pr-review`, `delivery-reviewer-pr-approve`, `delivery-reviewer-pr-changes-request`, `reviewer-docs-maintain` (planned).
 
-The mark (planned) means that a Skill is not released yet. The mark itself decides nothing: the rules of this core and your module do. Where they say to return or refuse such a card, do that. Where they say nothing about it, do what they and the request allow, with the text of the Skill as a guide, and name it as planned in the report; the mark alone is then no reason for `BLOCKED`. Nothing counts as verified by a planned Skill. A part that needs a permission or a check which only the Skill would give stays undone and is named.
+The mark (planned) means: not released yet. The rules of this core and your module decide whether such a request is done or returned. Nothing counts as verified by it.

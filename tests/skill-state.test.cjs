@@ -69,9 +69,8 @@ test('a core that marks a Skill as planned says what that means, and nothing unt
     assert.doesNotMatch(t, /cannot be loaded/, role);
     if (!/^Owned capabilities:.*\(planned\)/m.test(t)) continue;
     marked += 1;
-    // The role's own rules come first; only where they are silent may the Skill's text guide the work.
-    assert.match(t, /means that a Skill is not released yet\. The mark itself decides nothing: the rules of this core and your module do\. Where they say to return or refuse such a card, do that\. Where they say nothing about it, .*with the text of the Skill as a guide.*Nothing counts as verified by a planned Skill\./, role);
-    assert.doesNotMatch(t, /stops no work/, role);
+    // Only the meaning. What to do is the matter of the role's own rules: they differ, so a general order here would be wrong for some.
+    assert.ok(t.includes('\nThe mark (planned) means: not released yet. The rules of this core and your module decide whether such a request is done or returned. Nothing counts as verified by it.\n'), role);
     const dir = path.join(agents, role, 'modules');
     const own = [t.split('The mark (planned) means')[0], ...fs.readdirSync(dir).map(f => fs.readFileSync(path.join(dir, f), 'utf8'))].join('\n');
     if (/return (?:the card unexecuted[^.]*)?`planned \/ not active`|returns? `planned \/ not active`|Until activated: `blocked`/.test(own)) closing.push(role);
@@ -79,4 +78,23 @@ test('a core that marks a Skill as planned says what that means, and nothing unt
   assert.ok(marked >= 17, `marked ${marked}`);
   // Roles whose own rules return or refuse a card for a planned Skill. A new one here means: read the mark against its rules.
   assert.deepEqual(closing.sort(), ['architect', 'qa', 'spike-coordinator']);
+});
+
+test('every core and module stays within the size at which a role still loads', t => {
+  // Counted as the loader does: all files of the core together, and all files of one module together.
+  const agents = path.join(root, 'payload', 'agents'), over = [], left = [];
+  const size = refs => refs.reduce((sum, ref) => sum + fs.statSync(path.join(root, 'payload', ref)).size, 0);
+  for (const role of fs.readdirSync(agents)) {
+    const map = JSON.parse(fs.readFileSync(path.join(agents, role, 'context-map.json'), 'utf8')), limit = map.budget?.maxCoreBytes;
+    assert.ok(Number.isInteger(limit), `${role}: no size limit for the core`);
+    const core = size(map.core);
+    left.push([limit - core, `${role}: ${core} of ${limit} bytes, ${limit - core} left`]);
+    if (core > limit) over.push(`${role}: core ${core - limit} bytes over ${limit}`);
+    for (const m of map.budget.maxModuleBytes ? map.modules : []) {
+      const n = size(m.resources);
+      if (n > map.budget.maxModuleBytes) over.push(`${m.id}: ${n - map.budget.maxModuleBytes} bytes over ${map.budget.maxModuleBytes}`);
+    }
+  }
+  for (const [, line] of left.sort((a, b) => a[0] - b[0])) t.diagnostic(line);
+  assert.deepEqual(over, []);
 });

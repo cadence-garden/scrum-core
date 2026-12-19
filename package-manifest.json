@@ -3381,7 +3381,7 @@
     {
       "path": "agents/architect/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "93fc26b1d8b6b5235f28d7d7637e297ebb70c5007e561b421b349d471d404d47"
+      "sha256": "44d8e55ddcf0d398d0a68eb7e5544fae225328dd777a24df8ce39bd704833cd8"
     },
     {
       "path": "agents/architect/interface.md",
@@ -3466,7 +3466,7 @@
     {
       "path": "agents/backend-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "c0654fa91f5ca4d9da70f36384e532317e433f777ad7ab5704e3c1a097186a2c"
+      "sha256": "e1ff61a7a87f8dfc815d861f47ab4be70497d6c3e1f4200b32a8a0f7cc8e4455"
     },
     {
       "path": "agents/backend-developer/interface.md",
@@ -3506,7 +3506,7 @@
     {
       "path": "agents/backlog-curator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "9901acc733e8a14633973257fc008c86af58cf58a4b40e68bf0c281b5ab346ae"
+      "sha256": "c94f5b870bec5a7ae5ef0722ecc43c0e7b589e58297f99b6a70e6b0ca7d76458"
     },
     {
       "path": "agents/backlog-curator/interface.md",
@@ -3536,7 +3536,7 @@
     {
       "path": "agents/backlog-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "ca276001b3cf3d0caa2d9748d0d247b95a3fa7d030bb170348339f0175351052"
+      "sha256": "efd541c09d0560169d1a2811e4adea845ce09427020f2b4d66e7e3152e42aee4"
     },
     {
       "path": "agents/backlog-researcher/interface.md",
@@ -3566,7 +3566,7 @@
     {
       "path": "agents/frontend-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "51bd7ec31b5b334cf4b6894a36edabe9a2aefc10886e45537d6b15be46bf0659"
+      "sha256": "f48709267f3623b904ef36aa4f628c676b5b152fcc8816caae652ade58cf8e16"
     },
     {
       "path": "agents/frontend-developer/interface.md",
@@ -3611,7 +3611,7 @@
     {
       "path": "agents/fullstack-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "71fc58de4f2a14b0df2616f03ac79cb1c39c545eb9b26fe85fb97689b4f32772"
+      "sha256": "19c06f2568559b9c6d851cb933ee8435507be2841488a6284b3fddbdb5ee2f95"
     },
     {
       "path": "agents/fullstack-developer/interface.md",
@@ -3651,7 +3651,7 @@
     {
       "path": "agents/implementation-planner/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "2f2120cf8dded764d7834ddf3d16fa553f6860fe11966b6798de20cc9c3e5591"
+      "sha256": "a2d4b3f79b4a39715bf2b5d09516cf49214ff01955db020e9a57b24bf34ed149"
     },
     {
       "path": "agents/implementation-planner/interface.md",
@@ -3701,7 +3701,7 @@
     {
       "path": "agents/meeting-communications-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "3b0afb5c7402c828d98512c5e6e492f663b70e364a8cd3906bc143805436d9ea"
+      "sha256": "a9cb8e348db73e90bfb2b3f9e8945451671971b083967258f9544576ab7b6766"
     },
     {
       "path": "agents/meeting-communications-researcher/interface.md",
@@ -3736,7 +3736,7 @@
     {
       "path": "agents/meeting-coordinator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "a460c169b98142775228938881268411b2e327a4bf0cc9d915dad1b51c6a953f"
+      "sha256": "281360fef1ea496fc45ccbb0fcb62b8585044843293ccaec830023bf8c34f17c"
     },
     {
       "path": "agents/meeting-coordinator/interface.md",
@@ -3771,7 +3771,7 @@
     {
       "path": "agents/meeting-documentation-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "370cded5b92d0eccdd584a968642f2d0800e7f5494b8628600ef4eacc633d222"
+      "sha256": "0c815770ee6ee798c597acf763de52180e537c22baf2a421bc0b581ad2c50dc3"
     },
     {
       "path": "agents/meeting-documentation-researcher/interface.md",
@@ -3806,7 +3806,7 @@
     {
       "path": "agents/meeting-history-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "7060d9c94a6cd6bd77806c8c0824d486e9c078eb3debad0674b32d96da5b5b84"
+      "sha256": "66d380af46a2c1ba9d78d1ed0722ccb94b3f85064b96f5105a3c22e7efd48375"
     },
     {
       "path": "agents/meeting-history-researcher/interface.md",
@@ -3881,7 +3881,7 @@
     {
       "path": "agents/process-gardener/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "0a800517cf7a37451a8cd3ee17b60739b1e74472ba7675d1f6a2cc49b356f7e6"
+      "sha256": "3967ae92bc33704b071495ec6b57d2f121a46a79e1b3eb5a9c9e9af244889844"
     },
     {
       "path": "agents/process-gardener/interface.md",
@@ -3911,7 +3911,7 @@
     {
       "path": "agents/product-owner/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "f7c714f4d63c1941bacb7291eb396366f2bad0731ce56fc58da302da42e899e2"
+      "sha256": "58dffa3b42c9c9545c96835c10e8fbffe08432c0e964cfb2988b6ff3884c6127"
     },
     {
       "path": "agents/product-owner/interface.md",
@@ -3976,7 +3976,7 @@
     {
       "path": "agents/qa/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "51330ba527d3c922c2a8dab8c3129be1196816e8e02f37f67a025b2817a9d86e"
+      "sha256": "7d92a43341e06a754f1dcc0a5b2fe30a4bfd8de5244d762d6880b82559db7344"
     },
     {
       "path": "agents/qa/interface.md",
@@ -4101,7 +4101,7 @@
     {
       "path": "agents/senior-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "396f82633cb5f13ab91d874a2a22f06db64bfde7cb604c504630282bd40a5f8f"
+      "sha256": "01928b4db96f11d5f2a5a96162471d0377cee1eb3831e79477dde541f0137bf7"
     },
     {
       "path": "agents/senior-developer/interface.md",
@@ -4216,7 +4216,7 @@
     {
       "path": "agents/spike-coordinator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "d0f791d097cdd2545f85d460dff3b70af1b6243a61dc034c790b9d8079d0ce34"
+      "sha256": "dee8ec5f5f9cbf622d939ba5d8a10dfe7435e1951e7646823fa15115b2798cdc"
     },
     {
       "path": "agents/spike-coordinator/interface.md",
@@ -4296,7 +4296,7 @@
     {
       "path": "agents/technical-reviewer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "0931091abb3736a636b5add8b14ad7d72e7a70be08a8c2264dbad19d9a9b7f4a"
+      "sha256": "900af3e36ea9ffd219c86d7e8ea52d97ad8e2f408736a4413d91747788f22147"
     },
     {
       "path": "agents/technical-reviewer/interface.md",
