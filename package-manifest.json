@@ -3506,7 +3506,7 @@
     {
       "path": "agents/backlog-curator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "1b8f2b51618cf9c2fe12812433da9cecabe9126f0fff2b9ce91e020810040deb"
+      "sha256": "7bbbc04a5326b51d4d31d056692f1753a93fb960f876811080d42ee88d46819a"
     },
     {
       "path": "agents/backlog-curator/interface.md",
@@ -3526,7 +3526,7 @@
     {
       "path": "agents/backlog-curator/modules/spike-promote.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "f1892e6a2767294b1b0f3d78be827d41150b8cbdc8284dd01cf452655415cb1c"
+      "sha256": "62efa6b83fe6a09f058d387c93d076181ee003522fbf8c1759e8e4db1536d6b2"
     },
     {
       "path": "agents/backlog-researcher/context-map.json",
@@ -4371,7 +4371,7 @@
     {
       "path": "docs/scrum/process/gates/gates-index.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "88ba476b4c5d8a1f21544d34e059efeb8966a5acb5d415d3bf0ae112f550d46a"
+      "sha256": "1432c641701bf1d694a48c830f543018905c08e5a9ad910633bcbb49a1ff5f96"
     },
     {
       "path": "docs/scrum/process/issue-taxonomy.md",
@@ -4426,7 +4426,7 @@
     {
       "path": "docs/scrum/process/process-definition.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "48fe62333d252587e0393f71fa416b8024319b0834f2635381120a5a3e3109eb"
+      "sha256": "caba3c71a819a89c7d1b5907a5c4b4f3a4c17b368a2472308b8d454432590855"
     },
     {
       "path": "docs/scrum/process/status-workflow.md",
@@ -4546,12 +4546,12 @@
     {
       "path": "skills/backlog-curator/discovery-backlog-spike-promote/ticket.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "831d33b9ddd5d8c475616c14c62f01c91ce15bc96119d1b3afaab0906d8710dd"
+      "sha256": "3b5e7e2c20154983b32f1324462b8be983b42d92efa77dec447a7a84ff483d60"
     },
     {
       "path": "skills/backlog-curator/po-backlog-delegate-publisher-issue-create/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "72f9408619cb10cea5fea8562eca044c20ba3a48f8bc8543e4bd07e56d663e9e"
+      "sha256": "37f00a68e64a04ac0f7b3c8a3efe37225bce8481075102182255357d5c4025bf"
     },
     {
       "path": "skills/backlog-curator/po-backlog-delegate-publisher-issue-create/ticket.md",
@@ -4656,7 +4656,7 @@
     {
       "path": "skills/flows/promote-spikes/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "b345693fa4b179298d1f839648f63a5e9b9cc31ecd889c525be82d4c659090d7"
+      "sha256": "aeb87f589524e772eca209758ff867a6c915c14a5cbc8e94883757349bfcd288"
     },
     {
       "path": "skills/flows/refine-backlog/SKILL.md",
@@ -5066,12 +5066,12 @@
     {
       "path": "skills/spike-coordinator/discovery-spike-backlog-spike-investigate/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "b1dab98d726a343280ddccf5a66a988cd9e72ce9e26503368353d17719ac3e43"
+      "sha256": "6784f4eebbacce96f5326ee7a6529b558c1317fd9b8294203924bd453aecd168"
     },
     {
       "path": "skills/spike-coordinator/discovery-spike-backlog-spike-investigate/ticket.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "3e4c5872ffaeaf5817abcba96a53b67f57fd4244bd3dfceebea4fc08623d8a23"
+      "sha256": "7f42caec8cc2ab6e33136a96b7f69ab8c0c5e6254cefd2ee90f9985fb57254ef"
     },
     {
       "path": "skills/spike-coordinator/discovery-spike-meeting-handoff-post/SKILL.md",

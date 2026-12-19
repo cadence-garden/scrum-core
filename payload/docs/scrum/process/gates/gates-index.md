@@ -26,17 +26,23 @@ For a gate named in that decision, and only there:
   approval that another process, role or Skill text asks for at this gate.
 - Someone other than the maker of the work checks it first.
 - The assistant records the decision, its basis, the check and how to undo it.
-- A merge or a release also needs an independent review.
 - A person still decides on a change of product vision or goal, on another decision that no
   recorded rule settles and that cannot be undone cheaply, on an act only a person can do, on
   a change to the protections, and on an irreversible or outside effect that no standing
   permission covers.
 
-| Gate | Made by | Checked by |
+A project can decide this for these gates:
+
+| Gate | Made by | Checked and passed by |
 | --- | --- | --- |
-| Spike approval | Spike Coordinator | Product Owner, against the question, the evidence and the goal |
-| Promotion plan | Spike Coordinator and Backlog Curator | Product Owner, at the exact plan revision; Backlog Curator reads back every created item |
-| Delivery | Senior Developer | Technical Reviewer and QA |
+| G2 Spike approval | Spike Coordinator | Product Owner, against the question, the evidence and the goal |
+| G3 Promotion plan | Spike Coordinator and Backlog Curator | Product Owner, at the exact plan revision; Backlog Curator reads back every created item |
+| G4 Refinement accepted | Refinement Coordinator with the team | Product Owner, against the team's comments |
+| G9 QA sign-off | Senior Developer | QA, on the evidence of the test plan |
+
+The other gates keep their own rule, also when a decision names them. Where the process asks
+a person there, for example for the plan of a timebox, the start of a parent or a merge, it
+still does; the assistant says so when a project wants to hand over such a gate.
 
 **Always, with or without such a decision:**
 

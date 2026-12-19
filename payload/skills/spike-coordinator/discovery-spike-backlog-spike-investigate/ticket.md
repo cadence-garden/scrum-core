@@ -48,7 +48,7 @@ Semantic pair: `spike-investigate.input.v1` / `spike-investigate.output.v1`.
 | --- | --- |
 | `spike_ref` | Required one repository-qualified Spike with current revision |
 | `objectives_ref` | Required Investigation Objectives comment |
-| `approval` | Required: refinement-entry status or a recorded human approval to investigate |
+| `approval` | Required: refinement-entry status or a recorded human approval to investigate (Product Owner's, where the project has recorded otherwise for this gate) |
 | `repository`, `time_box` | Required |
 | `dev_binding` | Required: Senior Developer `refinement-spike` case (read-only); unavailable → gap |
 | `process_profile` | Required selected profile and binding revision; context only, never selection |

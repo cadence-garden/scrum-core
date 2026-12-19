@@ -28,7 +28,7 @@ test('only a person responsible for the project decides otherwise, and can withd
 
 test('a decided gate still needs a check by another, a record and the named cases of a person', () => {
   const t = section(read(GATES), 'For a gate named in that decision', '**Always');
-  for (const r of [/Someone other than the maker of the work checks it first/, /records the decision, its basis, the check and how to undo it/, /change of product vision or goal/, /cannot be undone cheaply/, /change to the protections/, /independent review/]) assert.match(t, r);
+  for (const r of [/Someone other than the maker of the work checks it first/, /records the decision, its basis, the check and how to undo it/, /change of product vision or goal/, /cannot be undone cheaply/, /change to the protections/]) assert.match(t, r);
 });
 
 test('two rules hold with and without a decision', () => {
@@ -42,8 +42,30 @@ test('the gates that named a person in 0.1.12 still do', () => {
   assert.match(read('docs/scrum/tasks/engineering.md'), /human-approved delivery plan/);
 });
 
-test('every text that names the exception keeps the person as the default', () => {
+test('the two role texts keep the person as the default', () => {
   for (const p of ['agents/spike-coordinator/core.md', 'skills/backlog-curator/discovery-backlog-spike-promote/SKILL.md']) {
     assert.match(read(p), /(At a human gate a person approves|A person gives the human approval), unless the project has recorded otherwise for this gate; then Product Owner/, p);
   }
+});
+
+test('no role or Skill text stops a gate that the project has decided otherwise', () => {
+  // The promotion Skill states the exception once for its whole text; actions of Meeting Notes follow their own recorded policy.
+  const OWN = ['skills/backlog-curator/discovery-backlog-spike-promote/SKILL.md'];
+  const ASKS = /human approval (of the exact|covers|to investigate)|matching human approval|human-approved plan|its human approval/i;
+  const walk = d => fs.readdirSync(d, {withFileTypes: true}).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : /\.md$/.test(e.name) ? [path.join(d, e.name)] : []);
+  let found = 0;
+  for (const f of ['agents', 'skills'].flatMap(d => walk(path.join(root, d)))) {
+    const p = path.relative(root, f).replace(/\\/g, '/');
+    if (OWN.includes(p)) continue;
+    for (const line of fs.readFileSync(f, 'utf8').split(/\r?\n/).filter(l => ASKS.test(l))) {
+      found++;
+      assert.match(line, /where the project has recorded otherwise for this gate/, `${p}: ${line.slice(0, 160)}`);
+    }
+  }
+  assert.ok(found >= 7, `found ${found}`);
+});
+
+test('the rule names the gates a project can decide, and that the others keep theirs', () => {
+  const t = section(read(GATES), 'A project can decide this for these gates', '**Always');
+  for (const r of [/G2 Spike approval/, /G3 Promotion plan/, /G4 Refinement accepted/, /G9 QA sign-off/, /The other gates keep their own rule, also when a decision names them/]) assert.match(t, r);
 });
