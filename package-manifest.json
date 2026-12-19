@@ -3381,12 +3381,12 @@
     {
       "path": "agents/architect/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "25fd04ee94a5bbae023ef75c2c7e5d0f15f054c8c790fd5247ca375f765cc9ed"
+      "sha256": "7854f98d9b3af5bb60456d96d8a9bf33b264a9fe0daf79bd97d72b92a5eae843"
     },
     {
       "path": "agents/architect/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "e33be1a4a08254adf18842a40f961a02e5fbcd743d4e433149d92b99d36a4d86"
+      "sha256": "58e810510f30a082130148bc025bfb75c422034494cf5843c7d2303d4833291b"
     },
     {
       "path": "agents/architect/modules/advisory-story-preset.md",
@@ -3466,12 +3466,12 @@
     {
       "path": "agents/backend-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "ce79702f44998810eb3043d250d33e576ff25716685a33619ba753954338234f"
+      "sha256": "5dcbc9e86a7131370874c6706a5b5955cd5ece154dcc540b1587c8ed444b9507"
     },
     {
       "path": "agents/backend-developer/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "5fd3f35723f2e340ad197c7ab5a60a9c286d96f8bc3d7a7030f399adbb45a9ad"
+      "sha256": "c6183651b10121645ba54e080712e423b77ed69892c84d5b23f3961de0e22b6a"
     },
     {
       "path": "agents/backend-developer/modules/delivery-pr.md",
@@ -3506,12 +3506,12 @@
     {
       "path": "agents/backlog-curator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "51e1a4b35a0b90b3a46079426c89cb92d132490cf90c84a381c1d538457c5d7e"
+      "sha256": "cdf6d92550f7b77547456485cd914713de891371d089eac51446d262d78cc3ad"
     },
     {
       "path": "agents/backlog-curator/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "d69ec05ea387ee6807905c7dddabb097cc24946df15148f376b22121638d9420"
+      "sha256": "fd8ee28fda863f325346ef7f1045aaec516a27664044f327d6f824b734ce1284"
     },
     {
       "path": "agents/backlog-curator/modules/issue-create.md",
@@ -3536,12 +3536,12 @@
     {
       "path": "agents/backlog-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "904df426a4adb70aef6e279517be2de3b4f776a11a3da7f7d29211e837bd0d06"
+      "sha256": "9f4590759dc1c7945fe61d228e5b4f0b0f49ab683573ce230b06cb7375f36f8c"
     },
     {
       "path": "agents/backlog-researcher/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "c15d51dab154ca4ac29a346a34516ea73da620b3642026173c25f9a95640d998"
+      "sha256": "750f36c6f717c3c96e52f88a969194ed11b840eb71a6bce98f4b4c45d27020bb"
     },
     {
       "path": "agents/backlog-researcher/modules/agenda-questions.md",
@@ -3566,12 +3566,12 @@
     {
       "path": "agents/frontend-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "e5566919622bfbe3edbd92c9a4f76731ec617c397a9e774fcb21590df457eb56"
+      "sha256": "18f8130bad245b1890138b1fba30062eaa78672b8e91c17d275473b26677deba"
     },
     {
       "path": "agents/frontend-developer/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "34923e20427790e16283a09bd5841d8c2681f4194831be10223c09392e229023"
+      "sha256": "61113cb540b62638ca2521958c3d0c4e781ca580e2c14cf36ccdd52b9bdfa830"
     },
     {
       "path": "agents/frontend-developer/modules/delivery-pr.md",
@@ -3611,12 +3611,12 @@
     {
       "path": "agents/fullstack-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "cbac856175eb794aa573e290cfe72fd0020f431fa41c707803ca18c552133dd4"
+      "sha256": "e5225e745dd38a5ea065678af26df046464e2dd60a0301d7c369a1e5b381f15f"
     },
     {
       "path": "agents/fullstack-developer/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "aee11323903efffba96de4b4d7ead32c4b9afc2be5be7b38dec1d939753db492"
+      "sha256": "696d1a177ee97a8a5f389a9a0b438dacf1caf537982ceba45cdc33ecff09d27f"
     },
     {
       "path": "agents/fullstack-developer/modules/cross-stack-assignment.md",
@@ -3651,12 +3651,12 @@
     {
       "path": "agents/implementation-planner/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "686efd1f96ad27f612c5a1886ca11307a5f6f48c6a5144d305b8b098b99b40fe"
+      "sha256": "3a97a2a5469e86aec402f968361281dfc5de030974da21d3044dd056e32995d9"
     },
     {
       "path": "agents/implementation-planner/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "2e8f7651364c883bbdf4fa9ef4b968d08b4dbbd14022af96faf96a7897d5c0c6"
+      "sha256": "a3635d4977339516739e1c67f1b189c6948e7b26e29c93f41ec95dc711666c1e"
     },
     {
       "path": "agents/implementation-planner/modules/docs-maintain.md",
@@ -3681,12 +3681,12 @@
     {
       "path": "agents/meeting-action-processor/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "f4c4411d9fcd1c7bb3289202c852ebb6a17ed06e55d7b18d6d96ef3089e1ebea"
+      "sha256": "3f02f562106c4108710a436c7c1aee39ed344d3566b6b0032ce8ed77dd47c3b2"
     },
     {
       "path": "agents/meeting-action-processor/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "98adf1f744d07833290354ec594f399d10ffc86076b28d1b6d12982fb6829d38"
+      "sha256": "566314b80efab5bb81675a76ecad86a79424dce5d97915935072a206c0c46575"
     },
     {
       "path": "agents/meeting-action-processor/modules/process-approved-actions.md",
@@ -3701,12 +3701,12 @@
     {
       "path": "agents/meeting-communications-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "a303173965ee0259b3e5a2725e0c9719567820586e4578092e0266c49fcda1fe"
+      "sha256": "ec36a7570a864cd72da2b7aaffab84ee8198ad3121d36e226f11ca0cbd9b3fd3"
     },
     {
       "path": "agents/meeting-communications-researcher/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "52ea967c50f80302547f176703809fa317e3be803c84fa7a78da39a4016d1dcd"
+      "sha256": "ab93e8c327f139e3253dc023f754b59c86cdbc66b06b8a20efdce8a09c6f59a7"
     },
     {
       "path": "agents/meeting-communications-researcher/modules/notes.md",
@@ -3736,12 +3736,12 @@
     {
       "path": "agents/meeting-coordinator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "ae99974b226b990690c58ddc7186e8b2b6ec1ea049c2f8a7af3d40fcff78ea4e"
+      "sha256": "07824c2086d2a61d785fe26be8e377aaf0fe21b11c9bf7c75a3e6dadebd3263d"
     },
     {
       "path": "agents/meeting-coordinator/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "b57e13bda28168b19c55eb5dc45e3133c011a2807bda49757487929e4a24b274"
+      "sha256": "39a8610c591a94355c51ae089072e4bba1085ee4e88241e9d32466b3c1a1ce2b"
     },
     {
       "path": "agents/meeting-coordinator/modules/notes-process.md",
@@ -3771,12 +3771,12 @@
     {
       "path": "agents/meeting-documentation-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "0ab9348030be87cf4c2705c1a9dd88053889388237c3442abebadb1b3d261f8f"
+      "sha256": "052dbda0ee2843a1a4d3ae1948547084c0641ba2ac6777959d78eeba135b0866"
     },
     {
       "path": "agents/meeting-documentation-researcher/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "53d1d35f54b2703355e70860967680f33e9187f99820ec9deb9857cc63a3c9f0"
+      "sha256": "2c11d8a51682e0643f3fe47f13aab576c16bc4dd4c778593a2a3283cb5c75da9"
     },
     {
       "path": "agents/meeting-documentation-researcher/modules/notes.md",
@@ -3806,12 +3806,12 @@
     {
       "path": "agents/meeting-history-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "90eb09cac0bb304c385b2c5213a09be11d827555710d1412e28dc623f9d85ca2"
+      "sha256": "5f74e49fa3637e20ced19d010a6f7c2039dce9cf06d085806c596569896f8d72"
     },
     {
       "path": "agents/meeting-history-researcher/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "2bdea4dbe9165e946388535561847d51cda61f1fe0a49c075a299865f1add685"
+      "sha256": "fd220f9069fa7c5e1ef39935ded108dd96d622be6d4d0d6810b315ee6bc631ec"
     },
     {
       "path": "agents/meeting-history-researcher/modules/notes.md",
@@ -3846,12 +3846,12 @@
     {
       "path": "agents/po-researcher/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "689d821a95e0d68117116ec2156b2c86a637eabf8c9ccd06f88ccc66a638eb08"
+      "sha256": "8e5f7b29155e8649d801d5db7a39f1e1b5fb7e478911b1fe35c92c2ac23ba922"
     },
     {
       "path": "agents/po-researcher/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "05c1938ad7fd00f13b455b2e263aa63dbea48b9a1e4962cc07324d090ce37409"
+      "sha256": "9adc62bc661d6decc41a138e20705353f6e241eedd9e41cee61ff5a47568b19d"
     },
     {
       "path": "agents/po-researcher/modules/coordinate-requested.md",
@@ -3881,12 +3881,12 @@
     {
       "path": "agents/process-gardener/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "83cf720b5840f583121347df557766a3fcdc53aeea2b44abd34e20b0272707d3"
+      "sha256": "18a8dfb7713c8db0965b2f003db2c9c29cea07e71af421b93bb1191220ba0ee9"
     },
     {
       "path": "agents/process-gardener/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "41c71f4cb255ca09140f0208abba82c1dc8e2228b2ba55d5fea0474c5d684091"
+      "sha256": "724bea97acc197071fa3141d3e0523140d6d039c91a3e649ec3aa9386b1cdaed"
     },
     {
       "path": "agents/process-gardener/modules/docs-agent-maintain.md",
@@ -3911,12 +3911,12 @@
     {
       "path": "agents/product-owner/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "3cabf2713d5242cae0e4635a10f457c09b71719e29aa52754b1b7dffda1a7897"
+      "sha256": "8f778f37c408bc17ffc4c04672971a57197f6e95507c195ab2080ec1baa27c81"
     },
     {
       "path": "agents/product-owner/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "e5dbcbf9c76c8e4352cc0c1ba2e7736366c6dca03f28e53968c92741064b8589"
+      "sha256": "ff0584629d0281ea6d37b1e78ad0a39e713dfc9fa4e4d7906383844c4e9fea5b"
     },
     {
       "path": "agents/product-owner/modules/coordinate.md",
@@ -3976,12 +3976,12 @@
     {
       "path": "agents/qa/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "7a8c5d519fc3048d061043666fbcabfbe7ad5abc4cdc44259d1177d47f6512ad"
+      "sha256": "4660356b4fe3631fc14e764d4f23aad067b410a0f7c71b0454bd6a137fc02d1c"
     },
     {
       "path": "agents/qa/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "c12442ef8b51b288e08b5edfd9b7b50005898e8d8c95661bca4b2449bb552cb1"
+      "sha256": "f818d6e539e1245f8177d862d67f1365fdd3261c21a9076732b4fb5cc31fefaf"
     },
     {
       "path": "agents/qa/modules/bug-create.md",
@@ -4051,12 +4051,12 @@
     {
       "path": "agents/question-router/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "ccd8354a96d7c74d6fb76247d51caa917c32a8d2927c9211f6b465db93396f26"
+      "sha256": "95b9c66392c96528f940039449fb5e1975ca500ad4d8287a2c2bbbcd71b5ee1e"
     },
     {
       "path": "agents/question-router/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "4b03c7e6c89bd68a02c1aa935deb93386db4254483a10f22c55acb2e456dab64"
+      "sha256": "738b35f73a8bdf75689f736a76a9c2b5a6ac93d62f46ca15f92c017395fcd462"
     },
     {
       "path": "agents/question-router/modules/route-open-questions.md",
@@ -4071,12 +4071,12 @@
     {
       "path": "agents/refinement-coordinator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "5b3cf9356b110f80e97d635c177932f428a06a482b1583f6e994d2c0d51a28b9"
+      "sha256": "5ef028b80cecab6f4314a505b374e4187851154ea884e033aa0844749aace446"
     },
     {
       "path": "agents/refinement-coordinator/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "f5cf890f281aa5722ac3759a9b0ac052b07a7314ee95a8fdf71c7eb4b15f4c2e"
+      "sha256": "235dea0787ce0e30ad046cf9b7475649eb71b54e52f61bbb07414e7cfa3d67b7"
     },
     {
       "path": "agents/refinement-coordinator/modules/facilitate.md",
@@ -4101,12 +4101,12 @@
     {
       "path": "agents/senior-developer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "6f00690ee5d9d6d7ec30dbd28578a15f334bb32fc960c6cdec7c14643af1b474"
+      "sha256": "413216281224c99d673c96abc82aff1a7be1f2fff344242159125002861cb8a8"
     },
     {
       "path": "agents/senior-developer/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "d8a0f2fe6ef0729fba4ea812b46c68a1efe8200eb6e5fb44918860ec80618451"
+      "sha256": "21fc8e856a0161eba5e78c00f4a606bbfa54a5529307ef5ed70d67d7d0fd77ba"
     },
     {
       "path": "agents/senior-developer/modules/breakdown-plan.md",
@@ -4216,12 +4216,12 @@
     {
       "path": "agents/spike-coordinator/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "cf51f8f253780454f7cf32659c2ec4d3a8a3b65ed03cd7505694a6a33f7eee0e"
+      "sha256": "5bcfafd1710679df3e8fcc9bb9fbbd3246c918c4de2023ff1244d5a7ca99656b"
     },
     {
       "path": "agents/spike-coordinator/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "71c9b88d1e242db1fcd7d80102be94ad114913080a681b474b8c219a4361efee"
+      "sha256": "14015d7f7c68e967d75ca4f409aa3b188a8cb9f0ae03c5b314e0efb09e4b9c6c"
     },
     {
       "path": "agents/spike-coordinator/modules/body-shape.md",
@@ -4296,12 +4296,12 @@
     {
       "path": "agents/technical-reviewer/core.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "c35db044aba4b9b948641baa065b8e8f1438c5aaa74206a3af20cb21532a42d1"
+      "sha256": "1515368480c8a1b18ef8cdfc3ccdc122cf9d62869ee6d469fd92a1f0cfa3b7d1"
     },
     {
       "path": "agents/technical-reviewer/interface.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "30e9459de40229505709c66b33ab61e99a0c0b7db4a466ff5d8cfec4b2624a54"
+      "sha256": "f8581519830e0b9558e31fe0614109df405aee6c630390526313645a4d02554c"
     },
     {
       "path": "agents/technical-reviewer/modules/approve.md",
@@ -4551,7 +4551,7 @@
     {
       "path": "skills/backlog-curator/po-backlog-delegate-publisher-issue-create/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "37f00a68e64a04ac0f7b3c8a3efe37225bce8481075102182255357d5c4025bf"
+      "sha256": "4db94456bf974f71d97304869906628565e9041dad9f49b97c22d4ac65ee7914"
     },
     {
       "path": "skills/backlog-curator/po-backlog-delegate-publisher-issue-create/ticket.md",
@@ -4641,7 +4641,7 @@
     {
       "path": "skills/flows/implement-stories/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "a447224bffa3aa6daf805fbf9e3a60e4e137a5564215126f7f5f05171a4adf9a"
+      "sha256": "5ccfc031684d61a2972b277caa14d9f7be8eb2d3c44f3beeb392a955bd3231c6"
     },
     {
       "path": "skills/flows/peer-review/SKILL.md",
@@ -4661,7 +4661,7 @@
     {
       "path": "skills/flows/refine-backlog/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "9caf166c193527f9b6014582ee4bfff45cda8e9e0c98430b4287d1a397793af8"
+      "sha256": "ae98f627bf048229eb46c93dfea425283a0b75704df3b89f2553e0adb54458e1"
     },
     {
       "path": "skills/flows/refine-spikes/SKILL.md",
@@ -4721,7 +4721,7 @@
     {
       "path": "skills/meetings/process-approved-meeting-notes-actions/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "595cc09a07deb2f95d215ca80b679c05cdcbfed181716f3709ba50f8ac9df971"
+      "sha256": "a0ea495ae8d8f2f57aaa513882f8eca90704dde24d1e04b81bdbaebf8114c02c"
     },
     {
       "path": "skills/meetings/process-approved-meeting-notes-actions/ticket.md",
@@ -4801,7 +4801,7 @@
     {
       "path": "skills/question-router/discovery-open-questions-route/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "b7925ece3942a1f672dbb51c48aad9175fa54950b26dd6f045719f82c6fb64c7"
+      "sha256": "62110f4e5d5ae83aff233edce689b32907b0b1b500483bde244ed8978e585aa1"
     },
     {
       "path": "skills/question-router/discovery-open-questions-route/ticket.md",
@@ -4821,7 +4821,7 @@
     {
       "path": "skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "783cb155a6b2b7e207e16ddd8a826b38364b37e2d0856b0b038cfce261265c4c"
+      "sha256": "6b788c905235714d5d2f02df0f6833d4d912eb034ca8935986184dabe0385a6a"
     },
     {
       "path": "skills/refinement-coordinator/discovery-meeting-refinement-hold/ticket.md",
@@ -4831,7 +4831,7 @@
     {
       "path": "skills/refinement-coordinator/discovery-po-meeting-refinement-facilitate/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "b610f2ca338f413455ce426de7dbf7cb099773068eb9e722c8cc069a39e79596"
+      "sha256": "615ec0dc88b10131aeb397ad237454bf79c06bdc4ea553f3f1adc09a266eeba4"
     },
     {
       "path": "skills/refinement-coordinator/discovery-po-meeting-refinement-facilitate/ticket.md",
@@ -4891,7 +4891,7 @@
     {
       "path": "skills/senior-developer/delivery-dev-breakdown-plan/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "b3004986bf8d84f12302265779846ea78f429d988291043809793cb30eda5c70"
+      "sha256": "9792b264a6153159fed58c269247e770edab3bf74f39bbb47db1629acb68fb3b"
     },
     {
       "path": "skills/senior-developer/delivery-dev-breakdown-plan/ticket.md",
@@ -4971,7 +4971,7 @@
     {
       "path": "skills/senior-developer/delivery-dev-story-ship/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "0cfe0dd27d9c6865d59f034c69e816b0423fe5ee427af567876f724117f36f81"
+      "sha256": "4c23f02e34a59bfdc8e746296fd8614cc113e1b7561f59129f10ab118792e5a7"
     },
     {
       "path": "skills/senior-developer/delivery-dev-story-ship/ticket.md",
@@ -4991,7 +4991,7 @@
     {
       "path": "skills/senior-developer/delivery-technical-breakdown/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "60cd4aa35ab62304945bc770b9589b9d26a72312a64ab2a1aa689f66d3102a03"
+      "sha256": "a3efb9113eabede4acfae28f177db6de866083ace9b842096c7c382fd0b8cc78"
     },
     {
       "path": "skills/senior-developer/delivery-technical-breakdown/ticket.md",
@@ -5001,7 +5001,7 @@
     {
       "path": "skills/senior-developer/discovery-dev-refinement-comment/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "2cc76cec0a487426c23f8a80ecbf6ca358753d2bf348b3b4fa67d60827a4bb12"
+      "sha256": "cfb0f61b3a2db3468fd5df0d8c40657038b2b6a0ff3c8bc4b736532fc781b2dc"
     },
     {
       "path": "skills/senior-developer/discovery-dev-refinement-comment/ticket.md",
@@ -5021,7 +5021,7 @@
     {
       "path": "skills/senior-developer/discovery-dev-technical-description-draft/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "3fa35562f6339e6b0326b98adb6005d2ecf22670acb0774c2ecb16a0607cec14"
+      "sha256": "841e5633b6802cf2e0019c6d84a64bec6290e6150633fb68ab2ebbd78fc3369f"
     },
     {
       "path": "skills/senior-developer/discovery-dev-technical-description-draft/ticket.md",
@@ -5056,7 +5056,7 @@
     {
       "path": "skills/spike-coordinator/discovery-spike-backlog-spike-create/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "d2be997d0bec869f8ca1ba9d6a20ca0d0d4ec7a588fe5cfaafdd9ff0329064a9"
+      "sha256": "2154829ba7123af18b6ae1cc8aa70ca7aa9d17c4224435812e24c146630bc789"
     },
     {
       "path": "skills/spike-coordinator/discovery-spike-backlog-spike-create/ticket.md",
@@ -5076,7 +5076,7 @@
     {
       "path": "skills/spike-coordinator/discovery-spike-meeting-handoff-post/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "df35beb842d2e3410d843c39c3d72c1c287dd6da9867dccb327141e00081ff0f"
+      "sha256": "493d73cb339c0cdc7fb24d72e701341c3dfb81cc6534144e7a0651c85d7e7595"
     },
     {
       "path": "skills/spike-coordinator/discovery-spike-meeting-handoff-post/ticket.md",

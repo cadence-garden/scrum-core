@@ -118,8 +118,6 @@ Profile variants extend this Flow and declare their own admission, ordering, cla
 
 ## Known gaps
 
-- The Publisher action `pr-ready-for-review` (exact PR plus expected head SHA) is being added to the assistant-base tools; until it is available, items stop `blocked` with that reason instead of staying draft.
-- Publisher publication-execute is defined; the production publication binding and isolated phase dispatch are not verified.
 - Verify Stories failed-acceptance repair has no ticket contract yet; repairs run through on a new request.
 - The registration, target and callback of any scheduled variant must be read live before claiming it runs.
 

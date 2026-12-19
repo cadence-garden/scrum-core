@@ -108,5 +108,4 @@ One result per request: `created`, `already-matching`, `prepared`, `partial`, `u
 | Batch | One request, one new item; several items need several tickets |
 | Order | check → reconcile → freeze → Publisher → read back → return |
 | Budget | Supplied by the ticket; unset limits block dispatch. One retry after reconciliation at most; no automatic escalation. |
-| Readiness | Authored contract only. Publisher's general issue-create binding is not verified; until it is, the honest result is `prepared` with Publisher's gap. |
 
