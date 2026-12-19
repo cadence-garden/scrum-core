@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to have one change from the default branch ported to one maintained release line by translation, verified in the line's tree and opened as a pull request against the release base. Send the filled card with the source change and the target line to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor and dispatch bindings must be verified before a real run.
+The card a caller fills to have one change from the default branch ported to one maintained release line by translation, verified in the line's tree and opened as a pull request against the release base. Send the filled card with the source change and the target line to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

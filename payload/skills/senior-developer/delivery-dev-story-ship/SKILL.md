@@ -107,5 +107,4 @@ Same-owner helpers ([implement](../delivery-dev-story-implement/SKILL.md), [veri
 | compute | implementation |
 | Batch | Admitted items in Order, one after another; bounded parallel work only on the card's explicit `parallel` opt-in |
 | Budget | Supplied by the ticket (finite bounds, permitted effects, attempt cap, fallback owner); unset limits block dispatch |
-| Readiness | Authored contract only. The Publisher production binding and native phase dispatch are unverified. The instance write route for PRs is parked, so PR publication stays on the existing route. PR Return evidence from a Story delivery comment used an isolated Git fixture and does not qualify this revision. |
 
