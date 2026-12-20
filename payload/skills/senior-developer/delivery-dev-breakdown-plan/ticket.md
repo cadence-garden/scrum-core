@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to get an engineering plan for admitted scope. Attach the scope and send card + inputs to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to get an engineering plan for admitted scope. Attach the scope and send card + inputs to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 Participants: Senior Developer, either running [Technical Breakdown](../delivery-technical-breakdown/SKILL.md) or directly; a manual request reaches it through the Gardener and is kept as `provenance`. No Flow calls this helper.
 

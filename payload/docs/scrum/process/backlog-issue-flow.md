@@ -16,7 +16,7 @@ instance:
 
 End-to-end path for a product idea from **ideation** through **validation** (`Delivery / Done` or `Delivery / Ready`). Organized as **seven operational stages** nested inside [four product phases](phases/phase-definition.md).
 
-**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances.
+**Principle:** Agents produce artifacts asynchronously; **humans approve** at explicit gates before status advances, unless the project has [decided otherwise for a gate](gates/gates-index.md#who-passes-a-gate).
 
 ## Product phases ↔ stages
 
@@ -144,11 +144,13 @@ Detailed sub-stages below. **Future skill** column names the Cadence skill to bu
 |-----|----------|-----|--------|--------|-------------|-------|
 | 3.1 | Stories ready for discussion | Refinement Coordinator | Stories with AC draft | `Refinement / Ready` | — | promote-spikes / Publisher (`crud-issue`) |
 | 3.2 | [Refine Backlog](../../../skills/flows/refine-backlog/SKILL.md) | PO, team, Dev, QA | Comments on each story (feedback, concerns, AC tweaks) | unchanged during meeting | No | — |
-| 3.3 | PO reads comments | Product Owner | Resolution summary comment | — | No | **discovery-po-meeting-refinement-resolve** |
-| 3.4a | Accept refinement | Product Owner | AC finalized, DoR met | `Delivery / Ready` | **Yes — PO confirms** | `discovery-po-meeting-refinement-resolve` |
-| 3.4b | Reject / loop | Product Owner | Follow-up spikes or refinement tasks | `Refinement / Ready` again or a new Spike | **Yes** | TBD — refinement loop doc |
+| 3.3 | Product Owner reads the comments and decides: accept, revise or defer | Product Owner | Resolution summary comment | [By the decision](../tasks/refinement.md#what-follows-product-owners-decision) | No | `discovery-po-meeting-refinement-resolve` (planned; until then on the card that Refinement Coordinator sends) |
+| 3.4a | Admit an accepted item to Delivery | PO | AC finalized, DoR met | `Delivery / Ready` | **Yes — G4, PO confirms** | — |
+| 3.4b | Revise or defer | Product Owner | For a revise, the named change, a follow-up Spike or a split; for a defer, the reason | [By the decision](../tasks/refinement.md#what-follows-product-owners-decision) | No | TBD — refinement loop doc |
 
-**Human gate 3 (required):** Scrum Team input is captured in **comments** during 3.2; PO (human or Product Owner with explicit confirm) decides 3.4a vs 3.4b.
+Scrum Team input is captured in **comments** during 3.2. Product Owner decides accept, revise or defer on the card that Refinement Coordinator sends. That decision needs no confirmation by a person.
+
+**Human gate 3 (required):** 3.4a, the approval before `Delivery / Ready`. The PO gives it: a person, or Product Owner with that person's explicit confirm, unless the project has decided otherwise for [gate G4](gates/gates-index.md#who-passes-a-gate).
 
 **Refinement:** the [Refine Backlog](../../../skills/flows/refine-backlog/SKILL.md) Flow owns the refinement loop.
 
@@ -212,6 +214,9 @@ continuous issue queue) and the status or field that records admission.
 ---
 
 ## Human review gates summary
+
+[Who passes a gate](gates/gates-index.md#who-passes-a-gate) says how a project decides otherwise for a gate, and which
+checks always apply.
 
 | Gate | Stage | Required? | Who approves | Blocks |
 |------|-------|-----------|--------------|--------|
@@ -297,7 +302,7 @@ Generated from the package manifest. Human gates per stage are listed in [Human 
 | Meeting History Researcher | — | `discovery-po-meeting-history-research` | `discovery-po-meeting-prepare-history-research`, `discovery-po-spike-history-research` |
 | PO Researcher | — | — | — |
 | Process Gardener | — | — | `docs-agent-maintain` |
-| Product Owner | — | `discovery-po-meeting-refinement-resolve` | — |
+| Product Owner | — | — | `discovery-po-meeting-refinement-resolve` |
 | QA | — | `discovery-qa-refinement-comment`, `validation-backlog-bug-file`, `validation-qa-backlog-bug-create`, `validation-qa-backlog-bug-prepare` | `delivery-qa-subtasks-add`, `qa-backlog-issue-update`, `qa-backlog-status-update`, `validation-qa-story-verify`, `validation-story-qa-verify` |
 | Question Router | — | `discovery-open-questions-route` | — |
 | Refinement Coordinator | Questions, Refinement | `answer-questions`, `refine-backlog`, `discovery-backlog-questions-resolve`, `discovery-meeting-refinement-hold`, `discovery-po-meeting-refinement-facilitate` | — |
