@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Spike Coordinator
 
-The card a caller fills to have one approved Spike's question framed and its technical investigation handed to Dev (Senior Developer, `refinement-spike` case). Attach the Spike with its Investigation Objectives comment and send it to Spike Coordinator. **Planned / not active:** direct requests only; routine investigation runs. **Definition only:** no runtime dispatch, schedule or activation.
+The card a caller fills to have one approved Spike's question framed and its technical investigation handed to Dev (Senior Developer, `refinement-spike` case). Attach the Spike with its Investigation Objectives comment and send it to Spike Coordinator. **Planned / not active:** direct requests only; routine investigation runs.
 
 ## Request · caller fills (readable part)
 
@@ -48,7 +48,7 @@ Semantic pair: `spike-investigate.input.v1` / `spike-investigate.output.v1`.
 | --- | --- |
 | `spike_ref` | Required one repository-qualified Spike with current revision |
 | `objectives_ref` | Required Investigation Objectives comment |
-| `approval` | Required: refinement-entry status or a recorded human approval to investigate |
+| `approval` | Required: refinement-entry status or a recorded human approval to investigate (also the person's own task that names this Spike and asks for its investigation, recorded with its source; Product Owner's, where the project has recorded otherwise for this gate) |
 | `repository`, `time_box` | Required |
 | `dev_binding` | Required: Senior Developer `refinement-spike` case (read-only); unavailable → gap |
 | `process_profile` | Required selected profile and binding revision; context only, never selection |

@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: QA (`qa`)
 
-The card a caller fills to get QA's refinement view of one admitted item: one `## Refinement — QA` comment with executable scenarios, targeted regressions and an explicit disposition. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor and Publisher bindings must be verified before a real run.
+The card a caller fills to get QA's refinement view of one admitted item: one `## Refinement — QA` comment with executable scenarios, targeted regressions and an explicit disposition. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

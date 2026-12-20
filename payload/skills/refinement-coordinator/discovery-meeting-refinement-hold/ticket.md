@@ -5,7 +5,7 @@ Skill: [discovery-meeting-refinement-hold](SKILL.md) · Owner: Refinement Coordi
 The card for the [Refinement Skill](SKILL.md). The caller fills it, attaches the
 issues to refine and sends both to the
 [Refinement Coordinator](../../../agents/refinement-coordinator/core.md). The Skill owns
-this template; each caller owns its preset. This is a definition, not a live binding.
+this template; each caller owns its preset.
 
 ## Readable request · caller fills
 
@@ -53,7 +53,7 @@ the structured fields disagree, acceptance waits until they are reconciled.
 | `issue_snapshots` | Optional: current fields, bodies and comments; otherwise the Skill reads them |
 | `requested_scope` | Required: outcome or questions, allowed contributions and publication targets |
 | `acceptance_sources` | Required: product outcome and available criteria; for a definition item (Skill, Flow, Assistant, ticket, Doc) the governing standard and its exemplar |
-| `contribution_bindings` | Required: Dev, QA and Product Owner routes with allowed effects; Architect disabled in refinement |
+| `contribution_bindings` | Optional. Who contributes and what each may do; a filled field holds exactly as written. Left out: Senior Developer, QA and Product Owner contribute, each through its own card. The default gives no approval and no write, and it never includes the Architect |
 | `checkpoint_ref` | An existing checkpoint, or null for a new request |
 | `qa_plan_context` | Existing plan and revision, or null with the reason |
 
@@ -80,7 +80,7 @@ through the Gardener and is recorded as `provenance`.
 | --- | --- |
 | `items[]` | One result per delivered issue, in input order |
 | `items[].issue_ref`, `source_revision` | The issue assessed and its revision |
-| `items[].disposition` | `refined`, `blocked`, `partial`, `incomplete` (pending contributor named) or `invalid_input:<reason>` |
+| `items[].disposition` | `refined`, `held` (Product Owner decided revise or defer; what the item waits for is named), `blocked`, `partial`, `incomplete` (pending contributor named) or `invalid_input:<reason>` |
 | `items[].contributions[]` | Per expected contributor: `role`, `skill`, `ticket`, `disposition` (`contributed`, `not_applicable`, `blocked`, `missing_response`), link or reason |
 | `items[].po_resolution` | Product Owner decision, or the Coordinator's accept/revise/defer recommendation; never from an incomplete set |
 | `items[].decisions_ref` | Saved decisions and contributions, or null with reason |
@@ -89,8 +89,8 @@ through the Gardener and is recorded as `provenance`.
 | `items[].qa_plan_ref`, `qa_plan_revision` | QA's refinement comment and revision, or null with the open obligation |
 | `items[].estimate` | Eligible Dev estimate, or null with reason |
 | `items[].next_action` | Recommended next step and owner, kept apart from transitions already made |
-| `items[].status_write` | `Refinement / In Progress` at start, `Refinement / Done` on a recorded decision, or held; Publisher receipt (pair items: Status only) |
-| `checkpoint_ref`, `remaining_work` | Continuation for unfinished issues of this set only; a hold records `waiting_on_cards[]` |
+| `items[].status_write` | `Refinement / In Progress` at start, then what the [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision) says for the decision; Publisher receipt (pair items: Status only) |
+| `checkpoint_ref`, `remaining_work` | Continuation for unfinished issues of this set only; a revised issue records `waiting_on_cards[]` |
 | `questions_comment` | Under `render` only: the comment link and readback; it lists exactly the `request_id`s in `items[].question_cards[]`. Under `none`: no comment |
 | `delivered_count`, `processed_count`, `invalid_count` | Reconciled counts |
 
@@ -101,7 +101,7 @@ through the Gardener and is recorded as `provenance`.
 | Accepted | Full OUT, checked evidence, request and revision correlation, remaining gaps | Check OUT and run only the continuation it declared |
 | Blocked | Missing or stale fields or prerequisites, partial results, pending owner, wake condition | Supply the named input; no dependent effects |
 | Failed | Observed error, partial effects, safe checkpoint, next owner | Reconcile real state before any permitted retry |
-| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request stays open | Wait on the card, never on a terminal callback |
+| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request of a revised issue stays open | For a revised issue wait on the card, never on a terminal callback; for any other issue the final result follows |
 
 The receiver fills the result and never invents a route. Receipt, acknowledgement,
 acceptance and the executed continuation are separate facts. A duplicate reply
