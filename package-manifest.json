@@ -4103,7 +4103,7 @@
     {
       "path": "agents/refinement-coordinator/modules/refine.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "1b86b3e72f47de87b77e63e2530e30cfdc6b156437c924525cee8b469f9b5648"
+      "sha256": "2fe6a30a192ebbc7745d73c41432d516208820fe272e9ad75bd1bf5d07e77c2f"
     },
     {
       "path": "agents/senior-developer/context-map.json",
@@ -4378,7 +4378,7 @@
     {
       "path": "docs/scrum/process/backlog-issue-flow.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "04de1533916ef724addee233ed715786b789d0e6ff9cbfefe5f845a9b030e988"
+      "sha256": "c2244bdf24ddd4430641a6014d161c7f14b4a246fca1e6c212abe67b97676b6d"
     },
     {
       "path": "docs/scrum/process/gates/gates-index.md",
@@ -4458,7 +4458,7 @@
     {
       "path": "docs/scrum/tasks/refinement.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "ee88dcd56657b72532f9ad445ca0a62f77e7e1fc6ac6846444378c6c9d2c6754"
+      "sha256": "c97974d522d29ceaa01a028f5283605fb0347597302b728fcc23035d17819a1a"
     },
     {
       "path": "docs/scrum/terraforming.md",
@@ -4673,7 +4673,7 @@
     {
       "path": "skills/flows/refine-backlog/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "be4a0b16384d3d344cf01cb4aa7a556f5e5c3a4d903dba9555123c710dea53d1"
+      "sha256": "df6a3b363d1f0a66e4f3ae11fbad5ca80a0391f1049c3240ea3d03e4fb90d66c"
     },
     {
       "path": "skills/flows/refine-spikes/SKILL.md",
@@ -4833,12 +4833,12 @@
     {
       "path": "skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "a7fd0317b251fc61bc660d567452569fcfed2142943c7d68a3dfb671fe1f01fe"
+      "sha256": "6ad1007e1acb56aaa6738752b94387a394e7c242b158e48d1591bad841fe2229"
     },
     {
       "path": "skills/refinement-coordinator/discovery-meeting-refinement-hold/ticket.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "07bece96fd316ee857921f1028f05ff38114588a174caf52f8d418749eb20d50"
+      "sha256": "6bdc157a75d6551e59a6fbbe8472aa9a47a68ada9fd20d58abb5ff5c283162ea"
     },
     {
       "path": "skills/refinement-coordinator/discovery-po-meeting-refinement-facilitate/SKILL.md",

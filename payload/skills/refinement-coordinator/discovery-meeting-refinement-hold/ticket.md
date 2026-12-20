@@ -80,7 +80,7 @@ through the Gardener and is recorded as `provenance`.
 | --- | --- |
 | `items[]` | One result per delivered issue, in input order |
 | `items[].issue_ref`, `source_revision` | The issue assessed and its revision |
-| `items[].disposition` | `refined`, `blocked`, `partial`, `incomplete` (pending contributor named) or `invalid_input:<reason>` |
+| `items[].disposition` | `refined`, `held` (Product Owner decided revise or defer; what the item waits for is named), `blocked`, `partial`, `incomplete` (pending contributor named) or `invalid_input:<reason>` |
 | `items[].contributions[]` | Per expected contributor: `role`, `skill`, `ticket`, `disposition` (`contributed`, `not_applicable`, `blocked`, `missing_response`), link or reason |
 | `items[].po_resolution` | Product Owner decision, or the Coordinator's accept/revise/defer recommendation; never from an incomplete set |
 | `items[].decisions_ref` | Saved decisions and contributions, or null with reason |
@@ -101,7 +101,7 @@ through the Gardener and is recorded as `provenance`.
 | Accepted | Full OUT, checked evidence, request and revision correlation, remaining gaps | Check OUT and run only the continuation it declared |
 | Blocked | Missing or stale fields or prerequisites, partial results, pending owner, wake condition | Supply the named input; no dependent effects |
 | Failed | Observed error, partial effects, safe checkpoint, next owner | Reconcile real state before any permitted retry |
-| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request stays open | Wait on the card, never on a terminal callback |
+| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request of a held issue stays open | Wait on the card, never on a terminal callback |
 
 The receiver fills the result and never invents a route. Receipt, acknowledgement,
 acceptance and the executed continuation are separate facts. A duplicate reply

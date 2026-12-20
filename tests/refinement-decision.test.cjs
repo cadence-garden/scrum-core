@@ -65,3 +65,20 @@ test('each module of a role stands unchanged in the package list, or the role do
   assert.ok(roles.length >= 15, `found ${roles.length}`);
   assert.deepStrictEqual(wrong, []);
 });
+
+test('each decision can be carried out: a later round, the route after an accept and a result for the caller', () => {
+  const flat = p => read(p).replace(/\s+/g, ' ');
+  const policy = flat(POLICY), hold = flat('skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md');
+  // Revise and defer: the item can come back from where it stands, and Product Owner's decision leads.
+  assert.match(policy, /\*\*Later round\.\*\* An item that is still in refinement gets a later round/);
+  assert.match(policy, /the change or the answers that a revise or a `needed` verdict names, or for Product Owner's word that a deferred item is looked at again/);
+  assert.match(policy, /selected where it stands, at `Refinement \/ Ready` or `Refinement \/ In Progress`/);
+  assert.doesNotMatch(policy, /latest verdict decides/i);
+  assert.match(flat('skills/flows/refine-backlog/SKILL.md'), /An item with an earlier round is selected only for a later round of the \[refinement policy\]/);
+  // Accept: an open question card does not send the item elsewhere.
+  assert.match(hold, /sends a planning-eligible Story to Planning\. An open question card does not change that route/);
+  assert.doesNotMatch(hold, /open question cards to Questions/);
+  // Revise and defer have a result of their own, beside `incomplete` for a missing contribution.
+  for (const p of ['skills/refinement-coordinator/discovery-meeting-refinement-hold/ticket.md', 'agents/refinement-coordinator/modules/refine.md', 'skills/flows/refine-backlog/SKILL.md']) assert.match(read(p), /`held`/, p);
+  assert.match(hold, /\*\*held\*\*: Product Owner decided revise or defer/);
+});

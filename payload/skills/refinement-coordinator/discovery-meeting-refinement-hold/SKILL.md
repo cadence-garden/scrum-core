@@ -61,7 +61,7 @@ The Coordinator receives the filled card, checks it and runs these steps.
    moves it to `Refinement / In Progress` (an item of a ticket-contract pair has no
    Flow and gets the Status `In Progress` only). This Skill owns every status write of
    the Refinement stage; callers never write them.
-   A later round after Questions is admitted despite earlier refinement comments
+   A later round is admitted despite earlier refinement comments
    only under the [re-refinement contract](../../../docs/scrum/tasks/refinement.md#re-refinement-after-questions); ambiguous history is skipped and reported.
 2. **Collect contributions.** Run [contribution facilitation](../discovery-po-meeting-refinement-facilitate/SKILL.md)
    for the admitted issues. The expected contributors are Dev and QA, always. Dev goes
@@ -83,7 +83,7 @@ The Coordinator receives the filled card, checks it and runs these steps.
    it and read it back. Per issue, the
    [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision)
    says what follows the decision (ticket-contract pair items: the Status only). A held
-   issue names the pending contributor or its question cards
+   issue names what it waits for and its question cards
    (see *Open questions at a hold*). This Skill writes no Attention. There is
    no move of the whole set at once. Return the output ticket to the caller.
 
@@ -147,15 +147,16 @@ One result per delivered issue, in the order delivered:
   Product Owner decision, verified criteria and dependencies, an eligible Dev estimate
   or null with the reason, the QA comment link and revision, and the
   completion state read back;
-- **held** or **incomplete**: still in Refinement, naming the pending contributor,
-  with `question_cards[]` listing the `request_id` of each card filed for a question
-  still open (never a free-text question list);
+- **held**: Product Owner decided revise or defer. Names the decision and what the
+  item waits for;
+- **incomplete**: no decision yet, naming the pending contributor;
 - **`invalid_input:<reason>`**: returned untouched.
 
-Each Story records its `question_cards[]` and, once refined, its planning eligibility for the
+Every result lists in `question_cards[]` the `request_id` of each card filed for a
+question still open, never a free-text question list. Each Story records these and, once refined, its planning eligibility for the
 selected profile's return router. A decomposed Epic stays where it is. This Skill
-moves nothing onward: after `Refinement / Done` the profile's router sends a Story
-with open question cards to Questions and a planning-eligible Story to Planning.
+moves nothing onward: after `Refinement / Done` the profile's router sends a
+planning-eligible Story to Planning. An open question card does not change that route.
 
 ## Workflow
 

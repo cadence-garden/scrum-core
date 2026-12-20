@@ -11,7 +11,7 @@ Follow [`discovery-meeting-refinement-hold`](../../../skills/refinement-coordina
 
 ## Result and recovery
 
-Return the `refinement-card` output to the immediate caller: one result per delivered issue (`refined`, `blocked`, `partial`, `incomplete` with the pending contributor, or `invalid_input:<reason>`), every contributor's disposition, the Product Owner decision or the accept/revise/defer recommendation, `question_cards[]` (the `request_id`s of the cards filed at a hold; never a free-text question list), the QA plan reference, an eligible estimate or null with the reason, the status receipts and a checkpoint for unfinished issues of this set.
+Return the `refinement-card` output to the immediate caller: one result per delivered issue (`refined`, `held` with the decision and what the item waits for, `blocked`, `partial`, `incomplete` with the pending contributor, or `invalid_input:<reason>`), every contributor's disposition, the Product Owner decision or the accept/revise/defer recommendation, `question_cards[]` (the `request_id`s of the cards filed at a hold; never a free-text question list), the QA plan reference, an eligible estimate or null with the reason, the status receipts and a checkpoint for unfinished issues of this set.
 
 ## Checks
 

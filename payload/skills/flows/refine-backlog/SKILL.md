@@ -11,7 +11,7 @@ Flow exemplar of this package (label `cadence-exemplar`). Standard: Flow standar
 
 ## Purpose and trigger
 
-**Outcome.** Each selected backlog item leaves the pass either refined (a complete contributor disposition set, a Product Owner resolution and QA scenarios) or explicitly `incomplete` with the pending contributor named, so planning only ever sees items that were actually discussed by everyone who had to be asked.
+**Outcome.** Each selected backlog item leaves the pass either refined (a complete contributor disposition set, a Product Owner resolution and QA scenarios), `held` with Product Owner's decision and what the item waits for, or explicitly `incomplete` with the pending contributor named, so planning only ever sees items that were actually discussed by everyone who had to be asked.
 
 **Division of work.** The Flow decides *which* items are refined; the entry Skill decides *how*. This Flow owns selection (filter, priority order, limit), claims, the filled ticket, return acceptance, the completion decision and the launch configuration. The Skill [discovery-meeting-refinement-hold](../../refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md) only refines what it receives and re-checks input integrity.
 
@@ -29,7 +29,7 @@ Flow exemplar of this package (label `cadence-exemplar`). Standard: Flow standar
 | --- | --- |
 | Issue set | Declared by the launching profile variant (source, filter, priority order). One to five issues, no duplicates. |
 | Limit | Five per run, equal to the Skill's per-call limit. The rest waits for the next trigger; skipped slots are not refilled. |
-| Prior work | Items claimed by another run are not selected. Items returned earlier as `invalid_input:<reason>` are dropped or re-selected on a later run. |
+| Prior work | Items claimed by another run are not selected. An item with an earlier round is selected only for a later round of the [refinement policy](../../../docs/scrum/tasks/refinement.md#re-refinement-after-questions). Items returned earlier as `invalid_input:<reason>` are dropped or re-selected on a later run. |
 | Expected contributors | For every item: Dev and QA always, then Product Owner resolution once the contributor set is complete. The Flow declares this list; the Coordinator fills each contributor's own ticket. |
 | Profile | The launching variant's profile; question routing follows [discovery-open-questions-route](../../question-router/discovery-open-questions-route/SKILL.md). |
 | QA scenario context | The existing QA refinement comment and its revision, or null with a reason. |
@@ -69,7 +69,7 @@ flowchart LR
 | 3a Facilitate | Coordinator runs [discovery-po-meeting-refinement-facilitate](../../refinement-coordinator/discovery-po-meeting-refinement-facilitate/SKILL.md) | Admitted item, expected contributor list | One disposition per contributor, facilitation summary | Dev before QA; PO only after a complete set. |
 | 3b Contribute | Dev, QA | Their own tickets | `contributed`, `not_applicable` or `blocked`; QA scenarios | Silence within the bound becomes `missing_response`. |
 | 3c Resolve | Product Owner decides, with [discovery-po-meeting-refinement-resolve](../../product-owner/discovery-po-meeting-refinement-resolve/SKILL.md) once it is released; until then see *Resolution Skill planned* under Recovery | Ticket, complete disposition set | Accept, revise or defer with the resolution summary | Only with a complete set. |
-| 4 Accept the return | This Flow | Output | Refined / `incomplete` / `invalid_input:<reason>` per item, checkpoint | See acceptance. |
+| 4 Accept the return | This Flow | Output | Refined / `held` / `incomplete` / `invalid_input:<reason>` per item, checkpoint | See acceptance. |
 
 The contributor branches join per item: the join needs an explicit disposition from every expected contributor. `not_applicable` carries a short reason; `blocked` names the missing input; an absent answer is `missing_response` and never satisfies the join.
 
@@ -93,7 +93,7 @@ Schema: Refinement · Ticket contracts (inherits Request and Callback).
 
 - Per item: decision and resolution summary, contributor dispositions, `question_cards[]` (the `request_id` of each question card the Coordinator filed on the Product Owner · Question card for a question still open at a hold; never a free-text question list), the QA scenarios with source references and coverage gaps. A held item resumes once when every card it waits on has an answer. A questions comment is written only under the profile's `questions_comment: render`, as a rendering of those cards.
 - For refined items the facilitator's completion write (the profile's completion state, default `Refinement / Done`, read back) through Publisher, with receipt.
-- The Flow's own record: checkpoint, released or kept claims, and the list of `incomplete` items with the pending contributor.
+- The Flow's own record: checkpoint, released or kept claims, the list of `incomplete` items with the pending contributor, and the list of `held` items with what each waits for. The claim on a `held` item is released, unless this run resumes it when its question cards are answered.
 - Text others read (contribution and resolution comments, the resolution summary and the return text) names people by tracker handle only, never with a role label; a role may stay only in internal routing fields.
 
 The QA refinement comment is retained as the scenario source for verification after implementation.

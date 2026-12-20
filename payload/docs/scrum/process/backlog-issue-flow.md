@@ -146,7 +146,7 @@ Detailed sub-stages below. **Future skill** column names the Cadence skill to bu
 | 3.2 | [Refine Backlog](../../../skills/flows/refine-backlog/SKILL.md) | PO, team, Dev, QA | Comments on each story (feedback, concerns, AC tweaks) | unchanged during meeting | No | — |
 | 3.3 | Product Owner reads the comments and decides: accept, revise or defer | Product Owner | Resolution summary comment | [By the decision](../tasks/refinement.md#what-follows-product-owners-decision) | No | `discovery-po-meeting-refinement-resolve` (planned; until then on the card that Refinement Coordinator sends) |
 | 3.4a | Admit an accepted item to Delivery | PO | AC finalized, DoR met | `Delivery / Ready` | **Yes — G4, PO confirms** | — |
-| 3.4b | Revise or defer | Product Owner | Follow-up spikes or refinement tasks | [By the decision](../tasks/refinement.md#what-follows-product-owners-decision) | No | TBD — refinement loop doc |
+| 3.4b | Revise or defer | Product Owner | For a revise, the named change, a follow-up Spike or a split; for a defer, the reason | [By the decision](../tasks/refinement.md#what-follows-product-owners-decision) | No | TBD — refinement loop doc |
 
 Scrum Team input is captured in **comments** during 3.2. Product Owner decides accept, revise or defer on the card that Refinement Coordinator sends. That decision needs no confirmation by a person.
 
