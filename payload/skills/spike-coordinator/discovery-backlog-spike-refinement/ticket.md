@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Spike Coordinator
 
-The card a caller fills to have Spikes investigated up to a Product Owner decision. Attach each Spike with its source evidence and any existing research record and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason. **Definition only:** source and runtime adoption and the exact caller bindings are not yet verified.
+The card a caller fills to have Spikes investigated up to a Product Owner decision. Attach each Spike with its source evidence and any existing research record and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

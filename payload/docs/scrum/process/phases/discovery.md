@@ -30,7 +30,7 @@ Discovery turns ideation outputs into a **prioritized, refined backlog**: Meetin
 | User Stories exist under Epics | GitHub Epic subtasks |
 | DoR met | Testable AC; platform deliverables if applicable |
 | Status | `Delivery / Ready` |
-| Human gate | PO confirms after refinement resolution |
+| Human gate | G4: PO confirms, after Product Owner has accepted the refined item |
 
 **Handoff:** Stories enter [Delivery phase](delivery.md) at delivery admission.
 
@@ -98,7 +98,7 @@ Discovery turns ideation outputs into a **prioritized, refined backlog**: Meetin
 | **Output** | Team comments; updated AC; PO resolution |
 | **Status** | → `Delivery / Ready` or back through [Refine Backlog](../../../../skills/flows/refine-backlog/SKILL.md) |
 | **Skills** | `discovery-po-meeting-refinement-resolve` |
-| **Human gate** | G4 — PO accepts after reading comments |
+| **Human gate** | G4 — the approval before `Delivery / Ready`. Product Owner's decision on the item (accept, revise or defer) comes before it and needs no person |
 
 **Deeper doc (planned):** `discovery/backlog-refinement-process.md`
 
