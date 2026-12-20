@@ -4091,7 +4091,7 @@
     {
       "path": "agents/refinement-coordinator/modules/refine.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "ab25918cce6abaf98690a1e147df5178a78ad6e74557a5b9b52c092fea74e8c0"
+      "sha256": "1c10a41d19054d11463f7febff369da37efa1b170136971624b0f7b61c078e19"
     },
     {
       "path": "agents/senior-developer/context-map.json",
@@ -4826,7 +4826,7 @@
     {
       "path": "skills/refinement-coordinator/discovery-meeting-refinement-hold/ticket.md",
       "owner": "@cadence-garden/scrum-core",
-      "sha256": "100ae17c652098a9b3c4d17985656fac603ce095f886689ff47c23d68b1bd589"
+      "sha256": "1c2e2d2a7bf4252e96a08560e96fb5d5fd72d7b61e34f8e77ec31b5518d7022c"
     },
     {
       "path": "skills/refinement-coordinator/discovery-po-meeting-refinement-facilitate/SKILL.md",
