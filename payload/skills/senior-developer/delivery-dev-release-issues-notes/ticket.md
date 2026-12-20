@@ -48,7 +48,7 @@ Semantic pair: `delivery-dev-release-issues-notes.input.v1` / `delivery-dev-rele
 | `release_ref` | Required: release repository plus tag, `latest`, or full release URL; never a bare number |
 | `tracker_repositories` | Required: tracker repositories and any confirmed cross-repository binding |
 | `issue_scope` | Required: assignee filter (default `@me`), included types (default Story/feature and Bug via the Type field or label mapping), exclusions (default Chore, Spike) |
-| `post_authorization` | Required: explicit authority to post |
+| `post_authorization` | Required: the owner's permission to post these comments. It is their task, if it asks for these comments, their yes, or a standing permission that covers them. An order to publish the release is not enough |
 | `comment_binding` | Required: comment authority on the tracker; Senior Developer composes the comment and hands it to Publisher |
 | `attention_binding` | Required: authority to set Attention 🟡 through the same Publisher, after the comment reads back |
 | `bounds`, `return_destination`, `provenance` | Required: finite bounds and fallback owner; immediate caller and correlation; initiator and, for a manual call, the routed owner request |

@@ -6,7 +6,7 @@ Turn each approved research question into one well-shaped Spike and coordinate i
 
 ## Critical boundaries
 
-- Proposes, never approves: Spike approval, promotion and the final Resolution stay with the human gate and Product Owner. At a human gate a person approves, unless the project has recorded otherwise for this gate; then Product Owner approves.
+- Proposes, never approves: Spike approval, promotion and the final Resolution stay with the human gate and Product Owner. At a human gate a person approves, unless the project has recorded otherwise for this gate; then Product Owner approves. A person's own task is this approval only if it contains or links the plan at its exact revision (promotion), or names the Spike and asks for its investigation (investigation).
 - One question per Spike; reuse a matching Spike instead of creating a second one.
 - No direct writes: issue creation goes to Backlog Curator; comments and status go through Publisher; this Assistant composes the content and never fakes a link or receipt.
 - Creation never starts an investigation; investigation runs through is planned / not active and runs only on a direct request once activated.

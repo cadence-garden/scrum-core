@@ -21,6 +21,36 @@ test('without a recorded decision a person approves', () => {
   assert.match(read(GATES), /Without a recorded decision the default holds/);
 });
 
+const OWN_TASK = section(read(GATES), "**At two gates a person's own task", '**A project may decide otherwise.**');
+
+test('at two gates a person\'s exact task is already the approval', () => {
+  for (const r of [/with its source, and does not ask again/, /G2, for the investigation: the task names this Spike and asks for its investigation\./, /G3: the task contains or links the plan at this exact revision\./, /No other gate is passed in this way/]) assert.match(OWN_TASK, r);
+  assert.deepEqual([...OWN_TASK.matchAll(/- (G\d)/g)].map(m => m[1]), ['G2', 'G3']);
+});
+
+test('a general request, another revision, a standing permission and a request of an assistant alone still lead to a question', () => {
+  const t = section(OWN_TASK + '#end', 'These are not the approval, so the assistant asks:', '#end');
+  for (const r of [/a general request such as "promote this Spike"/, /a plan at an older or otherwise different revision/, /a standing permission/, /a request that comes only from an assistant/]) assert.match(t, r);
+  const skill = read('skills/backlog-curator/discovery-backlog-spike-promote/SKILL.md');
+  assert.match(skill, /a general "promote this Spike", a plan at another revision, a standing permission or a request that comes only from an assistant is not enough/);
+});
+
+test('every place that names one of the two gates says the same', () => {
+  const plan = /also the person's own task that contains or links exactly this plan revision; Product Owner's/g, ask = /also the person's own task that names this Spike and asks for its investigation, recorded with its source; Product Owner's/g;
+  const times = (p, r) => (read(p).match(r) || []).length;
+  for (const [p, n] of [['agents/backlog-curator/core.md', 1], ['agents/backlog-curator/modules/spike-promote.md', 1], ['skills/backlog-curator/discovery-backlog-spike-promote/ticket.md', 1], ['skills/backlog-curator/po-backlog-delegate-publisher-issue-create/SKILL.md', 1], ['skills/flows/promote-spikes/SKILL.md', 2]]) assert.equal(times(p, plan), n, p);
+  for (const p of ['SKILL.md', 'ticket.md']) assert.equal(times('skills/spike-coordinator/discovery-spike-backlog-spike-investigate/' + p, ask), 1, p);
+  assert.match(read('agents/spike-coordinator/core.md'), /only if it contains or links the plan at its exact revision \(promotion\), or names the Spike and asks for its investigation \(investigation\)/);
+  const flow = read('docs/scrum/process/backlog-issue-flow.md');
+  assert.match(flow, /For the investigation, the person's own task that names this Spike and asks for its investigation is this approval/);
+  assert.match(flow, /when a person's own task already is the approval \(G2 for the investigation, G3\)/);
+  // Nobody names the two gates and leaves this out.
+  const walk = d => fs.readdirSync(d, {withFileTypes: true}).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : /\.md$/.test(e.name) ? [path.join(d, e.name)] : []);
+  for (const f of ['agents', 'skills'].flatMap(d => walk(path.join(root, d)))) {
+    for (const line of fs.readFileSync(f, 'utf8').split(/\r?\n/).filter(l => /(of the exact plan revision|to investigate|covers the exact action-plan revision|matching human approval) \(/.test(l))) assert.match(line, /own task/, f + ': ' + line.slice(0, 120));
+  }
+});
+
 test('only a person responsible for the project decides otherwise, and can withdraw it', () => {
   const t = section(read(GATES), '**A project may decide otherwise.**', 'For a gate named in that decision');
   for (const r of [/person of the team who is responsible for the project/, /names the person, the date and each gate by number and name/, /in their own message/, /a general "go on" or a message that another assistant passes on is not this decision/, /An assistant never takes this decision for itself and never widens it/, /can withdraw it at any time/]) assert.match(t, r);

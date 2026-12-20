@@ -132,7 +132,7 @@ Detailed sub-stages below. **Future skill** column names the Cadence skill to bu
 | 2.3 | Spike investigation | Assigned investigator | Spike outcome documented on task | `Spike Refinement / In Progress` | No | Spike execution (TBD skill) |
 | 2.4 | Promote to backlog structure | Backlog Curator | Linked Epic + Story subtasks | Epic and Stories `Refinement / Ready`; Spike `Spike Promotion / Done` | **Yes — PO confirms promotion** | **promote-spikes** |
 
-**Human gate 2 (required):** Human reviews the Spike at `Spike Refinement / Ready` and explicitly approves before promote-spikes runs (or before moving to investigation).
+**Human gate 2 (required):** Human reviews the Spike at `Spike Refinement / Ready` and explicitly approves before promote-spikes runs (or before moving to investigation). For the investigation, the person's own task that names this Spike and asks for its investigation is this approval.
 
 **Reject path:** Spike → `cancelled` or Icebox; no epic promotion.
 
@@ -215,8 +215,8 @@ continuous issue queue) and the status or field that records admission.
 
 ## Human review gates summary
 
-[Who passes a gate](gates/gates-index.md#who-passes-a-gate) says how a project decides otherwise for a gate, and which
-checks always apply.
+[Who passes a gate](gates/gates-index.md#who-passes-a-gate) says how a project decides otherwise for a gate, when a
+person's own task already is the approval (G2 for the investigation, G3), and which checks always apply.
 
 | Gate | Stage | Required? | Who approves | Blocks |
 |------|-------|-----------|--------------|--------|
