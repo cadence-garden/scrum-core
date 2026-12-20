@@ -101,7 +101,7 @@ through the Gardener and is recorded as `provenance`.
 | Accepted | Full OUT, checked evidence, request and revision correlation, remaining gaps | Check OUT and run only the continuation it declared |
 | Blocked | Missing or stale fields or prerequisites, partial results, pending owner, wake condition | Supply the named input; no dependent effects |
 | Failed | Observed error, partial effects, safe checkpoint, next owner | Reconcile real state before any permitted retry |
-| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request of a revised issue stays open | Wait on the card, never on a terminal callback |
+| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request of a revised issue stays open | For a revised issue wait on the card, never on a terminal callback; for any other issue the final result follows |
 
 The receiver fills the result and never invents a route. Receipt, acknowledgement,
 acceptance and the executed continuation are separate facts. A duplicate reply

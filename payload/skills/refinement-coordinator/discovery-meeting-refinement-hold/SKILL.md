@@ -97,10 +97,9 @@ question on the Product Owner · Question card
 (`po-question-card-v1`), with `sources_checked`, options, recommendation, the held
 step and `checkpoint_ref`, and reports a non-terminal `QUESTION_SENT` with its
 `request_id`. Only a revised issue waits for its cards: its request stays open and its
-checkpoint records `waiting_on_cards[]`. When every waited card has an answer at any level,
-or `stub_if_unanswered` applies past `answer_by` (recorded), it resumes once, as the later
-round of the [refinement policy](../../../docs/scrum/tasks/refinement.md#re-refinement-after-questions); with no stub it
-stays held and is reported. A later replacing answer is applied through
+checkpoint records `waiting_on_cards[]`. The
+[refinement policy](../../../docs/scrum/tasks/refinement.md#re-refinement-after-questions)
+says when an issue comes back. A card past `answer_by` with neither an answer nor a stub is reported. A later replacing answer is applied through
 `how_to_undo`, without a second resume. A question a card can carry never ends
 the run with `NEEDS_CONTEXT`.
 
@@ -119,7 +118,7 @@ marks an item for the person, through Publisher.
 | QA contribution and scenarios | QA → discovery-qa-refinement-comment | `refine-qa-contribution-v1` | 2, after Dev |
 | Product Owner resolution | Product Owner → discovery-po-meeting-refinement-resolve | `refine-po-resolution-v1` | 4, complete set only |
 | Architect review | Architect | `refine-arch-review-v1` | **Disabled**: never invited |
-| Question still open at a hold | Product Owner · Product Owner · Question card | `po-question-card-v1` (question card); the card callback resumes a revised issue once | 5 |
+| Question still open at a hold | Product Owner · Product Owner · Question card | `po-question-card-v1` (question card); the refinement policy says when the issue comes back | 5 |
 | Writes: comments (a questions comment only under `questions_comment: render`), Story Points, `Refinement / In Progress` and `Refinement / Done` | Publisher | [Patterns 13 · Write through the Publisher](https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md); the Coordinator composes, Publisher writes and returns the receipt | 1 and 5, with the transition check and a current-status guard |
 
 While `discovery-po-meeting-refinement-resolve` is planned, do not start that Skill. The contribution round runs in full. Each complete set goes to Product Owner on its own card `po-refinement-resolution-card` (preset `refine-po-resolution-v1`), with the operation `product-owner.coordinate.requested` and your recommendation to accept, revise or defer. Product Owner decides, and the item goes on with that decision. Only an item without a decision stays `incomplete`; the return names what is missing. Gate G4, the approval before `Delivery / Ready`, keeps its approver.

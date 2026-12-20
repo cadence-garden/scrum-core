@@ -28,6 +28,36 @@ function results(dir, skip = []) {
   return found;
 }
 
+// A text about refinement that writes its own condition for when an item comes back. Only the policy has one.
+const OWN = /(every|each|all) (waited |its |question )*cards? (has|have|is|are|was|were)|waited card|stub_if_unanswered|gate label: then|skip rule does not apply|saved checkpoint resumes|when its question cards are answered/i;
+const BACK = /\b(resumes?|comes? back|brings? .{0,30}back|selects? it again|is selected again)\b/i;
+const WHEN = /\b(when|once|until|after|unless|if|as soon as)\b/i;
+// Sentences that use the same words for something else, each with its reason.
+const FINE = [
+  /comes? back (unexecuted|untouched|as a gap)/i, // a card that was filled wrongly, not an item
+  /policy\]\([^)]*#re-refinement-after-questions\)\s*says (when|whether)|that policy says when|refinement policy says when|later round is due by the \[refinement policy\]/i, // names the place
+  /this run resumes it/, // who keeps the claim
+  /interrupted mid-batch resumes/, // a pass that was cut off, not an item
+];
+function conditions(dir, skip = []) {
+  const found = [];
+  const walk = d => fs.readdirSync(d, {withFileTypes: true}).forEach(e => {
+    const p = path.join(d, e.name), name = path.relative(dir, p).replace(/\\/g, '/');
+    if (e.isDirectory()) return walk(p);
+    if (!/\.(md|json|ya?ml)$/.test(e.name) || skip.includes(name)) return;
+    const whole = /refine-backlog|refinement-(hold|facilitate|resolve)|modules\/(refine|facilitate|refinement-resolve)\.md|refinement\.md$/.test(name);
+    for (const block of fs.readFileSync(p, 'utf8').replace(/\r/g, '').split(/\n\s*\n|\n(?=\||- |\d+\. )/)) {
+      if (!whole && !/Refine Backlog|refined item|refinement round|ready-for-refinement/.test(block)) continue;
+      for (const s of block.replace(/\s+/g, ' ').split(/(?<=[.;|]) /)) {
+        if (!whole && /Break Down Stories|Refine Spikes|breakdown/.test(s) && !/Refine Backlog/.test(s)) continue;
+        if (OWN.test(s) || BACK.test(s) && WHEN.test(s) && !FINE.some(f => f.test(s))) found.push(`${name}: ${s.slice(0, 220)}`);
+      }
+    }
+  });
+  walk(dir);
+  return found;
+}
+
 test('the refinement policy has one result for each decision', () => {
   const policy = read(POLICY);
   assert.strictEqual(policy.split("\n## What follows Product Owner's decision\n").length, 2);
@@ -70,9 +100,8 @@ test('each decision can be carried out: a later round, the route after an accept
   const flat = p => read(p).replace(/\s+/g, ' ');
   const policy = flat(POLICY), hold = flat('skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md');
   // Revise and defer: the item can come back from where it stands, and Product Owner's decision leads.
-  assert.match(policy, /\*\*Later round\.\*\* An item still in refinement gets a later round/);
-  assert.match(policy, /every change and answer that a revise or a `needed` verdict names, or after a defer only Product Owner's word that the item is looked at again/);
-  assert.match(policy, /selected where it stands, at `Refinement \/ Ready` or `Refinement \/ In Progress`/);
+  assert.match(policy, /\*\*Later round\.\*\* Only this section says when an item comes back to refinement\. An item still in refinement gets a later round/);
+  assert.match(policy, /selected where it stands \(`Ready` or `In Progress`\)/);
   assert.doesNotMatch(policy, /latest verdict decides/i);
   assert.match(flat('skills/flows/refine-backlog/SKILL.md'), /An item with an earlier round is selected only for a later round of the \[refinement policy\]/);
   // Accept: an open question card does not send the item elsewhere.
@@ -83,13 +112,20 @@ test('each decision can be carried out: a later round, the route after an accept
   assert.match(hold, /\*\*held\*\*: Product Owner decided revise or defer/);
 });
 
-test('there is one way back: only a revised item waits for question cards, and its resume is the later round', () => {
-  const flat = p => read(p).replace(/\s+/g, ' ');
-  const policy = flat(POLICY);
-  assert.match(policy, /Only a revised item waits for question cards\. Its run resumes once from the checkpoint, and that resume is the later round: Dev and QA assess again, then Product Owner decides\. After an accept or a defer, answered cards alone bring nothing back\./);
-  // Each text of refinement that speaks of the resume names the later round, and none gives it to every held item.
-  for (const p of ['skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md', 'agents/refinement-coordinator/modules/refine.md', 'skills/flows/refine-backlog/SKILL.md']) {
-    assert.match(flat(p), /resumes? once, as the later round of (the \[refinement policy\]|that policy)/, p);
-    assert.doesNotMatch(flat(p), /held (item|issue|run) resumes|The issue resumes once/i, p);
-  }
+test('only the policy says when an item comes back', () => {
+  // The search finds the conditions that stood in other texts before there was one place.
+  const dir = fs.mkdtempSync(path.join(require('node:os').tmpdir(), 'one-way-back-'));
+  fs.mkdirSync(path.join(dir, 'refine-backlog'));
+  const old = ['The issue resumes once from it when every waited card has an answer at any level.', 'A held item resumes once when every card it waits on has an answer.', 'It is skipped, unless it was returned after Answer Questions removed its gate label: then its saved checkpoint resumes.', 'An item comes back after its answer.', 'Refine Backlog selects it again when the label is gone.'];
+  for (const line of old) { fs.writeFileSync(path.join(dir, 'refine-backlog', 'a.md'), line + '\n'); assert.strictEqual(conditions(dir).length, 1, line); }
+  assert.deepStrictEqual(conditions(payload, [POLICY]), []);
+});
+
+test('the policy gives the whole condition for coming back', () => {
+  const policy = read(POLICY).replace(/\s+/g, ' ');
+  assert.match(policy, /after a revise, or a `needed` verdict without a decision: every change and every answer that it names/);
+  assert.match(policy, /after a defer: Product Owner's word that the item is looked at again, and nothing else/);
+  assert.match(policy, /that resume is the later round: Dev and QA assess again, then Product Owner decides/);
+  assert.match(policy, /\*\*revise\*\* \| Stays in refinement \| When every named change is made and every named question is answered/);
+  for (const p of ['skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md', 'agents/refinement-coordinator/modules/refine.md', 'skills/flows/refine-backlog/SKILL.md']) assert.match(read(p).replace(/\s+/g, ' '), /policy(\]\([^)]*\))? says when an (item|issue) comes back/, p);
 });

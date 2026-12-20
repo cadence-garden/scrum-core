@@ -29,7 +29,7 @@ Only this section says what each decision leads to. Other texts name it and do n
 | Decision, recorded and read back | The item | Then |
 | --- | --- | --- |
 | **accept**: only when no open question can still change what is built or how it is checked. If one can, the decision is revise | Is refined. The completion state of the profile is written: `Refinement / Done` by default, the planning label where the profile works with labels. No further question and no person is needed for this | The approval before `Delivery / Ready` (G4) is a later step of its own |
-| **revise** | Stays in refinement | The named change is made or the question is answered, then the item gets a new round. A new Spike or a split is such a change |
+| **revise** | Stays in refinement | When every named change is made and every named question is answered, the item gets a new round. A new Spike or a split is such a change |
 | **defer** | Stays in refinement; no status is written | Product Owner says when it is looked at again |
 | No decision, because a contribution is missing | Stays in refinement as `incomplete` | The pending contributor is named |
 
@@ -50,16 +50,18 @@ A `needed` aggregate requires at least one open question; if every named questio
 already answered, write `not needed` with a one-sentence reason. While the aggregate is
 `needed`, the Dev estimate is labelled `(provisional)` and no Story Points are written.
 
-**Later round.** An item still in refinement gets a later round, despite its earlier
-refinement comments, when no comment of the next round exists yet and what it waits for
-is recorded on the issue after its latest round: every change and answer that a revise
-or a `needed` verdict names, or after a defer only Product Owner's word that the item is
-looked at again. It is selected where it stands, at `Refinement / Ready` or
-`Refinement / In Progress`; otherwise the already-started skip applies.
+**Later round.** Only this section says when an item comes back to refinement. An item still
+in refinement gets a later round when no comment of the next round exists yet and all it
+waits for is recorded on the issue after its latest round:
 
-Only a revised item waits for question cards. Its run resumes once from the checkpoint,
-and that resume is the later round: Dev and QA assess again, then Product Owner decides.
-After an accept or a defer, answered cards alone bring nothing back.
+- after a revise, or a `needed` verdict without a decision: every change and every answer
+  that it names. A card's stub counts as the answer after its `answer_by`;
+- after a defer: Product Owner's word that the item is looked at again, and nothing else.
+
+It is selected where it stands (`Ready` or `In Progress`); otherwise the already-started
+skip applies. A run that holds a revised item for question cards resumes once
+then, and that resume is the later round: Dev and QA assess again, then Product Owner
+decides. An accepted item does not come back through its cards.
 
 Ambiguous history (round number or answer session unclear) is skipped and reported, never
 run as a duplicate round. Round N reads the earlier rounds and what was recorded since,
