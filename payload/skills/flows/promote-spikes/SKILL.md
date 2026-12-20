@@ -29,7 +29,7 @@ Standard: Flow standard. Exemplar: [Refine Backlog](../refine-backlog/SKILL.md).
 | --- | --- |
 | Source | An open, unarchived Spike on the board the profile's binding names, with a stable Resolution permalink and revision. |
 | Queue | Default: Flow `Spike Promotion`, Status `Ready`. The selection step claims the item and verifies `In Progress` before dispatch. |
-| Approval | The Resolution is accepted by the lead PO and a human approval (also the person's own task that contains or links exactly this plan revision; Product Owner's, where the project has recorded otherwise for this gate) covers the exact action-plan revision. Findings without an accepted plan are not selected. |
+| Approval | The Resolution is accepted by the lead PO and a human approval (also the person's own task that asks to promote this Spike and contains or links exactly this plan revision; Product Owner's, where the project has recorded otherwise for this gate) covers the exact action-plan revision. Findings without an accepted plan are not selected. |
 | Order | Ascending numeric `Order`, unranked last; ties by issue URL or item ID. |
 | Limit | One Spike per invocation (the Skill's per-call input). |
 | Profile | The launching variant's profile; it declares the status Skill used for status effects. |
@@ -78,7 +78,7 @@ Schema: Promote Spikes · Ticket contracts (inherits Request and Callback). Conc
 | Recipient / target | Backlog Curator / Skill; Flow preset, Skill and contract revisions pinned. |
 | Input selection | Source Spike and its research, the accepted Resolution permalink and revision, the approved action list with stable action IDs, payloads, destinations and dependency endpoints. |
 | Prior work | The existing artifact map and receipts per action identity; pass checkpoint. |
-| Scope and authority | Human approval of the exact plan revision (also the person's own task that contains or links exactly this plan revision; Product Owner's, where the project has recorded otherwise for this gate); permitted create, update, link, document and status effects and their destinations. No iteration selection, Delivery, merge or release. |
+| Scope and authority | Human approval of the exact plan revision (also the person's own task that asks to promote this Spike and contains or links exactly this plan revision; Product Owner's, where the project has recorded otherwise for this gate); permitted create, update, link, document and status effects and their destinations. No iteration selection, Delivery, merge or release. |
 | Bindings | the create Skill on its ticket, the update Skill on its ticket, the profile's status Skill and its ticket, Publisher document persistence; all writes through Publisher. |
 | Bounds | Finite overall and per-action budgets, attempt cap and used count, stop condition, fallback owner. |
 | Return route | Exact immediate destination; correlation, original return chain and checkpoint saved before handoff. |

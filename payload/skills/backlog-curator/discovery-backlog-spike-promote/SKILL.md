@@ -15,7 +15,7 @@ A Spike ends with an accepted lead PO Resolution and a human-approved action pla
 
 It starts at an accepted Resolution. It never reopens findings, never runs research, never ranks, selects an iteration or reorders unrelated items, and never delivers, merges or releases. Investigation and the Resolution belong to Refine Spikes and the lead PO.
 
-**Executor.** Backlog Curator. Product Owner keeps Resolution acceptance; the human gate covers the actual plan at its exact revision. A person gives the human approval, unless the project has recorded otherwise for this gate; then Product Owner approves the plan at its exact revision. The approval may already stand in the person's own task, if that task contains or links the plan at this exact revision; a general "promote this Spike", a plan at another revision, a standing permission or a request that comes only from an assistant is not enough ([Who passes a gate](../../../docs/scrum/process/gates/gates-index.md#who-passes-a-gate)).
+**Executor.** Backlog Curator. Product Owner keeps Resolution acceptance; the human gate covers the actual plan at its exact revision. A person gives the human approval, unless the project has recorded otherwise for this gate; then Product Owner approves the plan at its exact revision. The approval may already stand in the person's own task, if that task asks to promote this Spike and contains or links the plan at this exact revision; a general "promote this Spike", a task that only asks to read, check or change the plan, a plan at another revision, a standing permission or a request that comes only from an assistant is not enough ([Who passes a gate](../../../docs/scrum/process/gates/gates-index.md#who-passes-a-gate)).
 
 ## Who calls it
 
@@ -35,7 +35,7 @@ One filled [ticket.md](ticket.md):
 | Field | Required content |
 | --- | --- |
 | `source` | The source Spike, its research and full discussion, the accepted Resolution permalink and revision, and the map of existing artifacts |
-| `approval` | Revision or digest of the concrete action plan and the matching human approval; accepted findings alone approve no new change |
+| `approval` | Revision or digest of the concrete action plan and the matching human approval, as [Who passes a gate](../../../docs/scrum/process/gates/gates-index.md#who-passes-a-gate) describes it; accepted findings alone approve no new change |
 | `actions[]` | Per action: stable `action_id`, intent (`create`, `update`, `link`, `skip`, `defer`), exact payload, destination, parent and dependency endpoints, read-back criteria. An explicitly empty list is valid |
 | `profile` | The selected installed process profile and binding revision |
 | `bindings` | The owner handoffs listed below, Dev-authored technical payloads where needed, review and attention constraints, recovery receipts |

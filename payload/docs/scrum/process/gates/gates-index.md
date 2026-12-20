@@ -17,11 +17,12 @@ its recommendation and leaves the approval to that person. Other work goes on me
 the approval, with its source, and does not ask again:
 
 - G2, for the investigation: the task names this Spike and asks for its investigation.
-- G3: the task contains or links the plan at this exact revision.
+- G3: the task asks to promote this Spike and contains or links the plan at this exact revision.
 
 These are not the approval, so the assistant asks: a general request such as "promote this
-Spike", a plan at an older or otherwise different revision, a standing permission, and a
-request that comes only from an assistant. No other gate is passed in this way.
+Spike", a task that only asks to read, check or change the plan, a plan at an older or
+otherwise different revision, a standing permission, and a request that comes only from an
+assistant. No other gate is passed in this way.
 
 **A project may decide otherwise.** A person of the team who is responsible for the project
 decides once which gates the role that owns them may pass. The decision stands in the

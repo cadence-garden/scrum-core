@@ -24,23 +24,23 @@ test('without a recorded decision a person approves', () => {
 const OWN_TASK = section(read(GATES), "**At two gates a person's own task", '**A project may decide otherwise.**');
 
 test('at two gates a person\'s exact task is already the approval', () => {
-  for (const r of [/with its source, and does not ask again/, /G2, for the investigation: the task names this Spike and asks for its investigation\./, /G3: the task contains or links the plan at this exact revision\./, /No other gate is passed in this way/]) assert.match(OWN_TASK, r);
+  for (const r of [/with its source, and does not ask again/, /G2, for the investigation: the task names this Spike and asks for its investigation\./, /G3: the task asks to promote this Spike and contains or links the plan at this exact revision\./, /No other gate is passed in this way/]) assert.match(OWN_TASK, r);
   assert.deepEqual([...OWN_TASK.matchAll(/- (G\d)/g)].map(m => m[1]), ['G2', 'G3']);
 });
 
 test('a general request, another revision, a standing permission and a request of an assistant alone still lead to a question', () => {
   const t = section(OWN_TASK + '#end', 'These are not the approval, so the assistant asks:', '#end');
-  for (const r of [/a general request such as "promote this Spike"/, /a plan at an older or otherwise different revision/, /a standing permission/, /a request that comes only from an assistant/]) assert.match(t, r);
+  for (const r of [/a general request such as "promote this Spike"/, /a task that only asks to read, check or change the plan/, /a plan at an older or otherwise different revision/, /a standing permission/, /a request that comes only from an assistant/]) assert.match(t, r);
   const skill = read('skills/backlog-curator/discovery-backlog-spike-promote/SKILL.md');
-  assert.match(skill, /a general "promote this Spike", a plan at another revision, a standing permission or a request that comes only from an assistant is not enough/);
+  assert.match(skill, /a general "promote this Spike", a task that only asks to read, check or change the plan, a plan at another revision, a standing permission or a request that comes only from an assistant is not enough/);
 });
 
 test('every place that names one of the two gates says the same', () => {
-  const plan = /also the person's own task that contains or links exactly this plan revision; Product Owner's/g, ask = /also the person's own task that names this Spike and asks for its investigation, recorded with its source; Product Owner's/g;
+  const plan = /also the person's own task that asks to promote this Spike and contains or links exactly this plan revision; Product Owner's/g, ask = /also the person's own task that names this Spike and asks for its investigation, recorded with its source; Product Owner's/g;
   const times = (p, r) => (read(p).match(r) || []).length;
   for (const [p, n] of [['agents/backlog-curator/core.md', 1], ['agents/backlog-curator/modules/spike-promote.md', 1], ['skills/backlog-curator/discovery-backlog-spike-promote/ticket.md', 1], ['skills/backlog-curator/po-backlog-delegate-publisher-issue-create/SKILL.md', 1], ['skills/flows/promote-spikes/SKILL.md', 2]]) assert.equal(times(p, plan), n, p);
   for (const p of ['SKILL.md', 'ticket.md']) assert.equal(times('skills/spike-coordinator/discovery-spike-backlog-spike-investigate/' + p, ask), 1, p);
-  assert.match(read('agents/spike-coordinator/core.md'), /only if it contains or links the plan at its exact revision \(promotion\), or names the Spike and asks for its investigation \(investigation\)/);
+  assert.match(read('agents/spike-coordinator/core.md'), /only if it asks to promote the Spike and contains or links the plan at its exact revision \(promotion\), or names the Spike and asks for its investigation \(investigation\)/);
   const flow = read('docs/scrum/process/backlog-issue-flow.md');
   assert.match(flow, /For the investigation, the person's own task that names this Spike and asks for its investigation is this approval/);
   assert.match(flow, /when a person's own task already is the approval \(G2 for the investigation, G3\)/);
