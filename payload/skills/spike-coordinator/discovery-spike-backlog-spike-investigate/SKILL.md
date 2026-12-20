@@ -32,7 +32,7 @@ For one approved Spike, state the question, the evidence it needs, the repositor
 | --- | --- |
 | `spike_ref` | One repository-qualified Spike with its current revision |
 | `objectives_ref` | The Investigation Objectives comment |
-| `approval` | The Spike is in its refinement-entry status, or a recorded human approval to investigate |
+| `approval` | The Spike is in its refinement-entry status, or a recorded human approval to investigate (also the person's own task that names this Spike and asks for its investigation, recorded with its source; Product Owner's, where the project has recorded otherwise for this gate) |
 | `repository`, `time_box` | Selected repository and time box for Dev |
 | `dev_binding` | Senior Developer, `refinement-spike` contribution case (read-only) |
 | `process_profile` | The selected profile and its binding revision; context only |

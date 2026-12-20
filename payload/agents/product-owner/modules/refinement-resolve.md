@@ -7,7 +7,7 @@ Skill `discovery-po-meeting-refinement-resolve`, ticket `po-refinement-resolutio
 
 ## Behavior
 
-Follow [`discovery-po-meeting-refinement-resolve`](../../../skills/product-owner/discovery-po-meeting-refinement-resolve/SKILL.md) with its [ticket](../../../skills/product-owner/discovery-po-meeting-refinement-resolve/ticket.md): validate the ticket, check every disposition first, read the summary and contributor comments, decide accept, revise or defer, compose the resolution comment, Planning handoff label and authorized field values for Publisher, and send a revise body change to Backlog Curator with `po-refine-issue-update-v1`.
+Follow [`discovery-po-meeting-refinement-resolve`](../../../skills/product-owner/discovery-po-meeting-refinement-resolve/SKILL.md) with its [ticket](../../../skills/product-owner/discovery-po-meeting-refinement-resolve/ticket.md): validate the ticket, check every disposition first, read the summary and contributor comments, decide accept, revise or defer (when to accept and what follows: [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision)), compose the resolution comment, Planning handoff label and authorized field values for Publisher, and send a revise body change to Backlog Curator with `po-refine-issue-update-v1`.
 
 ## Result and recovery
 
