@@ -89,7 +89,7 @@ through the Gardener and is recorded as `provenance`.
 | `items[].qa_plan_ref`, `qa_plan_revision` | QA's refinement comment and revision, or null with the open obligation |
 | `items[].estimate` | Eligible Dev estimate, or null with reason |
 | `items[].next_action` | Recommended next step and owner, kept apart from transitions already made |
-| `items[].status_write` | `Refinement / In Progress` at start, `Refinement / Done` on a recorded accept, or held; Publisher receipt (pair items: Status only) |
+| `items[].status_write` | `Refinement / In Progress` at start, then what the [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision) says for the decision; Publisher receipt (pair items: Status only) |
 | `checkpoint_ref`, `remaining_work` | Continuation for unfinished issues of this set only; a hold records `waiting_on_cards[]` |
 | `questions_comment` | Under `render` only: the comment link and readback; it lists exactly the `request_id`s in `items[].question_cards[]`. Under `none`: no comment |
 | `delivered_count`, `processed_count`, `invalid_count` | Reconciled counts |

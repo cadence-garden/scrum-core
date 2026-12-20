@@ -38,7 +38,7 @@ A created item enters at the Ready status of a Flow whose types include its type
 | Spike Promotion | Ready | In Progress | backlog-curator | `promote-spikes` | claim |
 | Spike Promotion | In Progress | Done | backlog-curator | `promote-spikes`, `discovery-backlog-spike-promote` | every approved action has its verified artifact |
 | Refinement | Ready | In Progress | refinement-coordinator | `refine-backlog` | claim |
-| Refinement | In Progress | Done | refinement-coordinator | `refine-backlog`, `discovery-po-meeting-refinement-facilitate` | facilitation summary exists and the completion state reads back |
+| Refinement | In Progress | Done | refinement-coordinator | `refine-backlog`, `discovery-po-meeting-refinement-facilitate` | facilitation summary exists, the item is refined by the refinement policy, and the completion state reads back |
 | Technical Breakdown | Ready | In Progress | senior-developer | `break-down-stories` | claim |
 | Technical Breakdown | In Progress | Done | senior-developer | `break-down-stories` | plan, tasks and coverage read back |
 | Delivery | Ready | In Progress | senior-developer | `implement-stories`, `delivery-dev-story-ship` | claim; a Dev child Task starts under an admitted In Progress parent |

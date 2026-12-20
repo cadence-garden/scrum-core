@@ -56,7 +56,7 @@ flowchart LR
   S --> D[Fill ticket, send to Refinement Coordinator]
   D --> R[Entry Skill: Dev, QA, then PO per item]
   R --> A{Return acceptance}
-  A -->|complete set + PO resolution| OK[Record refined]
+  A -->|complete set + decision| OK[Record what the refinement policy says]
   A -->|missing disposition| INC[Record incomplete + pending contributor]
   A -->|invalid_input| DROP[Release claim, re-select later]
 ```
@@ -103,7 +103,7 @@ The QA refinement comment is retained as the scenario source for verification af
 An item counts as refined only when all of these hold, verified from the returned output and receipts:
 
 1. Every expected contributor returned `contributed`, `not_applicable` (with reason) or `blocked` (with the missing input); none is `missing_response`.
-2. Product Owner resolved the item after that complete set.
+2. Product Owner's decision after that complete set makes the item refined by the [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision).
 3. The facilitation summary exists and the readback shows the declared completion state (default `Refinement / Done`). A missing or failed status binding is recorded as a partial outcome, not as Done.
 4. The return correlates with the request ID, Skill and contract revisions sent.
 

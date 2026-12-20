@@ -54,7 +54,7 @@ they match.
 | `questions` | Open questions with source mapping |
 | `estimate` | Eligible Story estimate, or null |
 | `authority` | The permitted Planning handoff label change on accept (refinement label to planning label, where the profile uses one), field changes and remaining human gates; no attention labels |
-| `publication_binding` | Verified Publisher route: the Product Owner composes, Publisher writes and returns readback; defer writes no status |
+| `publication_binding` | Verified Publisher route: the Product Owner composes, Publisher writes and returns readback |
 
 ## OUT · Resolution
 

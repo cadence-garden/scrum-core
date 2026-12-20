@@ -8,9 +8,8 @@ Admitted work proceeds through ordered Dev and QA contributions and PO facilitat
 its own attention label does not interrupt that same admitted invocation.
 
 After successful read-back of all required contributions, the item goes to Product Owner, who decides
-accept, revise or defer. Once an accept is recorded and read back, Refinement Coordinator requests
-Status Done from Publisher; on revise or defer the item stays in Refinement. Read back
-Refinement / Done to confirm the pass while retaining issue state and human review. Preserve the entry skip and report
+accept, revise or defer. [What follows](#what-follows-product-owners-decision) stands below. Read back
+the completion state to confirm the pass while retaining issue state and human review. Preserve the entry skip and report
 incomplete checks or failed status writes as incomplete.
 
 Resolve logical type and functional nature independently before estimation. Only a
@@ -22,6 +21,19 @@ preserves the eligible final estimate and has Publisher write the existing Story
 when supported, and never clears an existing field without separate authority. Absence does not block refinement or authorize field creation or
 changed authentication. Failed writes remain partial outcomes. Preserve unresolved
 questions and human planning-readiness decisions. Read the relevant source/design evidence and required role contributions.
+
+## What follows Product Owner's decision
+
+Only this section says what each decision leads to. Other texts name it and do not repeat it.
+
+| Decision, recorded and read back | The item | Then |
+| --- | --- | --- |
+| **accept**: only when no open question can still change what is built or how it is checked. If one can, the decision is revise | Is refined. The completion state of the profile is written: `Refinement / Done` by default, the planning label where the profile works with labels. No further question and no person is needed for this | The approval before `Delivery / Ready` (G4) is a later step of its own |
+| **revise** | Stays in refinement | The named change is made or the question is answered, then the item gets a new round. A new Spike or a split is such a change |
+| **defer** | Stays in refinement; no status is written | Product Owner says when it is looked at again |
+| No decision, because a contribution is missing | Stays in refinement as `incomplete` | The pending contributor is named |
+
+An open question that can change neither goes on as a question card of its own and does not hold back the accept.
 
 ## Re-refinement after Questions
 

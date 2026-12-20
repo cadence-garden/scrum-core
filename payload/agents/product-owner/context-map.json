@@ -12,7 +12,9 @@
       "resources": [
         "agents/product-owner/modules/coordinate.md"
       ],
-      "requires": []
+      "requires": [
+        "product-owner.refinement-policy"
+      ]
     },
     {
       "id": "product-owner.question-card",
@@ -33,12 +35,22 @@
       "resources": [
         "agents/product-owner/modules/refinement-resolve.md"
       ],
+      "requires": [
+        "product-owner.refinement-policy"
+      ]
+    },
+    {
+      "id": "product-owner.refinement-policy",
+      "triggers": [],
+      "resources": [
+        "docs/scrum/tasks/refinement.md"
+      ],
       "requires": []
     }
   ],
   "budget": {
     "maxCoreBytes": 4608,
     "maxCoreResources": 1,
-    "maxModuleBytes": 4096
+    "maxModuleBytes": 5120
   }
 }

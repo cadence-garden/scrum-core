@@ -80,23 +80,23 @@ The Coordinator receives the filled card, checks it and runs these steps.
    Verify criteria, dependencies, the estimate or the decomposition, and sort open
    questions and readiness. Contributions stay comment-only.
 5. **Publish and return.** Prepare every allowed change locally, have Publisher apply
-   it and read it back. Per issue: once an accept is recorded and verified it moves
-   to `Refinement / Done` (ticket-contract pair items: Status `Done` only). An issue
-   held by a missing answer, a `revise` or `defer` decision or an open question stays in
-   `Refinement / In Progress` with the pending contributor or its question cards
-   named (see *Open questions at a hold*). This Skill writes no Attention. There is
+   it and read it back. Per issue, the
+   [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision)
+   says what follows the decision (ticket-contract pair items: the Status only). A held
+   issue names the pending contributor or its question cards
+   (see *Open questions at a hold*). This Skill writes no Attention. There is
    no move of the whole set at once. Return the output ticket to the caller.
 
 ### Open questions at a hold
 
 Contribution comments (Dev, QA, the facilitation summary) keep their numbered
 questions; the Product Owner resolution answers them in this run. Only a question
-still open at the hold becomes a card: the Coordinator files one
+still open after that becomes a card: the Coordinator files one
 question card per
 question on the Product Owner · Question card
 (`po-question-card-v1`), with `sources_checked`, options, recommendation, the held
 step and `checkpoint_ref`, and reports a non-terminal `QUESTION_SENT` with its
-`request_id`; the request stays open. The checkpoint records `waiting_on_cards[]`.
+`request_id`; the request of a held issue stays open. Its checkpoint records `waiting_on_cards[]`.
 The issue resumes once from it when every waited card has an answer at any level,
 or when `stub_if_unanswered` applies past `answer_by` (recorded); with no stub it
 stays held and is reported. A later replacing answer is applied through
@@ -145,14 +145,14 @@ One result per delivered issue, in the order delivered:
 
 - **refined**: contributor answers (`contributions[]` with role and disposition), the
   Product Owner decision, verified criteria and dependencies, an eligible Dev estimate
-  or null with the reason, the QA comment link and revision, and
-  `Refinement / Done`;
+  or null with the reason, the QA comment link and revision, and the
+  completion state read back;
 - **held** or **incomplete**: still in Refinement, naming the pending contributor,
   with `question_cards[]` listing the `request_id` of each card filed for a question
   still open (never a free-text question list);
 - **`invalid_input:<reason>`**: returned untouched.
 
-Each Story records its `question_cards[]` or its planning eligibility for the
+Each Story records its `question_cards[]` and, once refined, its planning eligibility for the
 selected profile's return router. A decomposed Epic stays where it is. This Skill
 moves nothing onward: after `Refinement / Done` the profile's router sends a Story
 with open question cards to Questions and a planning-eligible Story to Planning.
@@ -168,11 +168,9 @@ flowchart TD
   D --> Q["QA contribution and scenarios, Dev as predecessor"]
   Q --> K{"Every expected contributor answered?"}
   K -->|No| I["Stays In Progress as incomplete; pending contributor named"]
-  K -->|Yes| P{"Product Owner decision"}
-  P -->|accept| G["Publisher: comments and Refinement / Done"]
-  P -->|"revise or defer"| J["Stays in Refinement; each open question filed as a question card, QUESTION_SENT"]
+  K -->|Yes| P["Product Owner decision"]
+  P --> G["Publisher: comments and what the refinement policy says for the decision; each question still open filed as a question card"]
   G --> R["Per-issue result to the caller"]
-  J --> R
   I --> R
 ```
 

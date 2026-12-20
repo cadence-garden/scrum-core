@@ -58,8 +58,8 @@ flowchart TD
   C -->|yes| R["Read item, summary, contributor comments"]
   R --> D{"Product decision"}
   D -->|accept| A["Planning handoff: label moves to the planning label where the profile uses one"]
-  D -->|revise| E["Item stays in refinement; exact body change to Backlog Curator"]
-  D -->|defer| F["Item stays in refinement; no status write"]
+  D -->|revise| E["Exact body change to Backlog Curator"]
+  D -->|defer| F["Reason, and when the item is looked at again"]
   A --> P["Compose resolution comment and values; hand to Publisher"]
   E --> P
   F --> P
@@ -73,18 +73,18 @@ flowchart TD
    is still pending; the item stays in refinement as `incomplete`, and no decision
    is taken from a partial set.
 3. **Read** the item, the facilitation summary and each contributor comment.
-4. **Decide.**
-   - **accept** hands the item to Planning: records refinement as done, and
-     where the selected profile works with labels and the item carries the
+4. **Decide.** When to accept and what follows each decision stands in the
+   [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision).
+   This Skill hands over:
+   - **accept**: where the selected profile works with labels and the item carries the
      refinement label, the label changes to the profile's planning label. Planning
      picks items by that label, so this is a selection requirement, not an alert;
      alerts use the Attention field.
-   - **revise** keeps the item in refinement. The exact body change goes to Backlog
+   - **revise**: the exact body change goes to Backlog
      Curator
      for Update authorized issue
      with preset `po-refine-issue-update-v1`.
-   - **defer** leaves the item where step 5 puts it; no status is written.
-     A freeze status is used only on a board that offers one.
+   - **defer**: the reason, and when the item is looked at again.
 5. **Compose and hand over.** Write the resolution comment in the layout below, plus
    the label change and the authorized field values, and hand them to
    Publisher
