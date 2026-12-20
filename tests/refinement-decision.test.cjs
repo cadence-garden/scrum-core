@@ -70,8 +70,8 @@ test('each decision can be carried out: a later round, the route after an accept
   const flat = p => read(p).replace(/\s+/g, ' ');
   const policy = flat(POLICY), hold = flat('skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md');
   // Revise and defer: the item can come back from where it stands, and Product Owner's decision leads.
-  assert.match(policy, /\*\*Later round\.\*\* An item that is still in refinement gets a later round/);
-  assert.match(policy, /the change or the answers that a revise or a `needed` verdict names, or for Product Owner's word that a deferred item is looked at again/);
+  assert.match(policy, /\*\*Later round\.\*\* An item still in refinement gets a later round/);
+  assert.match(policy, /every change and answer that a revise or a `needed` verdict names, or after a defer only Product Owner's word that the item is looked at again/);
   assert.match(policy, /selected where it stands, at `Refinement \/ Ready` or `Refinement \/ In Progress`/);
   assert.doesNotMatch(policy, /latest verdict decides/i);
   assert.match(flat('skills/flows/refine-backlog/SKILL.md'), /An item with an earlier round is selected only for a later round of the \[refinement policy\]/);
@@ -81,4 +81,15 @@ test('each decision can be carried out: a later round, the route after an accept
   // Revise and defer have a result of their own, beside `incomplete` for a missing contribution.
   for (const p of ['skills/refinement-coordinator/discovery-meeting-refinement-hold/ticket.md', 'agents/refinement-coordinator/modules/refine.md', 'skills/flows/refine-backlog/SKILL.md']) assert.match(read(p), /`held`/, p);
   assert.match(hold, /\*\*held\*\*: Product Owner decided revise or defer/);
+});
+
+test('there is one way back: only a revised item waits for question cards, and its resume is the later round', () => {
+  const flat = p => read(p).replace(/\s+/g, ' ');
+  const policy = flat(POLICY);
+  assert.match(policy, /Only a revised item waits for question cards\. Its run resumes once from the checkpoint, and that resume is the later round: Dev and QA assess again, then Product Owner decides\. After an accept or a defer, answered cards alone bring nothing back\./);
+  // Each text of refinement that speaks of the resume names the later round, and none gives it to every held item.
+  for (const p of ['skills/refinement-coordinator/discovery-meeting-refinement-hold/SKILL.md', 'agents/refinement-coordinator/modules/refine.md', 'skills/flows/refine-backlog/SKILL.md']) {
+    assert.match(flat(p), /resumes? once, as the later round of (the \[refinement policy\]|that policy)/, p);
+    assert.doesNotMatch(flat(p), /held (item|issue|run) resumes|The issue resumes once/i, p);
+  }
 });

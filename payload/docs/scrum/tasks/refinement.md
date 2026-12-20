@@ -50,15 +50,18 @@ A `needed` aggregate requires at least one open question; if every named questio
 already answered, write `not needed` with a one-sentence reason. While the aggregate is
 `needed`, the Dev estimate is labelled `(provisional)` and no Story Points are written.
 
-**Later round.** An item that is still in refinement gets a later round, despite its
-earlier refinement comments, when both are true: what it waits for is recorded on the issue
-after its latest round, and no comment of the next round exists yet. It waits for the
-change or the answers that a revise or a `needed` verdict names, or for Product Owner's
-word that a deferred item is looked at again. It is selected where it stands, at
-`Refinement / Ready` or `Refinement / In Progress`, without a move back; otherwise the
-already-started skip applies. Ambiguous history (round number or answer session unclear)
-is skipped and reported, never run as a duplicate round. Round N reads the earlier rounds
-and what was recorded since first, has Publisher publish only what changed under the same
-headings with `(round N)` appended, and ends with a new verdict. The verdict only says
-whether answers need a further round; Product Owner's decision says what follows. Each
-composing process keeps only its return-routing row.
+**Later round.** An item still in refinement gets a later round, despite its earlier
+refinement comments, when no comment of the next round exists yet and what it waits for
+is recorded on the issue after its latest round: every change and answer that a revise
+or a `needed` verdict names, or after a defer only Product Owner's word that the item is
+looked at again. It is selected where it stands, at `Refinement / Ready` or
+`Refinement / In Progress`; otherwise the already-started skip applies.
+
+Only a revised item waits for question cards. Its run resumes once from the checkpoint,
+and that resume is the later round: Dev and QA assess again, then Product Owner decides.
+After an accept or a defer, answered cards alone bring nothing back.
+
+Ambiguous history (round number or answer session unclear) is skipped and reported, never
+run as a duplicate round. Round N reads the earlier rounds and what was recorded since,
+has Publisher publish only what changed under the same headings with `(round N)` appended,
+and ends with a new verdict. Product Owner's decision, not the verdict, says what follows.

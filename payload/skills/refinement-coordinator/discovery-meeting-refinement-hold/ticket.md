@@ -90,7 +90,7 @@ through the Gardener and is recorded as `provenance`.
 | `items[].estimate` | Eligible Dev estimate, or null with reason |
 | `items[].next_action` | Recommended next step and owner, kept apart from transitions already made |
 | `items[].status_write` | `Refinement / In Progress` at start, then what the [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision) says for the decision; Publisher receipt (pair items: Status only) |
-| `checkpoint_ref`, `remaining_work` | Continuation for unfinished issues of this set only; a hold records `waiting_on_cards[]` |
+| `checkpoint_ref`, `remaining_work` | Continuation for unfinished issues of this set only; a revised issue records `waiting_on_cards[]` |
 | `questions_comment` | Under `render` only: the comment link and readback; it lists exactly the `request_id`s in `items[].question_cards[]`. Under `none`: no comment |
 | `delivered_count`, `processed_count`, `invalid_count` | Reconciled counts |
 
@@ -101,7 +101,7 @@ through the Gardener and is recorded as `provenance`.
 | Accepted | Full OUT, checked evidence, request and revision correlation, remaining gaps | Check OUT and run only the continuation it declared |
 | Blocked | Missing or stale fields or prerequisites, partial results, pending owner, wake condition | Supply the named input; no dependent effects |
 | Failed | Observed error, partial effects, safe checkpoint, next owner | Reconcile real state before any permitted retry |
-| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request of a held issue stays open | Wait on the card, never on a terminal callback |
+| `QUESTION_SENT` (non-terminal) | The `request_id` of a question card filed at a hold; the request of a revised issue stays open | Wait on the card, never on a terminal callback |
 
 The receiver fills the result and never invents a route. Receipt, acknowledgement,
 acceptance and the executed continuation are separate facts. A duplicate reply

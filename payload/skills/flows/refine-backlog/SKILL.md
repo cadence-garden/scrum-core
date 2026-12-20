@@ -91,9 +91,9 @@ Schema: Refinement · Ticket contracts (inherits Request and Callback).
 
 ## Outputs
 
-- Per item: decision and resolution summary, contributor dispositions, `question_cards[]` (the `request_id` of each question card the Coordinator filed on the Product Owner · Question card for a question still open at a hold; never a free-text question list), the QA scenarios with source references and coverage gaps. A held item resumes once when every card it waits on has an answer. A questions comment is written only under the profile's `questions_comment: render`, as a rendering of those cards.
+- Per item: decision and resolution summary, contributor dispositions, `question_cards[]` (the `request_id` of each question card the Coordinator filed on the Product Owner · Question card for a question still open at a hold; never a free-text question list), the QA scenarios with source references and coverage gaps. Only a revised item waits for its cards; it resumes once, as the later round of the [refinement policy](../../../docs/scrum/tasks/refinement.md#re-refinement-after-questions). A questions comment is written only under the profile's `questions_comment: render`, as a rendering of those cards.
 - For refined items the facilitator's completion write (the profile's completion state, default `Refinement / Done`, read back) through Publisher, with receipt.
-- The Flow's own record: checkpoint, released or kept claims, the list of `incomplete` items with the pending contributor, and the list of `held` items with what each waits for. The claim on a `held` item is released, unless this run resumes it when its question cards are answered.
+- The Flow's own record: checkpoint, released or kept claims, the list of `incomplete` items with the pending contributor, and the list of `held` items with what each waits for. A revised item that waits for question cards keeps its claim, because this run resumes it; the claim on any other `held` item is released.
 - Text others read (contribution and resolution comments, the resolution summary and the return text) names people by tracker handle only, never with a role label; a role may stay only in internal routing fields.
 
 The QA refinement comment is retained as the scenario source for verification after implementation.
