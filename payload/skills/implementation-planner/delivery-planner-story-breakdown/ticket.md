@@ -5,8 +5,7 @@ Skill: [delivery-planner-story-breakdown](SKILL.md) · Owner: Implementation Pla
 The card for the [Story breakdown Skill](SKILL.md). The caller fills it, attaches the
 Story and its acceptance criteria and sends both to
 Implementation Planner.
-The Skill owns this template; each caller owns its preset. This is a definition, not a
-live binding: the executor and dispatch bindings need verification before a run.
+The Skill owns this template; each caller owns its preset.
 
 **Purpose.** Advice for one Story: proposed implementation subtasks, each tied to the
 criteria it serves, with dependencies and order, returned for review.

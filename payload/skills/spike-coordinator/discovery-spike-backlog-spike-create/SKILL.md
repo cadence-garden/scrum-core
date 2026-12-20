@@ -98,6 +98,5 @@ Effects only through Backlog Curator and Publisher. No investigation, status cha
 | `agent` | spike-coordinator |
 | compute | drafting |
 | Limits | One question or Spike per call; the ticket supplies bounds, attempts and fallback owner |
-| Readiness | Authored contract only; Publisher's general issue-create binding is not verified |
 
 Worked example: Notes → Spike.

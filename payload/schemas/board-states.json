@@ -28,7 +28,7 @@
     {"flow": "Spike Promotion", "from": "Ready", "to": "In Progress", "role": "backlog-curator", "capabilities": ["promote-spikes"], "note": "claim"},
     {"flow": "Spike Promotion", "from": "In Progress", "to": "Done", "role": "backlog-curator", "capabilities": ["promote-spikes", "discovery-backlog-spike-promote"], "note": "every approved action has its verified artifact"},
     {"flow": "Refinement", "from": "Ready", "to": "In Progress", "role": "refinement-coordinator", "capabilities": ["refine-backlog"], "note": "claim"},
-    {"flow": "Refinement", "from": "In Progress", "to": "Done", "role": "refinement-coordinator", "capabilities": ["refine-backlog", "discovery-po-meeting-refinement-facilitate"], "note": "facilitation summary exists and the completion state reads back"},
+    {"flow": "Refinement", "from": "In Progress", "to": "Done", "role": "refinement-coordinator", "capabilities": ["refine-backlog", "discovery-po-meeting-refinement-facilitate"], "note": "facilitation summary exists, the item is refined by the refinement policy, and the completion state reads back"},
     {"flow": "Technical Breakdown", "from": "Ready", "to": "In Progress", "role": "senior-developer", "capabilities": ["break-down-stories"], "note": "claim"},
     {"flow": "Technical Breakdown", "from": "In Progress", "to": "Done", "role": "senior-developer", "capabilities": ["break-down-stories"], "note": "plan, tasks and coverage read back"},
     {"flow": "Delivery", "from": "Ready", "to": "In Progress", "role": "senior-developer", "capabilities": ["implement-stories", "delivery-dev-story-ship"], "note": "claim; a Dev child Task starts under an admitted In Progress parent"},

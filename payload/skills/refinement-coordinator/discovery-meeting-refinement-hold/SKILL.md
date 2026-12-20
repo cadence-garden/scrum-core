@@ -29,8 +29,8 @@ Coordinator. A card with a required field missing comes back unexecuted, naming 
 field.
 
 **Required fields:** `issue_set` (one to five issues) · `process_profile`
-· `return_destination` · `provenance` · `requested_scope` · `acceptance_sources`
-· `contribution_bindings`.
+· `return_destination` · `provenance` · `requested_scope` · `acceptance_sources`.
+**Optional:** `contribution_bindings`; the card says what holds when it is left out.
 
 ## Invocation cases
 
@@ -61,7 +61,7 @@ The Coordinator receives the filled card, checks it and runs these steps.
    moves it to `Refinement / In Progress` (an item of a ticket-contract pair has no
    Flow and gets the Status `In Progress` only). This Skill owns every status write of
    the Refinement stage; callers never write them.
-   A later round after Questions is admitted despite earlier refinement comments
+   A later round is admitted despite earlier refinement comments
    only under the [re-refinement contract](../../../docs/scrum/tasks/refinement.md#re-refinement-after-questions); ambiguous history is skipped and reported.
 2. **Collect contributions.** Run [contribution facilitation](../discovery-po-meeting-refinement-facilitate/SKILL.md)
    for the admitted issues. The expected contributors are Dev and QA, always. Dev goes
@@ -80,26 +80,26 @@ The Coordinator receives the filled card, checks it and runs these steps.
    Verify criteria, dependencies, the estimate or the decomposition, and sort open
    questions and readiness. Contributions stay comment-only.
 5. **Publish and return.** Prepare every allowed change locally, have Publisher apply
-   it and read it back. Per issue: once its decision is recorded and verified it moves
-   to `Refinement / Done` (ticket-contract pair items: Status `Done` only). An issue
-   held by a missing answer, a `revise` decision or an open question stays in
-   `Refinement / In Progress` with the pending contributor or its question cards
-   named (see *Open questions at a hold*). This Skill writes no Attention. There is
+   it and read it back. Per issue, the
+   [refinement policy](../../../docs/scrum/tasks/refinement.md#what-follows-product-owners-decision)
+   says what follows the decision (ticket-contract pair items: the Status only). A held
+   issue names what it waits for and its question cards
+   (see *Open questions at a hold*). This Skill writes no Attention. There is
    no move of the whole set at once. Return the output ticket to the caller.
 
 ### Open questions at a hold
 
 Contribution comments (Dev, QA, the facilitation summary) keep their numbered
 questions; the Product Owner resolution answers them in this run. Only a question
-still open at the hold becomes a card: the Coordinator files one
+still open after that becomes a card: the Coordinator files one
 question card per
 question on the Product Owner · Question card
 (`po-question-card-v1`), with `sources_checked`, options, recommendation, the held
 step and `checkpoint_ref`, and reports a non-terminal `QUESTION_SENT` with its
-`request_id`; the request stays open. The checkpoint records `waiting_on_cards[]`.
-The issue resumes once from it when every waited card has an answer at any level,
-or when `stub_if_unanswered` applies past `answer_by` (recorded); with no stub it
-stays held and is reported. A later replacing answer is applied through
+`request_id`. Only a revised issue waits for its cards: its request stays open and its
+checkpoint records `waiting_on_cards[]`. The
+[refinement policy](../../../docs/scrum/tasks/refinement.md#re-refinement-after-questions)
+says when an issue comes back. A card past `answer_by` with neither an answer nor a stub is reported. A later replacing answer is applied through
 `how_to_undo`, without a second resume. A question a card can carry never ends
 the run with `NEEDS_CONTEXT`.
 
@@ -118,8 +118,10 @@ marks an item for the person, through Publisher.
 | QA contribution and scenarios | QA → discovery-qa-refinement-comment | `refine-qa-contribution-v1` | 2, after Dev |
 | Product Owner resolution | Product Owner → discovery-po-meeting-refinement-resolve | `refine-po-resolution-v1` | 4, complete set only |
 | Architect review | Architect | `refine-arch-review-v1` | **Disabled**: never invited |
-| Question still open at a hold | Product Owner · Product Owner · Question card | `po-question-card-v1` (question card); the card callback resumes the hold once | 5 |
+| Question still open at a hold | Product Owner · Product Owner · Question card | `po-question-card-v1` (question card); the refinement policy says when the issue comes back | 5 |
 | Writes: comments (a questions comment only under `questions_comment: render`), Story Points, `Refinement / In Progress` and `Refinement / Done` | Publisher | [Patterns 13 · Write through the Publisher](https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md); the Coordinator composes, Publisher writes and returns the receipt | 1 and 5, with the transition check and a current-status guard |
+
+While `discovery-po-meeting-refinement-resolve` is planned, do not start that Skill. The contribution round runs in full. Each complete set goes to Product Owner on its own card `po-refinement-resolution-card` (preset `refine-po-resolution-v1`), with the operation `product-owner.coordinate.requested` and your recommendation to accept, revise or defer. Product Owner decides, and the item goes on with that decision. Only an item without a decision stays `incomplete`; the return names what is missing. Gate G4, the approval before `Delivery / Ready`, keeps its approver.
 
 No row lets the Coordinator run another owner's Skill. Each contributor is reached
 through its owner with that owner's own card.
@@ -143,17 +145,18 @@ One result per delivered issue, in the order delivered:
 
 - **refined**: contributor answers (`contributions[]` with role and disposition), the
   Product Owner decision, verified criteria and dependencies, an eligible Dev estimate
-  or null with the reason, the QA comment link and revision, and
-  `Refinement / Done`;
-- **held** or **incomplete**: still in Refinement, naming the pending contributor,
-  with `question_cards[]` listing the `request_id` of each card filed for a question
-  still open (never a free-text question list);
+  or null with the reason, the QA comment link and revision, and the
+  completion state read back;
+- **held**: Product Owner decided revise or defer. Names the decision and what the
+  item waits for;
+- **incomplete**: no decision yet, naming the pending contributor;
 - **`invalid_input:<reason>`**: returned untouched.
 
-Each Story records its `question_cards[]` or its planning eligibility for the
+Every result lists in `question_cards[]` the `request_id` of each card filed for a
+question still open, never a free-text question list. Each Story records these and, once refined, its planning eligibility for the
 selected profile's return router. A decomposed Epic stays where it is. This Skill
-moves nothing onward: after `Refinement / Done` the profile's router sends a Story
-with open question cards to Questions and a planning-eligible Story to Planning.
+moves nothing onward: after `Refinement / Done` the profile's router sends a
+planning-eligible Story to Planning. An open question card does not change that route.
 
 ## Workflow
 
@@ -166,11 +169,9 @@ flowchart TD
   D --> Q["QA contribution and scenarios, Dev as predecessor"]
   Q --> K{"Every expected contributor answered?"}
   K -->|No| I["Stays In Progress as incomplete; pending contributor named"]
-  K -->|Yes| P{"Product Owner decision"}
-  P -->|accept| G["Publisher: comments and Refinement / Done"]
-  P -->|"revise or defer"| J["Stays in Refinement; each open question filed as a question card, QUESTION_SENT"]
+  K -->|Yes| P["Product Owner decision"]
+  P --> G["Publisher: comments and what the refinement policy says for the decision; each question still open filed as a question card"]
   G --> R["Per-issue result to the caller"]
-  J --> R
   I --> R
 ```
 
@@ -206,5 +207,4 @@ or binding is reported, never filled with invented coverage.
 | Batch | One to five issues per call, as delivered; callers never raise the limit |
 | Order | Dev → QA → completeness check → Product Owner; Architect disabled |
 | Scope and budget | From the ticket: finite bounds, allowed effects, attempts and fallback owner |
-| Readiness | Authored candidate; runtime dispatch and the Publisher binding are not yet verified |
 
