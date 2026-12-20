@@ -56,3 +56,12 @@ test('each text that takes or carries out the decision names the place', () => {
   assert.deepStrictEqual(modules.find(m => m.id === 'product-owner.refinement-policy').resources, [POLICY]);
   for (const id of ['product-owner.coordinate', 'product-owner.refinement-resolve']) assert.ok(modules.find(m => m.id === id).requires.includes('product-owner.refinement-policy'), id);
 });
+
+test('each module of a role stands unchanged in the package list, or the role does not load', () => {
+  const {contextualConduct} = JSON.parse(fs.readFileSync(path.resolve(payload, '..', 'package-manifest.json'), 'utf8'));
+  const listed = new Set(contextualConduct.modules.map(m => JSON.stringify(m)));
+  const roles = fs.readdirSync(path.join(payload, 'agents')), wrong = [];
+  for (const role of roles) for (const m of JSON.parse(read(`agents/${role}/context-map.json`)).modules) if (!listed.has(JSON.stringify(m))) wrong.push(m.id);
+  assert.ok(roles.length >= 15, `found ${roles.length}`);
+  assert.deepStrictEqual(wrong, []);
+});
