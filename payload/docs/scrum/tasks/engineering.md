@@ -21,7 +21,7 @@ Parent closure/QA progression follows separately verified merge and environment
 acceptance. No admission state substitutes for dependency completion or required review.
 
 Planning uses the configured backlog order, the ready-for-planning gate and the
-human-approved delivery plan, skips attention-held candidates, includes unfinished
+delivery plan the Product Owner approved, skips attention-held candidates, includes unfinished
 directed prerequisites and verifies that required code is merged to its base before
 dependent delivery. How work is admitted (for example a timeboxed planning event) is
 defined by the composing process package.

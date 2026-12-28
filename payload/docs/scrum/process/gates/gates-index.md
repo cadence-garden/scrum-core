@@ -7,7 +7,34 @@
 
 Exit criteria per workflow transition. Work does not advance until DOD is met or PO documents an exception.
 
-## Human approval gates (by product phase)
+## Who passes a gate
+
+A gate is passed by the role that owns it, on recorded evidence. An assistant that holds
+the role passes it itself and records the decision, its basis, the check and how to undo it.
+The check comes from someone other than the maker of the work:
+
+| Gate | Made by | Checked by |
+| --- | --- | --- |
+| Spike approval | Spike Coordinator | Product Owner, against the question, the evidence and the goal |
+| Promotion plan | Spike Coordinator and Backlog Curator | Product Owner, at the exact plan revision; Backlog Curator reads back every created item |
+| Delivery | Senior Developer | Technical Reviewer and QA |
+
+When the same assistant made the work and holds the gate, another assistant checks it first.
+Without such a check the gate waits for a person. "Human
+gate" in the phase and stage documents names the gate, not a person who must be asked.
+
+A person is asked only when the decision is one of these, through the Gardener and once:
+a change of product vision or goal, or another decision that no recorded rule settles and
+that cannot be undone cheaply; an act only a person can do; an irreversible or outside
+effect that no standing permission covers; a change to the protections. Always
+irreversible: deleting without a backup, sending messages to other people, publishing or
+releasing, paying, accepting terms, rewriting shared history, changing access or security,
+exposing personal data. In doubt, a step counts as irreversible. Other work goes on meanwhile. A person may always review, change or stop a decision.
+
+A merge or a release passes on its checks and an independent review when a standing
+permission covers it; otherwise the person who owns the repository decides.
+
+## Approval gates (by product phase)
 
 | Phase | Gate | Blocks | Approver |
 |-------|------|--------|----------|
@@ -16,7 +43,7 @@ Exit criteria per workflow transition. Work does not advance until DOD is met or
 | Delivery | G5–G8 | Delivery admission → QA handoff | Team / Dev / Reviewer |
 | Validation | G9 | `Delivery / Done` | QA |
 
-## Human approval gates (detailed)
+## Approval gates (detailed)
 
 | Gate | Phase | Blocks | Approver |
 |------|-------|--------|----------|
