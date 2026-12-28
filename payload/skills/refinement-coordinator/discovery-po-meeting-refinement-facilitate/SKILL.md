@@ -159,5 +159,4 @@ flowchart TD
 | Batch | The issues of the current round, at most five |
 | Order | Dev → QA → completeness check → back to Refine Backlog for Product Owner resolution; Architect disabled |
 | Scope | Comment-only, plus the Story Points field for an eligible Story; bounds, attempts and fallback owner from the card |
-| Readiness | Authored candidate; dispatch and the Publisher binding are not yet verified |
 

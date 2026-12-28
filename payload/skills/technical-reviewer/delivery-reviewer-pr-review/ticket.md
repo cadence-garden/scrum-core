@@ -5,8 +5,7 @@ Skill: [delivery-reviewer-pr-review](SKILL.md) · Owner: Technical Reviewer
 The card for the [Review the PR Skill](SKILL.md). The caller fills it, attaches the PR
 (plus the owning issue and any artifacts it has) and sends both to the
 Technical Reviewer.
-The Skill owns this template; each caller owns its preset. This is a definition, not
-a live binding. Semantic pair: `delivery-reviewer-pr-review.input.v1` /
+The Skill owns this template; each caller owns its preset. Semantic pair: `delivery-reviewer-pr-review.input.v1` /
 `delivery-reviewer-pr-review.output.v1`.
 
 ## Readable request · caller fills

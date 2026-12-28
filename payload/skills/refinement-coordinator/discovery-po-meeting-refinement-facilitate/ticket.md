@@ -4,8 +4,7 @@ Skill: [discovery-po-meeting-refinement-facilitate](SKILL.md) · Owner: Refineme
 
 The card for [contribution facilitation](SKILL.md). The Coordinator fills it for
 itself while running the [Refinement Skill](../discovery-meeting-refinement-hold/SKILL.md),
-or for a manual request received through the Gardener. Definition only; dispatch and
-publication bindings still need verification.
+or for a manual request received through the Gardener.
 
 ## Readable request · caller fills
 

@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Evidence Judge
 
-The card a caller fills to get an independent verdict on one exact revision. Attach the verbatim criteria and the raw evidence and send card + inputs to Evidence Judge. An incomplete card comes back unexecuted with the reason. **Definition only:** this contract establishes no runtime dispatch, schedule or activation; executor and dispatch bindings need verification before execution.
+The card a caller fills to get an independent verdict on one exact revision. Attach the verbatim criteria and the raw evidence and send card + inputs to Evidence Judge. An incomplete card comes back unexecuted with the reason.
 
 Participants: Senior Developer running → Evidence Judge. A manual request reaches an Assistant through the Gardener; that Assistant becomes the initiator and the request is recorded as provenance.
 

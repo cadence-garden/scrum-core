@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card filled to have one returned PR corrected and handed back to its reviewer. Send the filled card with the PR Return to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor and dispatch bindings must be verified before a real run.
+The card filled to have one returned PR corrected and handed back to its reviewer. Send the filled card with the PR Return to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

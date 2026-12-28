@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to save one accepted plan task as one Dev Task, or to apply one explicitly targeted edit, through Publisher ([Patterns 13 · Write through the Publisher](https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md)), with readback against the accepted plan. Attach the accepted plan and send card + inputs to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to save one accepted plan task as one Dev Task, or to apply one explicitly targeted edit, through Publisher ([Patterns 13 · Write through the Publisher](https://github.com/ufleming/cadence-patterns/blob/main/patterns/13-write-through-the-publisher.md)), with readback against the accepted plan. Attach the accepted plan and send card + inputs to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 Participants: Senior Developer, either running [Technical Breakdown](../delivery-technical-breakdown/SKILL.md) or on an explicit work-record operation; a manual request reaches it through the Gardener and is kept as `provenance`.
 

@@ -70,5 +70,4 @@ flowchart TD
 | compute | judgment |
 | Batch | One admitted scope per call |
 | Budget | Finite bounds, attempt cap and fallback owner come from the ticket; unset values block the work |
-| Readiness | Authored contract only; standalone dispatch binding unverified; no evaluation of this revision |
 

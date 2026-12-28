@@ -6,7 +6,7 @@ Skill: [SKILL.md](SKILL.md) · Receiver: Meeting Action Processor
 
 **This is the card for — callers take this template, fill it, attach the reviewed Notes issue with its approved actions, and send card + inputs to Meeting Action Processor. An incomplete card is returned unexecuted with a reason.**
 
-Reusable API contract for Process approved Meeting Notes actions, owned by Meeting Action Processor. **Definition only: executor and dispatch bindings require verification before execution.**
+Reusable API contract for Process approved Meeting Notes actions, owned by Meeting Action Processor.
 
 ## What this ticket is for
 

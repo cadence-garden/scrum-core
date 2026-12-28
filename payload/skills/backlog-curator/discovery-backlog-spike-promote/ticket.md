@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Backlog Curator
 
-The card a caller fills to have one Spike's accepted Resolution carried into the backlog. Attach the source Spike with its accepted Resolution and approved action plan and send it to Backlog Curator. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to have one Spike's accepted Resolution carried into the backlog. Attach the source Spike with its accepted Resolution and approved action plan and send it to Backlog Curator. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 
@@ -46,7 +46,7 @@ Semantic pair: `discovery-backlog-spike-promote.input.v1` / `discovery-backlog-s
 | Field | Requirement |
 | --- | --- |
 | `source` | Source Spike, research and full discussion, accepted Resolution permalink and revision, existing artifact map |
-| `approval` | Concrete action-plan revision or digest and the matching human approval |
+| `approval` | Concrete action-plan revision or digest and the matching human approval (also the person's own task that asks to promote this Spike and contains or links exactly this plan revision; Product Owner's, where the project has recorded otherwise for this gate) |
 | `actions[]` | Stable `action_id`, intent `create`, `update`, `link`, `skip` or `defer`, exact payload, destination, parent and dependency endpoints, read-back criteria; an empty list is valid |
 | `profile` | Selected installed process profile and binding revision |
 | `bindings` | Create: the create Skill with its ticket. Update and link: the update Skill with its ticket. Status: the Skill and card the profile's addition to Backlog Curator declares. Documents: Publisher → the document Skill with its ticket. All writes through Publisher; Backlog Curator composes the content. Plus Dev-authored technical payloads where needed, review and attention constraints, recovery receipts |

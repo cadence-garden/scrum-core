@@ -3,7 +3,7 @@
 ## Trigger and prerequisites
 
 Operations: `delivery-dev-release-issues-notes`.
-Skill `delivery-dev-release-issues-notes`. A filled card on ticket `release-issue-notes-card` ([local ticket](../../../skills/senior-developer/delivery-dev-release-issues-notes/ticket.md)) with stable request and callback identity, the caller, authority, exact input revisions, finite bounds and the return route. Callers: Flow Release, another authorized Assistant, or this Assistant (`release-issue-notes-direct-v1`). Posting needs explicit owner authorization.
+Skill `delivery-dev-release-issues-notes`. A filled card on ticket `release-issue-notes-card` ([local ticket](../../../skills/senior-developer/delivery-dev-release-issues-notes/ticket.md)) with stable request and callback identity, the caller, authority, exact input revisions, finite bounds and the return route. Callers: Flow Release, another authorized Assistant, or this Assistant (`release-issue-notes-direct-v1`). Posting needs the owner's permission, as `post_authorization` in the ticket defines it.
 
 ## Behavior
 

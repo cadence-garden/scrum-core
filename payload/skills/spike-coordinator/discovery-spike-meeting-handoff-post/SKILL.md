@@ -85,5 +85,4 @@ At most two comments, both through Publisher; no body, title or status change.
 | `agent` | spike-coordinator |
 | compute | mechanical |
 | Limits | One Spike per call; the ticket supplies bounds, attempts and fallback owner |
-| Readiness | Authored contract only; the Publisher comment binding is not exercised for this Skill |
 

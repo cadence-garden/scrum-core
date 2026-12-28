@@ -10,7 +10,8 @@ component requirement need not be repeated in AC to be checked.
 Add change-specific regression risks and purposeful exploration. In PR planning,
 distinguish planned checks from evidence of checks already executed.
 
-If asked to execute, verify the actual target version in the available environment.
+Execute only where the core and the module of QA allow it; otherwise return the card as they say.
+When you execute, verify the actual target version in the available environment.
 Record each result against its test-plan item and expectation source (AC or
 applicable specification), with evidence, scope and limitations. Missing access/prerequisites,
 ambiguous expectations or unexecuted checks are blocked/not-run: neither pass nor
