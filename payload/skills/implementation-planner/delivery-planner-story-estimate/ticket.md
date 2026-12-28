@@ -5,8 +5,7 @@ Skill: [delivery-planner-story-estimate](SKILL.md) · Owner: Implementation Plan
 The card for the [Story estimate Skill](SKILL.md). The caller fills it, attaches the
 Story or subtask and its scope evidence and sends both to
 Implementation Planner.
-The Skill owns this template; each caller owns its preset. This is a definition, not a
-live binding: the executor and dispatch bindings need verification before a run.
+The Skill owns this template; each caller owns its preset.
 
 **Purpose.** Advice for one item: Story Points (1, 2, 3, 5, 8) for a confirmed
 functional Story only, or a relative effort note for a subtask, with assumptions,

@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Backlog Curator
 
-The card a caller fills to have one exact change applied to one existing issue. Send the filled card with the issue reference to Backlog Curator. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor binding and Publisher's write path must be verified before a real run.
+The card a caller fills to have one exact change applied to one existing issue. Send the filled card with the issue reference to Backlog Curator. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

@@ -133,4 +133,3 @@ collapsed agent block.
 | compute | drafting |
 | Batch | One admitted Notes item per invocation; per-action processing inside it |
 | Bounds | Caller supplies finite overall and per-action budgets, attempt cap and fallback owner; unset limits block the affected action |
-| Readiness | Authored definition only; production Publisher bindings and general issue creation are unverified; no runtime activation |

@@ -162,5 +162,4 @@ blocked and links its evidence.
 | Batch | Exactly the delivered question set |
 | Effects | Read-only by default; placements only through Publisher within authority |
 | Budget and retries | Supplied by the caller per invocation; unset limits block the call |
-| Readiness | Ownership map, route bindings, calendar binding and the Publisher placement route are unverified; partial evaluation exists only for an earlier candidate |
 

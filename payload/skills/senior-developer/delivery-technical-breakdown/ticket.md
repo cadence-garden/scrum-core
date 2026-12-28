@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to have admitted Stories broken down. Attach the Stories and send card + issues to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to have admitted Stories broken down. Attach the Stories and send card + issues to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 Participants: Flow Break Down Stories (one installed profile variant) or Senior Developer itself. The caller forms the item set; the Skill checks input integrity only. A manual request reaches the Skill through the Gardener and Senior Developer, which becomes the initiator and records the request as `provenance`.
 

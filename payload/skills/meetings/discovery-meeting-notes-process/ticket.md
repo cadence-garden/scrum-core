@@ -6,7 +6,7 @@ Skill: [SKILL.md](SKILL.md) · Receiver: Meeting Coordinator
 
 **This is the card for — callers take this template, fill it, attach the transcript issue (one meeting per card) and any other inputs, and send card + inputs to Meeting Coordinator. An incomplete card is returned unexecuted with a reason.**
 
-Reusable API contract for Notes Skill, whose linked source entry is `discovery-meeting-notes-process`. The current catalog owner is Meeting Coordinator. The pinned source still identifies Product Owner as orchestrator; source/runtime adoption remains pending. **Definition only: executor binding, research/Publisher dispatch and any profile completion adapter require verification before execution.**
+Reusable API contract for Notes Skill, whose linked source entry is `discovery-meeting-notes-process`. The current catalog owner is Meeting Coordinator.
 
 ## What this ticket is for
 

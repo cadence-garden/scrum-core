@@ -26,7 +26,8 @@ their dependent action. Keep detailed procedures in modules/, never inline here.
 
 The parent reads [delegate interface](interface.md). The child reads this core and
 its selected modules from a bounded handoff, never the parent's full history.
+Before you report a start way, a limit, a write route or a fallback owner as missing, read the line Project bindings in that interface: it says what counts.
 
-Owned capabilities: `discovery-po-spike-backlog-research`, `discovery-po-meeting-backlog-research`, `discovery-po-meeting-prepare-backlog-research`.
+Owned capabilities: `discovery-po-spike-backlog-research` (planned), `discovery-po-meeting-backlog-research`, `discovery-po-meeting-prepare-backlog-research` (planned).
 
-Definition authoring alone does not register, activate or publish this assistant.
+The mark (planned) means: not released yet. The rules of this core and your module decide whether such a request is done or returned. Nothing counts as verified by it.

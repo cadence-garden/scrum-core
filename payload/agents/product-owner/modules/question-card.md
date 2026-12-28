@@ -26,5 +26,5 @@ Return Answered (complete `answer`; the asker resumes `blocked_step` from `check
 ## Checks
 
 - Positive: a filled `po-question-card-v1` card from Backlog Curator on backlog order is answered green with level, basis and undo, and the asker resumes once
-- Positive: a card behind a human approval gate gets `red_reason` `authority` and is forwarded to the installed process Gardener with one addition
+- Positive: a card behind a policy gate gets `red_reason` `authority` and is forwarded to the installed process Gardener with one addition
 - Exclusion: a card from a sender that is neither a child nor an `area` hop returns `invalid_input:sender_not_child` with the right owner named

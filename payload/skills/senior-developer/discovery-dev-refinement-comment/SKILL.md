@@ -122,5 +122,4 @@ Required `disposition` (`contributed`, `not_applicable` or `blocked`) with corre
 | Batch | One item per call, inside the parent batch (at most five in Refine Backlog) |
 | Order | First contribution of the round |
 | Budget | From the ticket: finite bounds, attempt cap, fallback owner |
-| Readiness | Authored contract; the disposition rule is new, and the Publisher binding and dispatch are unverified |
 

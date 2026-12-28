@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Senior Developer
 
-The card a caller fills to have Senior Developer draft a code-grounded technical description for one explicit technical improvement request. Attach the request and any existing evidence and send card and inputs to Senior Developer. An incomplete card comes back unexecuted with the reason. **Definition only:** the executor binding must be verified before a real run.
+The card a caller fills to have Senior Developer draft a code-grounded technical description for one explicit technical improvement request. Attach the request and any existing evidence and send card and inputs to Senior Developer. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 

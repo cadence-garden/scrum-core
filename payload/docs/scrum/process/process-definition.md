@@ -89,7 +89,7 @@ Supporting docs:
 
 ## Human + agent collaboration model
 
-1. **Humans** schedule ceremonies, approve gates, and own strategic decisions.
+1. **Humans** schedule ceremonies, approve gates (unless the project has [decided otherwise for a gate](gates/gates-index.md#who-passes-a-gate)), and own strategic decisions.
 2. **Agents** produce structured artifacts (research, spikes, stories, code, QA notes) between ceremonies.
 3. **Skills** (`/delivery-dev-story-ship`, etc.) encode repeatable agent workflows; every provider write in them is a request to Publisher, which alone runs the write Skills such as `crud-issue-story`.
 4. **GitHub** is the task store; status transitions reflect workflow gates.

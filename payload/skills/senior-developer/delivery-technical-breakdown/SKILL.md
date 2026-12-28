@@ -15,7 +15,7 @@ Break each delivered Story down, and nothing more. For every valid item this Ski
 
 Choosing, filtering, ordering and scheduling Stories belong to the caller (Skill boundary rule). This Skill does not implement, run QA work or move the Story to Delivery / Ready; the selected profile's routing Skill does the last one. The optional planning operation of Implementation Planner (owner) is planned and is not a step here.
 
-**Executor.** Senior Developer owns scope resolution, the reviewed plan and reconciliation of linked Dev Tasks. A standalone callable binding for the whole operation is unverified.
+**Executor.** Senior Developer owns scope resolution, the reviewed plan and reconciliation of linked Dev Tasks.
 
 ## Who calls it
 

@@ -4,9 +4,7 @@ Skill: [Answer Questions](SKILL.md) · Owner: Refinement Coordinator
 
 The card for [Answer Questions](SKILL.md). The caller fills it, attaches the issues
 whose escalated question cards need answers and sends both to the
-[Refinement Coordinator](../../../agents/refinement-coordinator/core.md). Definition
-only; the executor binding, the card ledger binding, the board adapter and the
-operator-present gate still need verification.
+[Refinement Coordinator](../../../agents/refinement-coordinator/core.md).
 
 ## Readable request · caller fills
 

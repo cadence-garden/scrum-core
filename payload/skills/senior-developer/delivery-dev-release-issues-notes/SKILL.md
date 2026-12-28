@@ -22,13 +22,13 @@ A Flow or an Assistant may call it; any other authorized Assistant uses the same
 | Caller and preset | When | Context it supplies | Returns to |
 | --- | --- | --- | --- |
 | Flow Delivery · Release, `release-issue-notes.flow.667.entry.v1` | After a release is published | Release, tracker repositories, issue scope, post authorization, bindings, bounds | The Flow |
-| Senior Developer, `release-issue-notes-direct-v1` (published in the Request contract) | Direct request, including a manual one (tag, or `latest` when none is given) | Release; default scope assignee `@me`, Story and Bug; the owner's explicit authorization; provenance | The immediate caller |
+| Senior Developer, `release-issue-notes-direct-v1` (published in the Request contract) | Direct request, including a manual one (tag, or `latest` when none is given) | Release; default scope assignee `@me`, Story and Bug; the owner's permission to post (`post_authorization` in the ticket); provenance | The immediate caller |
 
 Pull requests carrying `Addresses:` lines come from [Ship a Story](../delivery-dev-story-ship/SKILL.md); drafting the release notes themselves is upstream and not part of this Skill.
 
 ## Inputs and prerequisites
 
-One filled [ticket.md](ticket.md) for one release. Required: `release_ref` (release repository plus tag, `latest` or full release URL; never a bare number), `tracker_repositories` (with any confirmed cross-repository binding), `issue_scope` (assignee filter, included types, exclusions), `post_authorization` (explicit; replaces any interactive confirmation), `comment_binding`, `attention_binding`, `bounds`, `return_destination`, `provenance`.
+One filled [ticket.md](ticket.md) for one release. Required: `release_ref` (release repository plus tag, `latest` or full release URL; never a bare number), `tracker_repositories` (with any confirmed cross-repository binding), `issue_scope` (assignee filter, included types, exclusions), `post_authorization` (the owner's permission to post, as the ticket defines it; replaces any interactive confirmation), `comment_binding`, `attention_binding`, `bounds`, `return_destination`, `provenance`.
 
 ## Procedure
 

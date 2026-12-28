@@ -2,7 +2,7 @@
 
 Skill: [SKILL.md](SKILL.md) · Receiver: Spike Coordinator
 
-The card a caller fills to get one Spike created or reused for an approved research question, with its Objectives posted and a link back to the source. Attach the source Notes issue and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason. **Definition only:** executor and dispatch bindings must be verified before a real run.
+The card a caller fills to get one Spike created or reused for an approved research question, with its Objectives posted and a link back to the source. Attach the source Notes issue and send it to Spike Coordinator. An incomplete card comes back unexecuted with the reason.
 
 ## Request · caller fills (readable part)
 
